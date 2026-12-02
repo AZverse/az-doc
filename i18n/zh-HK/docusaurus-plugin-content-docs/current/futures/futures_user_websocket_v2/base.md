@@ -10,7 +10,7 @@ sidebar_label: "基本信息"
 
 **生產環境: wss://f-ws.azverse.xyz/ws/account/futures**
 
-**測試環境: wss://f-ws.az-qa2.xyz/ws/account/futures**
+**測試環境: wss://f-ws.az-qa.xyz/ws/account/futures**
 
 
 ---

@@ -10,7 +10,7 @@ sidebar_label: "基本信息"
 
 **生產環境: wss://s-ws.azverse.xyz/ws/account/spot**
 
-**測試環境: wss://s-ws.az-qa2.xyz/ws/account/spot**
+**測試環境: wss://s-ws.az-qa.xyz/ws/account/spot**
 
 
 ---

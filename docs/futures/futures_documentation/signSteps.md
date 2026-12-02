@@ -92,7 +92,7 @@ Each example queries the balance (GET with query) and places a limit order (POST
 
 > ⚠️ **The examples place a real order**
 >
-> They default to the **sandbox** (`https://f-api.az-qa2.xyz`); sandbox and production API keys are different. To run against production, set `AZ_HOST=https://f-api.azverse.xyz` and adjust `price` / `origQty` first. The order is post-only (`GTX`), so it never fills immediately; cancel it afterwards.
+> They default to the **sandbox** (`https://f-api.az-qa.xyz`); sandbox and production API keys are different. To run against production, set `AZ_HOST=https://f-api.azverse.xyz` and adjust `price` / `origQty` first. The order is post-only (`GTX`), so it never fills immediately; cancel it afterwards.
 
 The key rule in all of them: **serialize the body once, sign that string, and send that same string.**
 
@@ -108,7 +108,7 @@ from urllib.parse import urlencode
 
 import requests
 
-HOST = os.getenv("AZ_HOST", "https://f-api.az-qa2.xyz")  # sandbox; production: https://f-api.azverse.xyz
+HOST = os.getenv("AZ_HOST", "https://f-api.az-qa.xyz")  # sandbox; production: https://f-api.azverse.xyz
 API_KEY = os.environ["AZ_API_KEY"]
 SECRET_KEY = os.environ["AZ_SECRET_KEY"]
 
@@ -166,7 +166,7 @@ print(signed_request("POST", "/az/future/trade/v1/order/create", payload={
 // Node.js 18+ (built-in fetch and crypto). Save as sign.mjs and run: node sign.mjs
 import crypto from 'node:crypto';
 
-const HOST = process.env.AZ_HOST || 'https://f-api.az-qa2.xyz'; // sandbox; production: https://f-api.azverse.xyz
+const HOST = process.env.AZ_HOST || 'https://f-api.az-qa.xyz'; // sandbox; production: https://f-api.azverse.xyz
 const API_KEY = process.env.AZ_API_KEY;
 const SECRET_KEY = process.env.AZ_SECRET_KEY;
 
@@ -237,7 +237,7 @@ import java.util.TreeMap;
 import java.util.stream.Collectors;
 
 public class Sign {
-    static final String HOST = System.getenv().getOrDefault("AZ_HOST", "https://f-api.az-qa2.xyz"); // sandbox; production: https://f-api.azverse.xyz
+    static final String HOST = System.getenv().getOrDefault("AZ_HOST", "https://f-api.az-qa.xyz"); // sandbox; production: https://f-api.azverse.xyz
     static final String API_KEY = System.getenv("AZ_API_KEY");
     static final String SECRET_KEY = System.getenv("AZ_SECRET_KEY");
     static final HttpClient HTTP = HttpClient.newHttpClient();
@@ -305,7 +305,7 @@ public class Sign {
 ```bash
 #!/usr/bin/env bash
 # Requires: bash, openssl, curl. Export AZ_API_KEY / AZ_SECRET_KEY first.
-HOST="${AZ_HOST:-https://f-api.az-qa2.xyz}"   # sandbox; production: https://f-api.azverse.xyz
+HOST="${AZ_HOST:-https://f-api.az-qa.xyz}"   # sandbox; production: https://f-api.azverse.xyz
 PATH_="/az/future/trade/v1/order/create"
 BODY='{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTX"}'
 TS=$(( $(date +%s) * 1000 ))   # milliseconds (13 digits)

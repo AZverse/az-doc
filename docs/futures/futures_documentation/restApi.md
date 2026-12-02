@@ -10,4 +10,4 @@ Official:
 
 **production environment: https://f-api.azverse.xyz**
 
-**sandbox environment: https://f-api.az-qa2.xyz**
+**sandbox environment: https://f-api.az-qa.xyz**

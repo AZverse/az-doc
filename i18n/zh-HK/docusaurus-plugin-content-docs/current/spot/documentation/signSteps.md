@@ -94,7 +94,7 @@ signature : 7def8177a2f43efd55b539f6c7366d09cd7ec976728317249e64685284258713
 
 > ⚠️ **示例會真實下單**
 >
-> 示例預設連接**沙盒**環境（`https://s-api.az-qa2.xyz`）；沙盒與生產環境的 API key 不同。如要在生產環境執行，請設定 `AZ_HOST=https://s-api.azverse.xyz`，並先調整 `price` / `quantity`。訂單為只做 Maker（`GTX`），不會立即成交；執行後請自行撤單。
+> 示例預設連接**沙盒**環境（`https://s-api.az-qa.xyz`）；沙盒與生產環境的 API key 不同。如要在生產環境執行，請設定 `AZ_HOST=https://s-api.azverse.xyz`，並先調整 `price` / `quantity`。訂單為只做 Maker（`GTX`），不會立即成交；執行後請自行撤單。
 
 所有示例的關鍵規則：**請求體只序列化一次，對該字串簽名，並發送同一個字串。**
 
@@ -110,7 +110,7 @@ from urllib.parse import urlencode
 
 import requests
 
-HOST = os.getenv("AZ_HOST", "https://s-api.az-qa2.xyz")  # sandbox; production: https://s-api.azverse.xyz
+HOST = os.getenv("AZ_HOST", "https://s-api.az-qa.xyz")  # sandbox; production: https://s-api.azverse.xyz
 API_KEY = os.environ["AZ_API_KEY"]
 SECRET_KEY = os.environ["AZ_SECRET_KEY"]
 
@@ -173,7 +173,7 @@ print(signed_request("POST", "/az/spot/order", payload={
 // Node.js 18+ (built-in fetch and crypto). Save as sign.mjs and run: node sign.mjs
 import crypto from 'node:crypto';
 
-const HOST = process.env.AZ_HOST || 'https://s-api.az-qa2.xyz'; // sandbox; production: https://s-api.azverse.xyz
+const HOST = process.env.AZ_HOST || 'https://s-api.az-qa.xyz'; // sandbox; production: https://s-api.azverse.xyz
 const API_KEY = process.env.AZ_API_KEY;
 const SECRET_KEY = process.env.AZ_SECRET_KEY;
 
@@ -249,7 +249,7 @@ import java.util.TreeMap;
 import java.util.stream.Collectors;
 
 public class Sign {
-    static final String HOST = System.getenv().getOrDefault("AZ_HOST", "https://s-api.az-qa2.xyz"); // sandbox; production: https://s-api.azverse.xyz
+    static final String HOST = System.getenv().getOrDefault("AZ_HOST", "https://s-api.az-qa.xyz"); // sandbox; production: https://s-api.azverse.xyz
     static final String API_KEY = System.getenv("AZ_API_KEY");
     static final String SECRET_KEY = System.getenv("AZ_SECRET_KEY");
     static final HttpClient HTTP = HttpClient.newHttpClient();
@@ -322,7 +322,7 @@ public class Sign {
 ```bash
 #!/usr/bin/env bash
 # Requires: bash, openssl, curl. Export AZ_API_KEY / AZ_SECRET_KEY first.
-HOST="${AZ_HOST:-https://s-api.az-qa2.xyz}"   # sandbox; production: https://s-api.azverse.xyz
+HOST="${AZ_HOST:-https://s-api.az-qa.xyz}"   # sandbox; production: https://s-api.azverse.xyz
 METHOD="POST"
 PATH_="/az/spot/order"
 BODY='{"symbol":"btc_usdt","side":"BUY","type":"LIMIT","timeInForce":"GTX","bizType":"SPOT","price":"70000","quantity":"0.001"}'

@@ -10,4 +10,4 @@ sidebar_label: "REST API"
 
 **生產環境: https://f-api.azverse.xyz**
 
-**測試環境: https://f-api.az-qa2.xyz**
+**測試環境: https://f-api.az-qa.xyz**

@@ -8,4 +8,4 @@ sidebar_label: "REST API"
 
 **production environment: https://s-api.azverse.xyz**
 
-**sandbox environment: https://s-api.az-qa2.xyz**
+**sandbox environment: https://s-api.az-qa.xyz**

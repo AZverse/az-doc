@@ -11,7 +11,7 @@ sidebar_label: "General WSS information"
 
 **production environment: wss://s-ws.azverse.xyz/spot/public**
 
-**sandbox environment: wss://s-ws.az-qa2.xyz/spot/public**
+**sandbox environment: wss://s-ws.az-qa.xyz/spot/public**
 
 
 ---

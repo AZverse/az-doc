@@ -8,4 +8,4 @@ sidebar_label: "REST API"
 
 **生产环境: https://s-api.azverse.xyz**
 
-**测试环境: https://s-api.az-qa2.xyz**
+**测试环境: https://s-api.az-qa.xyz**

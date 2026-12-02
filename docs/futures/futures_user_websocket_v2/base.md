@@ -10,7 +10,7 @@ sidebar_label: "General WSS information"
 
 **production environment: wss://f-ws.azverse.xyz/ws/account/futures**
 
-**sandbox environment: wss://f-ws.az-qa2.xyz/ws/account/futures**
+**sandbox environment: wss://f-ws.az-qa.xyz/ws/account/futures**
 
 
 ---

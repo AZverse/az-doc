@@ -11,7 +11,7 @@ sidebar_label: "基本信息"
 
 **生产环境: wss://s-ws.azverse.xyz/spot/public**
 
-**测试环境: wss://s-ws.az-qa2.xyz/spot/public**
+**测试环境: wss://s-ws.az-qa.xyz/spot/public**
 
 
 ---
