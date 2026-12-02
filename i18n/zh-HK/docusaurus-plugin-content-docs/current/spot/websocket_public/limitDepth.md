@@ -1,0 +1,53 @@
+---
+title: "有限深度"
+sidebar_position: 9
+sidebar_label: "有限深度"
+---
+
+**請求**
+
+&nbsp;
+
+語法: depth5@\{symbol\} / depth10@\{symbol\} / depth20@\{symbol\} / depth50@\{symbol\} / depth100@\{symbol\}
+
+（檔位併入頻道名；支持檔位 5 / 10 / 20 / 50 / 100。舊寫法 `depth@<symbol>,<level>` 也接受並會歸一。）
+
+示例: depth20@btc\_usdt
+
+速率: 實時（服務端對高頻 symbol 節流）
+
+每幀爲該檔位 top-N 全量（整本替換，無增量）。信封 `ch` 爲族名 `depth`；`event` 爲歸一訂閱串（如 `depth20@btc_usdt`）。`data.id` 爲撮合 updateId 的**字符串**版本標記（與全深度頻道的本地 `u` 不同源）。
+
+**Response**
+
+```json
+{
+    "ch": "depth",                 // 頻道族
+    "event": "depth20@btc_usdt",   // 訂閱串
+    "data": {
+        "id": "12345678",          // 撮合 updateId(字符串版本標記)
+        "s": "btc_usdt",           // symbol
+        "a": [                     // asks 賣盤 [0]價格 [1]數量
+            [
+                "34000",
+                "1.2"
+            ],
+            [
+                "34001",
+                "2.3"
+            ]
+        ],
+        "b": [                     // bids 買盤 [0]價格 [1]數量
+            [
+                "32000",
+                "0.2"
+            ],
+            [
+                "31000",
+                "0.5"
+            ]
+        ],
+        "t": 1657699200000         // 時間(ms)
+    }
+}
+```

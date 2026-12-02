@@ -1,0 +1,71 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* AZ brand palette. Base: --az-colorv2-brand-primary #6A67FF, active #7875FF. */
+:root {
+  --az-brand-primary: #6a67ff;
+  --az-brand-active: #7875ff;
+  --az-brand-disable: #6a67ff66;
+
+  --ifm-color-primary: #6a67ff;
+  --ifm-color-primary-dark: #6360ed;
+  --ifm-color-primary-darker: #5d5be0;
+  --ifm-color-primary-darkest: #5350c7;
+  --ifm-color-primary-light: #7875ff;
+  --ifm-color-primary-lighter: #827fff;
+  --ifm-color-primary-lightest: #9492ff;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode: use the brighter brand tone as the primary for contrast. */
+[data-theme='dark'] {
+  --ifm-color-primary: #7875ff;
+  --ifm-color-primary-dark: #6360ed;
+  --ifm-color-primary-darker: #5d5be0;
+  --ifm-color-primary-darkest: #5350c7;
+  --ifm-color-primary-light: #8f8dff;
+  --ifm-color-primary-lighter: #9c9aff;
+  --ifm-color-primary-lightest: #b3b2ff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Infima renders h5 smaller than body text (0.875rem) and h4 at body size, so
+   the `#### FILTER` / `##### PRICE FILTER` sub-headings in these docs read as
+   faint. Restore a clear descending hierarchy for the deeper heading levels. */
+.markdown h4 {
+  font-size: 1.2rem;
+}
+.markdown h5 {
+  font-size: 1.05rem;
+}
+.markdown h6 {
+  font-size: 0.95rem;
+}
+
+/* HTTP method badge next to endpoint headings */
+.api-method {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fff;
+  vertical-align: middle;
+  margin-right: 8px;
+  text-transform: uppercase;
+}
+.api-get    { background: #2e8555; }
+.api-post   { background: #2f6fed; }
+.api-put    { background: #b8860b; }
+.api-delete { background: #d9534f; }
+
+/* Endpoint path shown under each heading */
+.api-path {
+  font-size: 0.95em;
+}
+

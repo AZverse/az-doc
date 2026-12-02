@@ -1,0 +1,77 @@
+---
+title: "查詢歷史計劃反手"
+sidebar_position: 25
+sidebar_label: "查詢歷史計劃反手"
+---
+
+<span class="api-method api-get">GET</span>
+
+<span class="api-path">`/az/future/trade/v1/entrust/reverse-plan-list-history`</span>
+
+#### **限流規則**
+
+200/s/apikey
+
+#### 請求參數
+
+| 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
+| --- | --- | --- | --- | --- | --- |
+| symbol | `string` | false | N/A | 交易對（不傳時查詢所有交易對） |  |
+| direction | `string` | false | NEXT | 方向（PREV:上一頁；NEXT:下一頁） | PREV;NEXT |
+| id | `integer` | false | N/A | id |  |
+| limit | `integer` | false | 10 | 條數 |  |
+| startTime | `integer` | false | N/A | 起始時間 |  |
+| endTime | `integer` | false | N/A | 結束時間 |  |
+
+**Response**
+
+```json
+{
+  "error": {
+    "code": "",
+    "msg": ""
+  },
+  "msgInfo": "",
+  "result": {
+    "hasNext": false, //是否有下一頁
+    "hasPrev": false, //是否有上一頁
+    "items": [ //數據列表
+      {
+        "clientOrderId": "", //自定義訂單id
+        "closePosition": false, //是否觸發全平
+        "createdTime": 0, //創建時間
+        "updatedTime": 0, //更新時間
+        "entrustId": 0, //委託id
+        "entrustType": "", //委託類型
+        "marketOrderLevel": 0, //市價最優檔
+        "orderSide": "", //買賣方向
+        "ordinary": true,
+        "origQty": 0, //數量（base 幣）
+        "positionSide": "", //持倉方向
+        "price": 0, //訂單價格
+        "state": "", //訂單狀態 TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期
+        "stopPrice": 0, //觸發價格
+        "symbol": "", //交易對
+        "timeInForce": "", //有效方式
+        "triggerPriceType": "", //觸發價格類型
+        "executedQty": 0, //實際成交數量（base 幣）
+        "avgPrice": 0, //實際成交均價
+        "delegateTriggerPriceType": "", //止盈止損觸發價格類型
+        "triggerProfitPrice": 0, //止盈觸發價
+        "triggerStopPrice": 0, //止損觸發價
+        "profitDelegateOrderType": "", //止盈委託訂單類型
+        "profitDelegateTimeInForce": "", //止盈委託有效方式
+        "profitDelegatePrice": 0, //止盈委託委託價格
+        "stopDelegateOrderType": "", //止損委託訂單類型
+        "stopDelegateTimeInForce": "", //止損委託有效方式
+        "stopDelegatePrice": 0, //止損委託價格
+        "reverseOpenExecutedQty": 0, //反手開倉實際成交數量（base 幣）
+        "reverseOpenAvgPrice": 0, //反手開倉實際成交均價
+        "reverseOrderId": 0, //反手訂單id
+        "reverseOpenOrderId": 0 //反手開倉訂單id
+      }
+    ]
+  },
+  "returnCode": 0
+}
+```

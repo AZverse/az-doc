@@ -1,0 +1,78 @@
+{
+  "sidebar.indexSidebar.category.Overview": {
+    "message": "概述",
+    "description": "Category label: sidebar.indexSidebar.category.Overview"
+  },
+  "sidebar.spotSidebar.category.Access Description": {
+    "message": "接入說明",
+    "description": "Category label: sidebar.spotSidebar.category.Access Description"
+  },
+  "sidebar.spotSidebar.category.Market": {
+    "message": "市場數據",
+    "description": "Category label: sidebar.spotSidebar.category.Market"
+  },
+  "sidebar.spotSidebar.category.Order": {
+    "message": "訂單",
+    "description": "Category label: sidebar.spotSidebar.category.Order"
+  },
+  "sidebar.spotSidebar.category.Trade": {
+    "message": "成交",
+    "description": "Category label: sidebar.spotSidebar.category.Trade"
+  },
+  "sidebar.spotSidebar.category.Balance": {
+    "message": "資產",
+    "description": "Category label: sidebar.spotSidebar.category.Balance"
+  },
+  "sidebar.spotSidebar.category.Deposit/Withdrawal": {
+    "message": "充值/提現",
+    "description": "Category label: sidebar.spotSidebar.category.Deposit/Withdrawal"
+  },
+  "sidebar.spotSidebar.category.Transfer": {
+    "message": "劃轉",
+    "description": "Category label: sidebar.spotSidebar.category.Transfer"
+  },
+  "sidebar.spotSidebar.category.WEBSOCKET(public)": {
+    "message": "WEBSOCKET(public)",
+    "description": "Category label: sidebar.spotSidebar.category.WEBSOCKET(public)"
+  },
+  "sidebar.spotSidebar.category.WEBSOCKET(private)": {
+    "message": "WEBSOCKET(private)",
+    "description": "Category label: sidebar.spotSidebar.category.WEBSOCKET(private)"
+  },
+  "sidebar.futuresSidebar.category.Access Description": {
+    "message": "接入說明",
+    "description": "Category label: sidebar.futuresSidebar.category.Access Description"
+  },
+  "sidebar.futuresSidebar.category.Python Package": {
+    "message": "Python Package",
+    "description": "Category label: sidebar.futuresSidebar.category.Python Package"
+  },
+  "sidebar.futuresSidebar.category.Market data": {
+    "message": "行情數據",
+    "description": "Category label: sidebar.futuresSidebar.category.Market data"
+  },
+  "sidebar.futuresSidebar.category.Quote collection": {
+    "message": "行情收錄",
+    "description": "Category label: sidebar.futuresSidebar.category.Quote collection"
+  },
+  "sidebar.futuresSidebar.category.Order": {
+    "message": "限價委託和市價委託",
+    "description": "Category label: sidebar.futuresSidebar.category.Order"
+  },
+  "sidebar.futuresSidebar.category.Entrust": {
+    "message": "計劃委託與止盈止損",
+    "description": "Category label: sidebar.futuresSidebar.category.Entrust"
+  },
+  "sidebar.futuresSidebar.category.User": {
+    "message": "用戶相關",
+    "description": "Category label: sidebar.futuresSidebar.category.User"
+  },
+  "sidebar.futuresSidebar.category.WEBSOCKET(V2)": {
+    "message": "行情WEBSOCKET(V2)",
+    "description": "Category label: sidebar.futuresSidebar.category.WEBSOCKET(V2)"
+  },
+  "sidebar.futuresSidebar.category.USER WEBSOCKET": {
+    "message": "用戶WEBSOCKET",
+    "description": "Category label: sidebar.futuresSidebar.category.USER WEBSOCKET"
+  }
+}

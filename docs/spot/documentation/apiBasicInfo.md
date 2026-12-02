@@ -1,0 +1,13 @@
+---
+title: "Basic information of the interface"
+sidebar_position: 2
+sidebar_label: "Basic information of the interface"
+---
+
+Due to reasons such as high latency and poor stability, it is not recommended to access the API through a proxy.
+
+GET request parameters are placed in query Params, POST request parameters are placed in request body
+
+Please set the request header information to：Content-Type=application/json
+
+For requests that start other than /public, the request message needs to be signed

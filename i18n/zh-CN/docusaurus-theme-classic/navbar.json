@@ -1,0 +1,14 @@
+{
+  "item.label.Index": {
+    "message": "首页",
+    "description": "Navbar item.label.Index"
+  },
+  "item.label.Spot": {
+    "message": "现货",
+    "description": "Navbar item.label.Spot"
+  },
+  "item.label.Futures": {
+    "message": "合约",
+    "description": "Navbar item.label.Futures"
+  }
+}

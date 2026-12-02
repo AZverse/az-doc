@@ -1,0 +1,14 @@
+{
+  "item.label.Index": {
+    "message": "首頁",
+    "description": "Navbar item.label.Index"
+  },
+  "item.label.Spot": {
+    "message": "現貨",
+    "description": "Navbar item.label.Spot"
+  },
+  "item.label.Futures": {
+    "message": "合約",
+    "description": "Navbar item.label.Futures"
+  }
+}

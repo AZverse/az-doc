@@ -1,0 +1,606 @@
+{
+  "theme.IdealImageMessage.404error": {
+    "message": "未找到圖片",
+    "description": "theme.IdealImageMessage.404error"
+  },
+  "theme.IdealImageMessage.error": {
+    "message": "出現錯誤，按一下來重試",
+    "description": "theme.IdealImageMessage.error"
+  },
+  "theme.IdealImageMessage.load": {
+    "message": "按一下以載入{sizeMessage}",
+    "description": "theme.IdealImageMessage.load"
+  },
+  "theme.IdealImageMessage.loading": {
+    "message": "載入中...",
+    "description": "theme.IdealImageMessage.loading"
+  },
+  "theme.IdealImageMessage.offline": {
+    "message": "你的瀏覽器處於離線狀態。圖片未載入",
+    "description": "theme.IdealImageMessage.offline"
+  },
+  "theme.PwaReloadPopup.closeButtonAriaLabel": {
+    "message": "關閉",
+    "description": "theme.PwaReloadPopup.closeButtonAriaLabel"
+  },
+  "theme.PwaReloadPopup.info": {
+    "message": "有可用的新版本",
+    "description": "theme.PwaReloadPopup.info"
+  },
+  "theme.PwaReloadPopup.refreshButtonText": {
+    "message": "重新整理",
+    "description": "theme.PwaReloadPopup.refreshButtonText"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "關閉",
+    "description": "theme.AnnouncementBar.closeButtonAriaLabel"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "回到頂部",
+    "description": "theme.BackToTopButton.buttonAriaLabel"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "複製成功",
+    "description": "theme.CodeBlock.copied"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "複製",
+    "description": "theme.CodeBlock.copy"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "複製程式碼至剪貼簿",
+    "description": "theme.CodeBlock.copyButtonAriaLabel"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切換自動換行",
+    "description": "theme.CodeBlock.wordWrapToggle"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "收起側邊欄分類 '{label}'",
+    "description": "theme.DocSidebarItem.collapseCategoryAriaLabel"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展開側邊欄分類 '{label}'",
+    "description": "theme.DocSidebarItem.expandCategoryAriaLabel"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "此頁已當機。",
+    "description": "theme.ErrorPageContent.title"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "重試",
+    "description": "theme.ErrorPageContent.tryAgain"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(opens in new tab)",
+    "description": "theme.IconExternalLink.ariaLabel"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主導航",
+    "description": "theme.NavBar.navAriaLabel"
+  },
+  "theme.NotFound.p1": {
+    "message": "我們沒有您要找的頁面。",
+    "description": "theme.NotFound.p1"
+  },
+  "theme.NotFound.p2": {
+    "message": "請聯絡原始連結來源網站的所有者，並通知他們連結已毀損。",
+    "description": "theme.NotFound.p2"
+  },
+  "theme.NotFound.title": {
+    "message": "找不到頁面",
+    "description": "theme.NotFound.title"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "本頁導覽",
+    "description": "theme.TOCCollapsible.toggleButtonLabel"
+  },
+  "theme.admonition.caution": {
+    "message": "警告",
+    "description": "theme.admonition.caution"
+  },
+  "theme.admonition.danger": {
+    "message": "危險",
+    "description": "theme.admonition.danger"
+  },
+  "theme.admonition.info": {
+    "message": "資訊",
+    "description": "theme.admonition.info"
+  },
+  "theme.admonition.note": {
+    "message": "備註",
+    "description": "theme.admonition.note"
+  },
+  "theme.admonition.tip": {
+    "message": "提示",
+    "description": "theme.admonition.tip"
+  },
+  "theme.admonition.warning": {
+    "message": "注意",
+    "description": "theme.admonition.warning"
+  },
+  "theme.blog.archive.description": {
+    "message": "歷史文章",
+    "description": "theme.blog.archive.description"
+  },
+  "theme.blog.archive.title": {
+    "message": "歷史文章",
+    "description": "theme.blog.archive.title"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "此作者尚未撰寫任何文章。",
+    "description": "theme.blog.author.noPosts"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "theme.blog.author.pageTitle"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "作者列表",
+    "description": "theme.blog.authorsList.pageTitle"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "檢視所有作者",
+    "description": "theme.blog.authorsList.viewAll"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "部落格文章列表分頁導覽",
+    "description": "theme.blog.paginator.navAriaLabel"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "較新的文章",
+    "description": "theme.blog.paginator.newerEntries"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "較舊的文章",
+    "description": "theme.blog.paginator.olderEntries"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "部落格文章分頁導覽",
+    "description": "theme.blog.post.paginator.navAriaLabel"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "較新一篇",
+    "description": "theme.blog.post.paginator.newerPost"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "較舊一篇",
+    "description": "theme.blog.post.paginator.olderPost"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} 篇文章",
+    "description": "theme.blog.post.plurals"
+  },
+  "theme.blog.post.readMore": {
+    "message": "閱讀更多",
+    "description": "theme.blog.post.readMore"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "閱讀 {title} 全文",
+    "description": "theme.blog.post.readMoreLabel"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "閱讀時間約 {readingTime} 分鐘",
+    "description": "theme.blog.post.readingTime.plurals"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近部落格文章導覽",
+    "description": "theme.blog.sidebar.navAriaLabel"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} 含有標籤「{tagName}」",
+    "description": "theme.blog.tagTitle"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切換淺色/深色模式（當前為{mode}）",
+    "description": "theme.colorToggle.ariaLabel"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "深色模式",
+    "description": "theme.colorToggle.ariaLabel.mode.dark"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "淺色模式",
+    "description": "theme.colorToggle.ariaLabel.mode.light"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "system mode",
+    "description": "theme.colorToggle.ariaLabel.mode.system"
+  },
+  "theme.common.editThisPage": {
+    "message": "編輯此頁",
+    "description": "theme.common.editThisPage"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading}的直接連結",
+    "description": "theme.common.headingLinkTitle"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "跳至主要内容",
+    "description": "theme.common.skipToMainContent"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "此頁面為草稿，僅在開發環境中可見，不會包含於正式版本中。",
+    "description": "theme.contentVisibility.draftBanner.message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "草稿頁",
+    "description": "theme.contentVisibility.draftBanner.title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "此頁面未列出。搜索引擎不會對其索引，只有擁有直接連結的用戶才能訪問。",
+    "description": "theme.contentVisibility.unlistedBanner.message"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "未列出頁",
+    "description": "theme.contentVisibility.unlistedBanner.title"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} 個項目",
+    "description": "theme.docs.DocCard.categoryDescription.plurals"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "主頁面",
+    "description": "theme.docs.breadcrumbs.home"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "頁面路徑",
+    "description": "theme.docs.breadcrumbs.navAriaLabel"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "文件選項卡",
+    "description": "theme.docs.paginator.navAriaLabel"
+  },
+  "theme.docs.paginator.next": {
+    "message": "下一頁",
+    "description": "theme.docs.paginator.next"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "上一頁",
+    "description": "theme.docs.paginator.previous"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "關閉導覽列",
+    "description": "theme.docs.sidebar.closeSidebarButtonAriaLabel"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "收起側邊欄",
+    "description": "theme.docs.sidebar.collapseButtonAriaLabel"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "收起側邊欄",
+    "description": "theme.docs.sidebar.collapseButtonTitle"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "展開側邊欄",
+    "description": "theme.docs.sidebar.expandButtonAriaLabel"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "展開側邊欄",
+    "description": "theme.docs.sidebar.expandButtonTitle"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "文件側邊欄",
+    "description": "theme.docs.sidebar.navAriaLabel"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "切換導覽列",
+    "description": "theme.docs.sidebar.toggleSidebarButtonAriaLabel"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged}「{tagName}」",
+    "description": "theme.docs.tagDocListPageTitle"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} 篇文件帶有標籤",
+    "description": "theme.docs.tagDocListPageTitle.nDocsTagged"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "版本：{versionLabel}",
+    "description": "theme.docs.versionBadge.label"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新版本",
+    "description": "theme.docs.versions.latestVersionLinkLabel"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新的文件請參閱 {latestVersionLink} ({versionLabel})。",
+    "description": "theme.docs.versions.latestVersionSuggestionLabel"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "此為 {siteTitle} {versionLabel} 版的文件，現已不再積極維護。",
+    "description": "theme.docs.versions.unmaintainedVersionLabel"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "此為 {siteTitle} {versionLabel} 版尚未發行的文件。",
+    "description": "theme.docs.versions.unreleasedVersionLabel"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "於 {date} ",
+    "description": "theme.lastUpdated.atDate"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "由 {user} ",
+    "description": "theme.lastUpdated.byUser"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "最後{byUser}{atDate}更新",
+    "description": "theme.lastUpdated.lastUpdatedAtBy"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Collapse the dropdown",
+    "description": "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expand the dropdown",
+    "description": "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "選擇語言",
+    "description": "theme.navbar.mobileLanguageDropdown.label"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← 回到主選單",
+    "description": "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "選擇版本",
+    "description": "theme.navbar.mobileVersionsDropdown.label"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "標籤：",
+    "description": "theme.tags.tagsListLabel"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "檢視所有標籤",
+    "description": "theme.tags.tagsPageLink"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "標籤",
+    "description": "theme.tags.tagsPageTitle"
+  },
+  "theme.Playground.liveEditor": {
+    "message": "即時編輯器",
+    "description": "theme.Playground.liveEditor"
+  },
+  "theme.Playground.buttons.reset": {
+    "message": "Reset",
+    "description": "theme.Playground.buttons.reset"
+  },
+  "theme.Playground.result": {
+    "message": "結果",
+    "description": "theme.Playground.result"
+  },
+  "theme.SearchBar.label": {
+    "message": "搜尋",
+    "description": "theme.SearchBar.label"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "查看全部 {count} 個結果",
+    "description": "theme.SearchBar.seeAll"
+  },
+  "theme.SearchModal.askAiScreen.afterToolCallText": {
+    "message": "Searched for",
+    "description": "theme.SearchModal.askAiScreen.afterToolCallText"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonCopiedText": {
+    "message": "Copied!",
+    "description": "theme.SearchModal.askAiScreen.copyButtonCopiedText"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonText": {
+    "message": "Copy",
+    "description": "theme.SearchModal.askAiScreen.copyButtonText"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonTitle": {
+    "message": "Copy",
+    "description": "theme.SearchModal.askAiScreen.copyButtonTitle"
+  },
+  "theme.SearchModal.askAiScreen.disclaimerText": {
+    "message": "Answers are generated with AI which can make mistakes. Verify responses.",
+    "description": "theme.SearchModal.askAiScreen.disclaimerText"
+  },
+  "theme.SearchModal.askAiScreen.dislikeButtonTitle": {
+    "message": "Dislike",
+    "description": "theme.SearchModal.askAiScreen.dislikeButtonTitle"
+  },
+  "theme.SearchModal.askAiScreen.duringToolCallText": {
+    "message": "Searching for ",
+    "description": "theme.SearchModal.askAiScreen.duringToolCallText"
+  },
+  "theme.SearchModal.askAiScreen.likeButtonTitle": {
+    "message": "Like",
+    "description": "theme.SearchModal.askAiScreen.likeButtonTitle"
+  },
+  "theme.SearchModal.askAiScreen.preToolCallText": {
+    "message": "Searching...",
+    "description": "theme.SearchModal.askAiScreen.preToolCallText"
+  },
+  "theme.SearchModal.askAiScreen.relatedSourcesText": {
+    "message": "Related sources",
+    "description": "theme.SearchModal.askAiScreen.relatedSourcesText"
+  },
+  "theme.SearchModal.askAiScreen.thanksForFeedbackText": {
+    "message": "Thanks for your feedback!",
+    "description": "theme.SearchModal.askAiScreen.thanksForFeedbackText"
+  },
+  "theme.SearchModal.askAiScreen.thinkingText": {
+    "message": "Thinking...",
+    "description": "theme.SearchModal.askAiScreen.thinkingText"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "你可能需要檢查網路連線。",
+    "description": "theme.SearchModal.errorScreen.helpText"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "無法獲取結果",
+    "description": "theme.SearchModal.errorScreen.titleText"
+  },
+  "theme.SearchModal.footer.backToSearchText": {
+    "message": "Back to search",
+    "description": "theme.SearchModal.footer.backToSearchText"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "Esc 鍵",
+    "description": "theme.SearchModal.footer.closeKeyAriaLabel"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "關閉",
+    "description": "theme.SearchModal.footer.closeText"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "向下鍵",
+    "description": "theme.SearchModal.footer.navigateDownKeyAriaLabel"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "導航",
+    "description": "theme.SearchModal.footer.navigateText"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "向上鍵",
+    "description": "theme.SearchModal.footer.navigateUpKeyAriaLabel"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "搜尋提供",
+    "description": "theme.SearchModal.footer.searchByText"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "Enter 鍵",
+    "description": "theme.SearchModal.footer.selectKeyAriaLabel"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "選中",
+    "description": "theme.SearchModal.footer.selectText"
+  },
+  "theme.SearchModal.footer.submitQuestionText": {
+    "message": "Submit question",
+    "description": "theme.SearchModal.footer.submitQuestionText"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "沒有結果：",
+    "description": "theme.SearchModal.noResultsScreen.noResultsText"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "請告知我們。",
+    "description": "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "認為這個查詢應該有結果？",
+    "description": "theme.SearchModal.noResultsScreen.reportMissingResultsText"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "試試搜尋",
+    "description": "theme.SearchModal.noResultsScreen.suggestedQueryText"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "搜尋文檔",
+    "description": "theme.SearchModal.placeholder"
+  },
+  "theme.SearchModal.resultsScreen.askAiPlaceholder": {
+    "message": "Ask AI: ",
+    "description": "theme.SearchModal.resultsScreen.askAiPlaceholder"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonAriaLabel": {
+    "message": "Back to keyword search",
+    "description": "theme.SearchModal.searchBox.backToKeywordSearchButtonAriaLabel"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonText": {
+    "message": "Back to keyword search",
+    "description": "theme.SearchModal.searchBox.backToKeywordSearchButtonText"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "取消",
+    "description": "theme.SearchModal.searchBox.cancelButtonText"
+  },
+  "theme.SearchModal.searchBox.enterKeyHint": {
+    "message": "search",
+    "description": "theme.SearchModal.searchBox.enterKeyHint"
+  },
+  "theme.SearchModal.searchBox.enterKeyHintAskAi": {
+    "message": "enter",
+    "description": "theme.SearchModal.searchBox.enterKeyHintAskAi"
+  },
+  "theme.SearchModal.searchBox.placeholderText": {
+    "message": "Search docs",
+    "description": "theme.SearchModal.searchBox.placeholderText"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAi": {
+    "message": "Ask another question...",
+    "description": "theme.SearchModal.searchBox.placeholderTextAskAi"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAiStreaming": {
+    "message": "Answering...",
+    "description": "theme.SearchModal.searchBox.placeholderTextAskAiStreaming"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "清除查詢",
+    "description": "theme.SearchModal.searchBox.resetButtonTitle"
+  },
+  "theme.SearchModal.searchBox.searchInputLabel": {
+    "message": "Search",
+    "description": "theme.SearchModal.searchBox.searchInputLabel"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "收藏",
+    "description": "theme.SearchModal.startScreen.favoriteSearchesTitle"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "沒有最近的搜尋",
+    "description": "theme.SearchModal.startScreen.noRecentSearchesText"
+  },
+  "theme.SearchModal.startScreen.recentConversationsTitle": {
+    "message": "Recent conversations",
+    "description": "theme.SearchModal.startScreen.recentConversationsTitle"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "最近搜尋",
+    "description": "theme.SearchModal.startScreen.recentSearchesTitle"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "從收藏列表中刪除這個搜尋",
+    "description": "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle"
+  },
+  "theme.SearchModal.startScreen.removeRecentConversationButtonTitle": {
+    "message": "Remove this conversation from history",
+    "description": "theme.SearchModal.startScreen.removeRecentConversationButtonTitle"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "從歷史記錄中刪除這個搜尋",
+    "description": "theme.SearchModal.startScreen.removeRecentSearchButtonTitle"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "保存這個搜尋",
+    "description": "theme.SearchModal.startScreen.saveRecentSearchButtonTitle"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "由 Algolia 提供",
+    "description": "theme.SearchPage.algoliaLabel"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "找到 {count} 份文件",
+    "description": "theme.SearchPage.documentsFound.plurals"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "在文件中搜尋",
+    "description": "theme.SearchPage.emptyResultsTitle"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」的搜尋結果",
+    "description": "theme.SearchPage.existingResultsTitle"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "正在取得新的搜尋結果...",
+    "description": "theme.SearchPage.fetchingNewResults"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "搜尋",
+    "description": "theme.SearchPage.inputLabel"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "在此輸入搜尋詞",
+    "description": "theme.SearchPage.inputPlaceholder"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "未找到結果",
+    "description": "theme.SearchPage.noResultsText"
+  }
+}
