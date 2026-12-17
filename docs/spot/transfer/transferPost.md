@@ -6,7 +6,7 @@ sidebar_label: "Transfer between user business systems"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/balance/transfer`</span>
+<span class="api-path">`/spot/balance/transfer`</span>
 
 #### Parameters
 

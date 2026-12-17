@@ -6,7 +6,7 @@ sidebar_label: "根據profitId查詢止盈止損"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/profit-detail`</span>
+<span class="api-path">`/future/trade/v1/entrust/profit-detail`</span>
 
 #### **限流規則**
 
@@ -22,7 +22,7 @@ sidebar_label: "根據profitId查詢止盈止損"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

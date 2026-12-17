@@ -6,7 +6,7 @@ sidebar_label: "Query historical orders"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/history-order`</span>
+<span class="api-path">`/spot/history-order`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

@@ -6,7 +6,7 @@ sidebar_label: "创建跟踪委托"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/create-track`</span>
+<span class="api-path">`/future/trade/v1/entrust/create-track`</span>
 
 #### **限流规则**
 

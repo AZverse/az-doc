@@ -6,7 +6,7 @@ sidebar_label: "Withdraw"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/withdraw`</span>
+<span class="api-path">`/spot/withdraw`</span>
 
 Note: The parameters are placed in the body in the form of json
 

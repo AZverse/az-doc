@@ -6,7 +6,7 @@ sidebar_label: "Get a single currency asset"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balance`</span>
+<span class="api-path">`/spot/balance`</span>
 
 #### Parameters
 

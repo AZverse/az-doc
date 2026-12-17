@@ -6,7 +6,7 @@ sidebar_label: "获取充值地址"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/deposit/address`</span>
+<span class="api-path">`/spot/deposit/address`</span>
 
 #### 请求参数
 

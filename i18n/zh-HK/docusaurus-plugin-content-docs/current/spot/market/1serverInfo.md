@@ -6,7 +6,7 @@ sidebar_label: "獲取服務器時間"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/time`</span>
+<span class="api-path">`/spot/public/time`</span>
 
 **Response**
 

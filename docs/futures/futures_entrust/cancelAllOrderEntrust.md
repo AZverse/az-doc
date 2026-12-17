@@ -6,7 +6,7 @@ sidebar_label: "Cancel All Orders and Trigger Orders"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/order-entrust/cancel-all`</span>
+<span class="api-path">`/future/trade/v1/order-entrust/cancel-all`</span>
 
 #### **Limit Flow Rules**
 

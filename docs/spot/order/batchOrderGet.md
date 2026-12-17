@@ -6,7 +6,7 @@ sidebar_label: "Get batch"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/batch-order`</span>
+<span class="api-path">`/spot/batch-order`</span>
 
 reponse field information, refer to the Get single interface
 

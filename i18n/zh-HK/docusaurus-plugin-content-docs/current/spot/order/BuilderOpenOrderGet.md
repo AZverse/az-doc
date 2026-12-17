@@ -6,7 +6,7 @@ sidebar_label: "builder掛單查詢"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/builder-order/open-list`</span>
+<span class="api-path">`/spot/builder-order/open-list`</span>
 
 #### **限流規則**
 10/s/apikey

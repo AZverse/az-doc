@@ -6,7 +6,7 @@ sidebar_label: "获取用户账务流水"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/balance/bills`</span>
+<span class="api-path">`/future/user/v1/balance/bills`</span>
 
 #### **限流规则**
 

@@ -6,7 +6,7 @@ sidebar_label: "修改計劃反手"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/update-reverse-plan`</span>
+<span class="api-path">`/future/trade/v1/entrust/update-reverse-plan`</span>
 
 #### **限流規則**
 

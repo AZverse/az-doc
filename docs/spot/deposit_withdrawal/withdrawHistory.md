@@ -6,7 +6,7 @@ sidebar_label: "Withdrawal history"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/withdraw/history`</span>
+<span class="api-path">`/spot/withdraw/history`</span>
 
 #### **Time range rules**
 

@@ -6,7 +6,7 @@ sidebar_label: "Batch Order Placement and Cancellation"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/order/batch`</span>
+<span class="api-path">`/future/trade/v1/order/batch`</span>
 
 #### **Note**
 

@@ -6,7 +6,7 @@ sidebar_label: "Submit batch order"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/batch-order`</span>
+<span class="api-path">`/spot/batch-order`</span>
 
 #### **Limit Flow Rules**
 30/s/apikey

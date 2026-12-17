@@ -6,7 +6,7 @@ sidebar_label: "Cancel Reverse Trigger Orders"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/cancel-reverse-plan`</span>
+<span class="api-path">`/future/trade/v1/entrust/cancel-reverse-plan`</span>
 
 #### **Limit Flow Rules**
 

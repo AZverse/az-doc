@@ -6,7 +6,7 @@ sidebar_label: "單筆查詢"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/order`</span>
+<span class="api-path">`/spot/order`</span>
 
 #### 請求參數
 

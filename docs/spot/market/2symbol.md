@@ -6,7 +6,7 @@ sidebar_label: "Get symbol information"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/symbol`</span>
+<span class="api-path">`/spot/public/symbol`</span>
 
 #### **Limit Flow Rules**
 

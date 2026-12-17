@@ -6,7 +6,7 @@ sidebar_label: "Cancell batch order"
 
 <span class="api-method api-delete">DELETE</span>
 
-<span class="api-path">`/az/spot/batch-order`</span>
+<span class="api-path">`/spot/batch-order`</span>
 
 Note: The parameters should be placed in the request body in the form of json
 

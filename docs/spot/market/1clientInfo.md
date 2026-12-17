@@ -6,7 +6,7 @@ sidebar_label: "Get client ip"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/client`</span>
+<span class="api-path">`/spot/public/client`</span>
 
 **Response**
 

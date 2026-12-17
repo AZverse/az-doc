@@ -39,10 +39,10 @@ An HTTP 403 with an HTML page instead of JSON means the request was blocked befo
 Spot needs the method segment and four items in the header part.
 
 ```text
-❌ validate-appkey=..&validate-timestamp=..#POST#/az/spot/order#{...}                     (futures-style header part)
-❌ validate-algorithms=..&validate-appkey=..&validate-recvwindow=..&validate-timestamp=..#/az/spot/order#{...}   (no method)
-❌ ...#post#/az/spot/order#{...}                                                            (method in lower case)
-✅ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#POST#/az/spot/order#{...}
+❌ validate-appkey=..&validate-timestamp=..#POST#/spot/order#{...}                     (futures-style header part)
+❌ validate-algorithms=..&validate-appkey=..&validate-recvwindow=..&validate-timestamp=..#/spot/order#{...}   (no method)
+❌ ...#post#/spot/order#{...}                                                            (method in lower case)
+✅ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#POST#/spot/order#{...}
 ```
 
 ## 2. The HTTP library re-serializes the body
@@ -93,8 +93,8 @@ If you send a body, it is part of the string to sign, even when it is `{}`.
 
 ```text
 sent body : {}
-❌ original : ...#POST#/az/spot/...
-✅ original : ...#POST#/az/spot/...#{}
+❌ original : ...#POST#/spot/...
+✅ original : ...#POST#/spot/...#{}
 ```
 
 ## 6. Query string problems
@@ -102,9 +102,9 @@ sent body : {}
 The query segment is built from the **decoded** values, sorted by key in ASCII order, and placed in its own `#` segment.
 
 ```text
-request URL : /az/spot/balance?currency=usdt
-❌ ...#GET#/az/spot/balance?currency=usdt      (query glued to the path)
-✅ ...#GET#/az/spot/balance#currency=usdt
+request URL : /spot/balance?currency=usdt
+❌ ...#GET#/spot/balance?currency=usdt      (query glued to the path)
+✅ ...#GET#/spot/balance#currency=usdt
 
 request URL : ...?symbol=btc_usdt&Limit=10&endTime=1700000000000
 ❌ symbol=btc_usdt&Limit=10&endTime=1700000000000   (not sorted)
@@ -126,9 +126,9 @@ request URL : ...?symbols=btc_usdt%2Ceth_usdt
 The path in the string to sign must be the path that is actually requested.
 
 ```text
-❌ https://s-api.azverse.xyz/az/spot/order          (host included)
-❌ signed /az/spot/order   requested /az/spot/order/   (trailing slash differs)
-✅ /az/spot/order
+❌ https://s-api.azverse.xyz/spot/order          (host included)
+❌ signed /spot/order   requested /spot/order/   (trailing slash differs)
+✅ /spot/order
 ```
 
 ## 8. Timestamp problems

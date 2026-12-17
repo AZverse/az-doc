@@ -6,7 +6,7 @@ sidebar_label: "获取深度数据（非 RPI）"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/depth`</span>
+<span class="api-path">`/spot/public/depth`</span>
 
 > **非 RPI 深度。** 本接口只返回普通挂单，**不包含** RPI 订单。如需包含 RPI 订单的深度，请见 [获取 RPI 深度数据](./3depthRpi.md)。
 

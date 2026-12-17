@@ -6,7 +6,7 @@ sidebar_label: "Alter Stop Limit"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/update-profit-stop`</span>
+<span class="api-path">`/future/trade/v1/entrust/update-profit-stop`</span>
 
 #### **Limit Flow Rules**
 

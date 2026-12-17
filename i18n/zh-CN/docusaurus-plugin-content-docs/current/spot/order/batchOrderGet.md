@@ -6,7 +6,7 @@ sidebar_label: "批量获取"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/batch-order`</span>
+<span class="api-path">`/spot/batch-order`</span>
 
 reponse 字段信息参考单笔订单获取接口
 

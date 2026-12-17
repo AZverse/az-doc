@@ -6,7 +6,7 @@ sidebar_label: "取消收藏交易对"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/user/collection/cancel`</span>
+<span class="api-path">`/future/user/v1/user/collection/cancel`</span>
 
 #### **限流规则**
 

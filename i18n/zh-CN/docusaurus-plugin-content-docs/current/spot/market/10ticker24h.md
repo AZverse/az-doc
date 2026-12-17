@@ -6,7 +6,7 @@ sidebar_label: "获取24h统计ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker/24h`</span>
+<span class="api-path">`/spot/public/ticker/24h`</span>
 
 #### **限流规则**
 

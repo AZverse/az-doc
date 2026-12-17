@@ -6,7 +6,7 @@ sidebar_label: "充值歷史"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/deposit/history`</span>
+<span class="api-path">`/spot/deposit/history`</span>
 
 #### 請求參數
 

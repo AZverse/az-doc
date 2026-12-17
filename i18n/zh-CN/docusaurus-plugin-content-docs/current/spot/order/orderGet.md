@@ -6,7 +6,7 @@ sidebar_label: "单笔获取"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/order/{orderId}`</span>
+<span class="api-path">`/spot/order/{orderId}`</span>
 
 #### 请求参数
 

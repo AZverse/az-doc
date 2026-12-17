@@ -6,7 +6,7 @@ sidebar_label: "获取最优挂单ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker/book`</span>
+<span class="api-path">`/spot/public/ticker/book`</span>
 
 #### **限流规则**
 

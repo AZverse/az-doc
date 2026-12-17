@@ -6,7 +6,7 @@ sidebar_label: "Change Position Type"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/position/change-type`</span>
+<span class="api-path">`/future/user/v1/position/change-type`</span>
 
 #### **Limit Flow Rules**
 

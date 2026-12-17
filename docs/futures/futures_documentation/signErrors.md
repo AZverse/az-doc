@@ -94,8 +94,8 @@ If you send a body, it is part of the string to sign, even when it is `{}`.
 
 ```text
 sent body : {}
-❌ original : validate-appkey=..&validate-timestamp=..#/az/future/...
-✅ original : validate-appkey=..&validate-timestamp=..#/az/future/...#{}
+❌ original : validate-appkey=..&validate-timestamp=..#/future/...
+✅ original : validate-appkey=..&validate-timestamp=..#/future/...#{}
 ```
 
 ## 7. Using the spot signing rules
@@ -103,9 +103,9 @@ sent body : {}
 Futures has no method segment and only two items in the header part.
 
 ```text
-❌ ...#POST#/az/future/trade/v1/order/create#{...}
-❌ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#/az/future/...
-✅ validate-appkey=..&validate-timestamp=..#/az/future/trade/v1/order/create#{...}
+❌ ...#POST#/future/trade/v1/order/create#{...}
+❌ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#/future/...
+✅ validate-appkey=..&validate-timestamp=..#/future/trade/v1/order/create#{...}
 ```
 
 ## 8. Query string problems
@@ -133,10 +133,9 @@ request URL : ...?symbols=btc_usdt%2Ceth_usdt
 The path in the string to sign must be the path that is actually requested.
 
 ```text
-❌ https://f-api.azverse.xyz/az/future/trade/v1/order/create   (host included)
-❌ /future/trade/v1/order/create                               (missing /az prefix — the request does not reach the API)
-❌ signed /az/future/.../create   requested /az/future/.../create/   (trailing slash differs)
-✅ /az/future/trade/v1/order/create
+❌ https://f-api.azverse.xyz/future/trade/v1/order/create   (host included)
+❌ signed /future/.../create   requested /future/.../create/   (trailing slash differs)
+✅ /future/trade/v1/order/create
 ```
 
 ## 10. Timestamp problems

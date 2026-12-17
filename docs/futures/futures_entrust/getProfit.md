@@ -6,7 +6,7 @@ sidebar_label: "See Stop Limit"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/profit-list`</span>
+<span class="api-path">`/future/trade/v1/entrust/profit-list`</span>
 
 #### **Limit Flow Rules**
 
@@ -32,7 +32,7 @@ sidebar_label: "See Stop Limit"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

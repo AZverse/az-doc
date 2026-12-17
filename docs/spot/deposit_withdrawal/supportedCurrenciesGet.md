@@ -6,7 +6,7 @@ sidebar_label: "Get information of currencies (available for deposit and withdra
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/wallet/support/currency`</span>
+<span class="api-path">`/spot/public/wallet/support/currency`</span>
 
 #### **Remark**
 The currency and chain in the response need to be used in other deposit/withdrawal API

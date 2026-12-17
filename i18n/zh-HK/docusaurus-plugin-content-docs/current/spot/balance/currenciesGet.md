@@ -6,7 +6,7 @@ sidebar_label: "獲取幣種信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/currencies`</span>
+<span class="api-path">`/spot/public/currencies`</span>
 
 #### 請求參數
 

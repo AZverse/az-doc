@@ -6,7 +6,7 @@ sidebar_label: "Create track"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/create-track`</span>
+<span class="api-path">`/future/trade/v1/entrust/create-track`</span>
 
 #### **Limit Flow Rules**
 

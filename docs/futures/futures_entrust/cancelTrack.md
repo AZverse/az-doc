@@ -6,7 +6,7 @@ sidebar_label: "Cancel single track"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/cancel-track`</span>
+<span class="api-path">`/future/trade/v1/entrust/cancel-track`</span>
 
 #### **Limit Flow Rules**
 

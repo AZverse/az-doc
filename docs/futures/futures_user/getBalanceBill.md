@@ -6,7 +6,7 @@ sidebar_label: "Get User's Account Flow Information"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/balance/bills`</span>
+<span class="api-path">`/future/user/v1/balance/bills`</span>
 
 #### **Limit Flow Rules**
 

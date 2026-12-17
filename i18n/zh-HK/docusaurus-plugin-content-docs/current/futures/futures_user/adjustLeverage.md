@@ -6,7 +6,7 @@ sidebar_label: "調整槓桿倍數"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/position/adjust-leverage`</span>
+<span class="api-path">`/future/user/v1/position/adjust-leverage`</span>
 
 #### **限流規則**
 

@@ -6,7 +6,7 @@ sidebar_label: "獲取token接口"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/ws-token`</span>
+<span class="api-path">`/spot/ws-token`</span>
 
 #### **限流規則**
 1/10s/apikey

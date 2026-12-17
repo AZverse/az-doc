@@ -6,7 +6,7 @@ sidebar_label: "獲取持倉信息（做市商）"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/cache/v1/positions`</span>
+<span class="api-path">`/future/cache/v1/positions`</span>
 
 #### **備註**
 

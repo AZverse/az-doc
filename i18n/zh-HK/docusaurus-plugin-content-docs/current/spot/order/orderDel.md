@@ -6,7 +6,7 @@ sidebar_label: "單筆撤單"
 
 <span class="api-method api-delete">DELETE</span>
 
-<span class="api-path">`/az/spot/order/{orderId}`</span>
+<span class="api-path">`/spot/order/{orderId}`</span>
 
 #### 請求參數
 

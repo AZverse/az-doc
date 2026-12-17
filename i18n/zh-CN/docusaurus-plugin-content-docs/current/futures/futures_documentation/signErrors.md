@@ -94,8 +94,8 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 
 ```text
 发送的 body : {}
-❌ original : validate-appkey=..&validate-timestamp=..#/az/future/...
-✅ original : validate-appkey=..&validate-timestamp=..#/az/future/...#{}
+❌ original : validate-appkey=..&validate-timestamp=..#/future/...
+✅ original : validate-appkey=..&validate-timestamp=..#/future/...#{}
 ```
 
 ## 7. 套用了现货的签名规则 {#7-using-the-spot-signing-rules}
@@ -103,9 +103,9 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 合约没有 method 段，请求头部分也只有两项。
 
 ```text
-❌ ...#POST#/az/future/trade/v1/order/create#{...}
-❌ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#/az/future/...
-✅ validate-appkey=..&validate-timestamp=..#/az/future/trade/v1/order/create#{...}
+❌ ...#POST#/future/trade/v1/order/create#{...}
+❌ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#/future/...
+✅ validate-appkey=..&validate-timestamp=..#/future/trade/v1/order/create#{...}
 ```
 
 ## 8. query 字符串问题 {#8-query-string-problems}
@@ -133,10 +133,9 @@ query 段由**解码后**的值构成，按参数名的 ASCII 顺序排序。
 待签名串中的 path 必须是实际请求的路径。
 
 ```text
-❌ https://f-api.azverse.xyz/az/future/trade/v1/order/create   （包含了 host）
-❌ /future/trade/v1/order/create                               （缺少 /az 前缀——请求到达不了 API）
-❌ 签名 /az/future/.../create   请求 /az/future/.../create/   （末尾斜杠不一致）
-✅ /az/future/trade/v1/order/create
+❌ https://f-api.azverse.xyz/future/trade/v1/order/create   （包含了 host）
+❌ 签名 /future/.../create   请求 /future/.../create/   （末尾斜杠不一致）
+✅ /future/trade/v1/order/create
 ```
 
 ## 10. 时间戳问题 {#10-timestamp-problems}

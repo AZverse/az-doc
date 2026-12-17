@@ -6,7 +6,7 @@ sidebar_label: "Query builder user list"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/api/stats/v1/builder/user-list`</span>
+<span class="api-path">`/api/stats/v1/builder/user-list`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

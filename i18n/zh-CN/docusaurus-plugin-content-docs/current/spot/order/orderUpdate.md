@@ -6,7 +6,7 @@ sidebar_label: "单笔改单（限价）"
 
 <span class="api-method api-put">PUT</span>
 
-<span class="api-path">`/az/spot/order/{orderId}`</span>
+<span class="api-path">`/spot/order/{orderId}`</span>
 
 #### **限流规则**
 50/s/apikey

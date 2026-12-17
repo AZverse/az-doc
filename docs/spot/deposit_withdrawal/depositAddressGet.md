@@ -6,7 +6,7 @@ sidebar_label: "Get the deposit address"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/deposit/address`</span>
+<span class="api-path">`/spot/deposit/address`</span>
 
 #### Parameters
 

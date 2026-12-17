@@ -6,7 +6,7 @@ sidebar_label: "Get Trading Pair Information of Kline"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/kline`</span>
+<span class="api-path">`/future/market/v1/public/q/kline`</span>
 
 Note：This method does not require a signature.
 

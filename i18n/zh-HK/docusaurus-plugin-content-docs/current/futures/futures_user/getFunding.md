@@ -6,7 +6,7 @@ sidebar_label: "獲取資金費用"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/balance/funding-rate-list`</span>
+<span class="api-path">`/future/user/v1/balance/funding-rate-list`</span>
 
 #### **限流規則**
 

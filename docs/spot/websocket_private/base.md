@@ -19,7 +19,7 @@ sidebar_label: "General WSS information"
 #### **Protocol**
 
 
-* The token is carried **on the handshake** (there is no LOGIN message any more). Fetch it from `/az/spot/ws-token` and pass it as `?token=<accessToken>` (or `?zToken=`) in the query string, or as a `token` / `zToken` cookie, or as an `Authorization: Bearer <accessToken>` header.
+* The token is carried **on the handshake** (there is no LOGIN message any more). Fetch it from `/spot/ws-token` and pass it as `?token=<accessToken>` (or `?zToken=`) in the query string, or as a `token` / `zToken` cookie, or as an `Authorization: Bearer <accessToken>` header.
 
 * Authentication is **fail-closed**: a missing / invalid / expired token, or a wrong path, is rejected with HTTP `401` and the connection is closed.
 

@@ -6,7 +6,7 @@ sidebar_label: "委托当前挂单查询"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/open`</span>
+<span class="api-path">`/spot/entrust-order/open`</span>
 
 #### **限流规则**
 10/s/apikey

@@ -6,7 +6,7 @@ sidebar_label: "委托单笔获取"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/{entrustOrderId}`</span>
+<span class="api-path">`/spot/entrust-order/{entrustOrderId}`</span>
 
 #### 请求参数
 

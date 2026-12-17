@@ -6,7 +6,7 @@ sidebar_label: "查詢歷史成交列表"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/trade/history`</span>
+<span class="api-path">`/spot/public/trade/history`</span>
 
 #### **限流規則**
 10/s/ip

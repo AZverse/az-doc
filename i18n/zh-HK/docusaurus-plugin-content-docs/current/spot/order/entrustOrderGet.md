@@ -6,7 +6,7 @@ sidebar_label: "委託單筆獲取"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/{entrustOrderId}`</span>
+<span class="api-path">`/spot/entrust-order/{entrustOrderId}`</span>
 
 #### 請求參數
 

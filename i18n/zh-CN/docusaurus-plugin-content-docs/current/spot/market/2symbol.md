@@ -6,7 +6,7 @@ sidebar_label: "获取交易对信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/symbol`</span>
+<span class="api-path">`/spot/public/symbol`</span>
 
 #### **限流规则**
 

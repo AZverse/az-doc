@@ -6,7 +6,7 @@ sidebar_label: "Query entrust historical orders"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/history`</span>
+<span class="api-path">`/spot/entrust-order/history`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

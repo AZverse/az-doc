@@ -6,7 +6,7 @@ sidebar_label: "Get the best pending order ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker/book`</span>
+<span class="api-path">`/spot/public/ticker/book`</span>
 
 #### **Limit Flow Rules**
 

@@ -6,7 +6,7 @@ sidebar_label: "Withdraw Detail"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/withdraw`</span>
+<span class="api-path">`/spot/withdraw`</span>
 
 #### **Limit Flow Rules**
 

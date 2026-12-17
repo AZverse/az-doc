@@ -6,7 +6,7 @@ sidebar_label: "獲取交易對的深度信息（非 RPI）"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/depth`</span>
+<span class="api-path">`/future/market/v1/public/q/depth`</span>
 
 > **非 RPI 深度。** 本接口只返回普通掛單，**不包含** RPI 訂單。如需包含 RPI 訂單的深度，請見 [獲取交易對的 RPI 深度信息](./getDepthRpi.md)。
 
@@ -24,7 +24,7 @@ sidebar_label: "獲取交易對的深度信息（非 RPI）"
 
 ```java
 public void getDepth() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/q/depth?symbol=btc_usdt&level=20");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/q/depth?symbol=btc_usdt&level=20");
 	System.out.println(text);
 }
 ```

@@ -6,7 +6,7 @@ sidebar_label: "委託下單（止盈止損/跟蹤委託）"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/entrust-order`</span>
+<span class="api-path">`/spot/entrust-order`</span>
 
 #### **備註**
 ENTRUST_PROFIT 爲止盈止損委託，由 triggerPrice 觸發；ENTRUST_TRACK 爲跟蹤委託，由 activePrice/turnRate/priceDiff 驅動。

@@ -6,7 +6,7 @@ sidebar_label: "Get single entrust order"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/{entrustOrderId}`</span>
+<span class="api-path">`/spot/entrust-order/{entrustOrderId}`</span>
 
 #### Parameters
 

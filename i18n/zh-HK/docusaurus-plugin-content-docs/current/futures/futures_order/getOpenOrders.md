@@ -6,7 +6,7 @@ sidebar_label: "查詢未完成訂單（做市商）"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/cache/v1/open-orders`</span>
+<span class="api-path">`/future/cache/v1/open-orders`</span>
 
 #### **備註**
 
@@ -28,7 +28,7 @@ sidebar_label: "查詢未完成訂單（做市商）"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

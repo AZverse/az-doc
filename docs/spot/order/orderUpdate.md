@@ -6,7 +6,7 @@ sidebar_label: "Update Order(Limit)"
 
 <span class="api-method api-put">PUT</span>
 
-<span class="api-path">`/az/spot/order/{orderId}`</span>
+<span class="api-path">`/spot/order/{orderId}`</span>
 
 #### **Limit Flow Rules**
 50/s/apikey

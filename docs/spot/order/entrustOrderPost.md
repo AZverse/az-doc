@@ -6,7 +6,7 @@ sidebar_label: "Submit entrust order (TP/SL & tracking)"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/entrust-order`</span>
+<span class="api-path">`/spot/entrust-order`</span>
 
 #### **Remark**
 ENTRUST_PROFIT is for take-profit/stop-loss orders, triggered by triggerPrice; ENTRUST_TRACK is for tracking orders, driven by activePrice/turnRate/priceDiff.

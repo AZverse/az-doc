@@ -6,7 +6,7 @@ sidebar_label: "獲取單個幣種資產"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balance`</span>
+<span class="api-path">`/spot/balance`</span>
 
 #### 請求參數
 

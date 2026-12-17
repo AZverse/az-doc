@@ -6,7 +6,7 @@ sidebar_label: "Create Orders"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/order/create`</span>
+<span class="api-path">`/future/trade/v1/order/create`</span>
 
 #### **OrigQty Calculation Formula**
 
@@ -16,7 +16,7 @@ origQty = (Balance * Percent * Leverage ) / Mark_price
 
 ###### **Explain**
 
-    Balance : (walletBalance - openOrderMarginFrozen) , api: /az/future/user/v1/compat/balance/list  
+    Balance : (walletBalance - openOrderMarginFrozen) , api: /future/user/v1/compat/balance/list  
 
     Percent : user input , exp: 0.2 
 
@@ -24,7 +24,7 @@ origQty = (Balance * Percent * Leverage ) / Mark_price
 
     Mark_price : current symobl mark price , exp: 88888 (btc_usdt) 
 
-    baseCoinPrecision : decimal precision kept for origQty (base coin) , api: /az/future/market/v1/public/symbol/detail  
+    baseCoinPrecision : decimal precision kept for origQty (base coin) , api: /future/market/v1/public/symbol/detail  
 
 ###### **Example**
 10000 * 0.2 * 20 / 88888 = 0.45 (kept to baseCoinPrecision)
@@ -46,12 +46,13 @@ origQty = (Balance * Percent * Leverage ) / Mark_price
 | triggerProfitPrice | `number` | false | N/A | Stop profit price |  |
 | triggerStopPrice | `number` | false | N/A | Stop loss price |  |
 | positionSide | `string` | true | N/A | Position side:LONG;SHORT | LONG;SHORT |
+| newOrderRespType | `string` | false | ACK | Response type:ACK returns the order id once accepted;RESULT waits up to 1 second for MARKET and IOC/FOK LIMIT orders and returns the final order state (see below) | ACK;RESULT |
 
 **Java**
 
 ```java
 public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
 	System.out.println(text);
 }
 ```
@@ -66,6 +67,41 @@ public void getKLine() {
   },
   "msgInfo": "success",
   "result": "554845056780618880",  //Order Id
+  "returnCode": 0
+}
+```
+
+#### **newOrderRespType=RESULT**
+
+- Omitted or `ACK`: unchanged, `result` is the order id string.
+- `RESULT`: once accepted, `result` is an order object (see Response (RESULT)). MARKET orders and LIMIT orders with `timeInForce` `IOC` / `FOK` wait up to 1 second and return the final state; other orders (e.g. GTC) return immediately with `state` `NEW`.
+- `state` `FILLED` / `CANCELED` / `REJECTED` is final: `executedQty` (filled quantity) / `avgPrice` (average fill price) / `cumQuote` (filled amount) are final values; `CANCELED` comes with `cancelReason`, e.g. `IOC_REMAINDER` (unfilled IOC remainder cancelled) or `FOK_NOT_FILLABLE` (FOK could not be fully filled).
+- `state` `NEW`: the final state was not available within 1 second; use the WS order push or the order query API to get it.
+- Differences from Binance: the unfilled part of IOC/FOK is `CANCELED` with `cancelReason` (Binance: `EXPIRED`); `FULL` is not supported.
+- Any other value returns error code `invalid_params`; a rejected order returns the same response as without this parameter.
+- When retrying with the same `clientOrderId`, keep the parameters identical: a duplicate returns the first order's current state (`duplicate: true`) without waiting again.
+
+**Response (RESULT)**
+
+```json
+{
+  "error": null,
+  "msgInfo": "success",
+  "result": {
+    "orderId": "703665590157735680",
+    "state": "FILLED",  //NEW;FILLED;CANCELED;REJECTED
+    "symbol": "btc_usdt",
+    "orderSide": "BUY",
+    "positionSide": "LONG",
+    "orderType": "MARKET",
+    "origQty": "0.01",
+    "executedQty": "0.01",
+    "avgPrice": "44425.61",
+    "cumQuote": "444.2561",  //cancelReason is added when CANCELED; empty fields are omitted
+    "marginFrozen": "0",
+    "ts": 1797468950334,
+    "duplicate": false
+  },
   "returnCode": 0
 }
 ```

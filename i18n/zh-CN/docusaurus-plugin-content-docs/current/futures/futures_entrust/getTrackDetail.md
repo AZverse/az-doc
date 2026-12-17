@@ -6,7 +6,7 @@ sidebar_label: "查询单个跟踪委托"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/track-detail`</span>
+<span class="api-path">`/future/trade/v1/entrust/track-detail`</span>
 
 #### **限流规则**
 
@@ -22,7 +22,7 @@ sidebar_label: "查询单个跟踪委托"
 
 ```java
 public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/entrust/track-detail");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-detail");
 	System.out.println(text);
 }
 ```

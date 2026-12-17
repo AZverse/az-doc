@@ -6,7 +6,7 @@ sidebar_label: "成交查询"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/trade`</span>
+<span class="api-path">`/spot/trade`</span>
 
 #### 请求参数
 

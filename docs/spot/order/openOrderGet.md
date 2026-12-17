@@ -6,7 +6,7 @@ sidebar_label: "Query the current pending order"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/open-order`</span>
+<span class="api-path">`/spot/open-order`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

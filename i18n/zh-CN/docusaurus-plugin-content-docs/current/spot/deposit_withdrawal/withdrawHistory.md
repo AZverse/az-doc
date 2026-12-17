@@ -6,7 +6,7 @@ sidebar_label: "提现历史"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/withdraw/history`</span>
+<span class="api-path">`/spot/withdraw/history`</span>
 
 #### **时间范围规则**
 

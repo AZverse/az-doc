@@ -6,7 +6,7 @@ sidebar_label: "查询历史计划反手"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/reverse-plan-list-history`</span>
+<span class="api-path">`/future/trade/v1/entrust/reverse-plan-list-history`</span>
 
 #### **限流规则**
 

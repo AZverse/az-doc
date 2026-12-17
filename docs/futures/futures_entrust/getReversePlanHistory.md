@@ -6,7 +6,7 @@ sidebar_label: "See Reverse Trigger Orders History"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/reverse-plan-list-history`</span>
+<span class="api-path">`/future/trade/v1/entrust/reverse-plan-list-history`</span>
 
 #### **Limit Flow Rules**
 

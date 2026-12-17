@@ -6,7 +6,7 @@ sidebar_label: "撤销当前挂单"
 
 <span class="api-method api-delete">DELETE</span>
 
-<span class="api-path">`/az/spot/open-order`</span>
+<span class="api-path">`/spot/open-order`</span>
 
 #### **限流规则**
 10/s/apikey <br> 注意：参数以json形式放在body中

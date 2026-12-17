@@ -6,7 +6,7 @@ sidebar_label: "Get Trading Pair Currency"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/symbol/coins`</span>
+<span class="api-path">`/future/market/v1/public/symbol/coins`</span>
 
 Note：This method does not require a signature.
 
@@ -14,7 +14,7 @@ Note：This method does not require a signature.
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

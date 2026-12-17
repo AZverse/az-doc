@@ -6,7 +6,7 @@ sidebar_label: "Full ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker`</span>
+<span class="api-path">`/spot/public/ticker`</span>
 
 #### **Limit Flow Rules**
 

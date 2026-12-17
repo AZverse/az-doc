@@ -6,7 +6,7 @@ sidebar_label: "撤销所有委托（限价/市价/计划）"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/order-entrust/cancel-all`</span>
+<span class="api-path">`/future/trade/v1/order-entrust/cancel-all`</span>
 
 #### **限流规则**
 

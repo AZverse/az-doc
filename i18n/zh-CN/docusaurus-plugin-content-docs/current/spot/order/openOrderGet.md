@@ -6,7 +6,7 @@ sidebar_label: "查询当前挂单"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/open-order`</span>
+<span class="api-path">`/spot/open-order`</span>
 
 #### **限流规则**
 10/s/apikey

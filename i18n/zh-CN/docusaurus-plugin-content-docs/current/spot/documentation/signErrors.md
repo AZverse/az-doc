@@ -39,10 +39,10 @@ sidebar_label: "签名常见错误"
 现货需要 method 段，请求头部分有四项。
 
 ```text
-❌ validate-appkey=..&validate-timestamp=..#POST#/az/spot/order#{...}                     （合约式的请求头部分）
-❌ validate-algorithms=..&validate-appkey=..&validate-recvwindow=..&validate-timestamp=..#/az/spot/order#{...}   （缺少 method）
-❌ ...#post#/az/spot/order#{...}                                                            （method 为小写）
-✅ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#POST#/az/spot/order#{...}
+❌ validate-appkey=..&validate-timestamp=..#POST#/spot/order#{...}                     （合约式的请求头部分）
+❌ validate-algorithms=..&validate-appkey=..&validate-recvwindow=..&validate-timestamp=..#/spot/order#{...}   （缺少 method）
+❌ ...#post#/spot/order#{...}                                                            （method 为小写）
+✅ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#POST#/spot/order#{...}
 ```
 
 ## 2. HTTP 库重新序列化了请求体 {#2-the-http-library-re-serializes-the-body}
@@ -93,8 +93,8 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 
 ```text
 发送的 body : {}
-❌ original : ...#POST#/az/spot/...
-✅ original : ...#POST#/az/spot/...#{}
+❌ original : ...#POST#/spot/...
+✅ original : ...#POST#/spot/...#{}
 ```
 
 ## 6. query 字符串问题 {#6-query-string-problems}
@@ -102,9 +102,9 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 query 段由**解码后**的值构成，按参数名的 ASCII 顺序排序，并单独作为一个 `#` 段。
 
 ```text
-请求 URL : /az/spot/balance?currency=usdt
-❌ ...#GET#/az/spot/balance?currency=usdt      （query 直接拼在 path 后面）
-✅ ...#GET#/az/spot/balance#currency=usdt
+请求 URL : /spot/balance?currency=usdt
+❌ ...#GET#/spot/balance?currency=usdt      （query 直接拼在 path 后面）
+✅ ...#GET#/spot/balance#currency=usdt
 
 请求 URL : ...?symbol=btc_usdt&Limit=10&endTime=1700000000000
 ❌ symbol=btc_usdt&Limit=10&endTime=1700000000000   （未排序）
@@ -126,9 +126,9 @@ query 段由**解码后**的值构成，按参数名的 ASCII 顺序排序，并
 待签名串中的 path 必须是实际请求的路径。
 
 ```text
-❌ https://s-api.azverse.xyz/az/spot/order          （包含了 host）
-❌ 签名 /az/spot/order   请求 /az/spot/order/   （末尾斜杠不一致）
-✅ /az/spot/order
+❌ https://s-api.azverse.xyz/spot/order          （包含了 host）
+❌ 签名 /spot/order   请求 /spot/order/   （末尾斜杠不一致）
+✅ /spot/order
 ```
 
 ## 8. 时间戳问题 {#8-timestamp-problems}

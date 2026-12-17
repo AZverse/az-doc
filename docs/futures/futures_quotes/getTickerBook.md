@@ -6,7 +6,7 @@ sidebar_label: "Get Ask Bid Market Information for Specific Trading Pair"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/ticker/book`</span>
+<span class="api-path">`/future/market/v1/public/q/ticker/book`</span>
 
 Note：This method does not require a signature.
 
@@ -20,7 +20,7 @@ Note：This method does not require a signature.
 
 ```java
 public void getTickerBokk() {
-	String text = HttpUtil.get(URL + "/data/api//az/future/market/v1/public/q/ticker/book?symbol=btc_usdt");
+	String text = HttpUtil.get(URL + "/data/api//future/market/v1/public/q/ticker/book?symbol=btc_usdt");
 	System.out.println(text);
 }
 ```

@@ -6,7 +6,7 @@ sidebar_label: "撤销跟踪委托（单个）"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/cancel-track`</span>
+<span class="api-path">`/future/trade/v1/entrust/cancel-track`</span>
 
 #### **限流规则**
 

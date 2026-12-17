@@ -6,7 +6,7 @@ sidebar_label: "获取持仓信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/position/list`</span>
+<span class="api-path">`/future/user/v1/position/list`</span>
 
 #### **限流规则**
 

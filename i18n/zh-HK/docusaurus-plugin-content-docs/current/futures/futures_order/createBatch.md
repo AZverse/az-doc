@@ -6,7 +6,7 @@ sidebar_label: "批量下單"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v2/order/create-batch`</span>
+<span class="api-path">`/future/trade/v2/order/create-batch`</span>
 
 #### **限流規則**
 
@@ -22,7 +22,7 @@ sidebar_label: "批量下單"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

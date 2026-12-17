@@ -6,7 +6,7 @@ sidebar_label: "Close All"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/position/close-all`</span>
+<span class="api-path">`/future/user/v1/position/close-all`</span>
 
 #### **Limit Flow Rules**
 

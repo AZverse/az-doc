@@ -6,7 +6,7 @@ sidebar_label: "Query builder open orders"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/builder-order/open-list`</span>
+<span class="api-path">`/spot/builder-order/open-list`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

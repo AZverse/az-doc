@@ -6,7 +6,7 @@ sidebar_label: "获取币种资产列表"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balances`</span>
+<span class="api-path">`/spot/balances`</span>
 
 #### **限流规则**
 10/s/apikey

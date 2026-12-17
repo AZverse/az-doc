@@ -6,7 +6,7 @@ sidebar_label: "Get track list(all active)"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/track-list`</span>
+<span class="api-path">`/future/trade/v1/entrust/track-list`</span>
 
 #### **Limit Flow Rules**
 
@@ -26,7 +26,7 @@ sidebar_label: "Get track list(all active)"
 
 ```java
 public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/entrust/track-list");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-list");
 	System.out.println(text);
 }
 ```

@@ -6,7 +6,7 @@ sidebar_label: "根据entrustId查询计划委托"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/plan-detail`</span>
+<span class="api-path">`/future/trade/v1/entrust/plan-detail`</span>
 
 #### **限流规则**
 
@@ -22,7 +22,7 @@ sidebar_label: "根据entrustId查询计划委托"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

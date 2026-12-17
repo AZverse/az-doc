@@ -6,7 +6,7 @@ sidebar_label: "提現詳情"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/withdraw`</span>
+<span class="api-path">`/spot/withdraw`</span>
 
 #### **限流規則**
 

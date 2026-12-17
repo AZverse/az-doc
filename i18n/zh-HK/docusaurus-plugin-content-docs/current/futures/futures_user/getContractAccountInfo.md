@@ -6,7 +6,7 @@ sidebar_label: "獲取合約賬戶資產"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/compat/balance/list`</span>
+<span class="api-path">`/future/user/v1/compat/balance/list`</span>
 
 #### **限流規則**
 

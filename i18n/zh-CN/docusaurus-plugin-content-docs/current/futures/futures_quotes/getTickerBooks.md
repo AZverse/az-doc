@@ -6,7 +6,7 @@ sidebar_label: "获取全交易对的买一卖一行情信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/ticker/books`</span>
+<span class="api-path">`/future/market/v1/public/q/ticker/books`</span>
 
 注：**此方法不需要签名**
 
@@ -14,7 +14,7 @@ sidebar_label: "获取全交易对的买一卖一行情信息"
 
 ```java
 public void getTickerBokk() {
-	String text = HttpUtil.get(URL + "/data/api//az/future/market/v1/public/q/ticker/books?symbol=btc_usdt");
+	String text = HttpUtil.get(URL + "/data/api//future/market/v1/public/q/ticker/books?symbol=btc_usdt");
 	System.out.println(text);
 }
 ```

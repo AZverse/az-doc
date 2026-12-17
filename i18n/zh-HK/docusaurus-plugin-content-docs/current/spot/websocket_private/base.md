@@ -19,7 +19,7 @@ sidebar_label: "基本信息"
 #### **協議**
 
 
-* token 在**握手時攜帶**（不再有 LOGIN 報文）。從 `/az/spot/ws-token` 獲取後，通過查詢串 `?token=<accessToken>`（或 `?zToken=`）、或 `token` / `zToken` cookie、或 `Authorization: Bearer <accessToken>` 請求頭傳入。
+* token 在**握手時攜帶**（不再有 LOGIN 報文）。從 `/spot/ws-token` 獲取後，通過查詢串 `?token=<accessToken>`（或 `?zToken=`）、或 `token` / `zToken` cookie、或 `Authorization: Bearer <accessToken>` 請求頭傳入。
 
 * 鑑權爲 **fail-closed**：token 缺失/無效/過期，或路徑錯誤，直接返回 HTTP `401` 並關閉連接。
 

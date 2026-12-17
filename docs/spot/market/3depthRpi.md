@@ -6,7 +6,7 @@ sidebar_label: "Get RPI depth data"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/depth/rpi`</span>
+<span class="api-path">`/spot/public/depth/rpi`</span>
 
 > **RPI depth (includes RPI orders).** RPI orders are post-only orders that can only be filled by retail taker orders. The RPI view is the regular (non-RPI) order book **plus** the RPI orders that do not cross the best regular price on the opposite side: an RPI bid is shown only if its price is lower than the best regular ask, and an RPI ask only if its price is higher than the best regular bid (if there is no regular order on the opposite side, all RPI orders on this side are shown).
 >

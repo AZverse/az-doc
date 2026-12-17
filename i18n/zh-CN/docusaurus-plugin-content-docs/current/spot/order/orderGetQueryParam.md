@@ -6,7 +6,7 @@ sidebar_label: "单笔查询"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/order`</span>
+<span class="api-path">`/spot/order`</span>
 
 #### 请求参数
 

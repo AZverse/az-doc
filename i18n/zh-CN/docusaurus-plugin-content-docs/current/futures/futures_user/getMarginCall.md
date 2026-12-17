@@ -6,7 +6,7 @@ sidebar_label: "获取持仓爆仓信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/position/break-list`</span>
+<span class="api-path">`/future/user/v1/position/break-list`</span>
 
 #### **限流规则**
 
@@ -22,7 +22,7 @@ sidebar_label: "获取持仓爆仓信息"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/az/future/user/v1/position/break-list");
+	String text = HttpUtil.get(URL + "/future/user/v1/position/break-list");
 	System.out.println(text);
 }
 ```

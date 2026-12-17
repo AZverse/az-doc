@@ -6,7 +6,7 @@ sidebar_label: "获取合约信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/cg/contracts`</span>
+<span class="api-path">`/future/market/v1/public/cg/contracts`</span>
 
 Note：这个方法不需要签名.
 
@@ -14,7 +14,7 @@ Note：这个方法不需要签名.
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/cg/contracts");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/cg/contracts");
 	System.out.println(text);
 }
 ```

@@ -6,7 +6,7 @@ sidebar_label: "獲取活躍持倉信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/position`</span>
+<span class="api-path">`/future/user/v1/position`</span>
 
 #### **限流規則**
 

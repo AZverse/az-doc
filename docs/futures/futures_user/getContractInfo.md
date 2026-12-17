@@ -6,7 +6,7 @@ sidebar_label: "Get Account Related Information"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/account/info`</span>
+<span class="api-path">`/future/user/v1/account/info`</span>
 
 #### **Limit Flow Rules**
 

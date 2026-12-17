@@ -6,7 +6,7 @@ sidebar_label: "批量下单"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/batch-order`</span>
+<span class="api-path">`/spot/batch-order`</span>
 
 #### **限流规则**
 30/s/apikey

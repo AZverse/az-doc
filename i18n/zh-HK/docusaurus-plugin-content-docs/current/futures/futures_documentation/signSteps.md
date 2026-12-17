@@ -41,7 +41,7 @@ X        = "validate-appkey=" + appkey + "&validate-timestamp=" + timestamp
 ```
 
 - **X** —— 只包含這兩項，且順序固定，請求頭名稱不帶任何前綴。即使你發送了 `validate-algorithms` 或 `validate-recvwindow`，也不要加入這裏。
-- **path** —— 實際發送的請求路徑，以 `/az/future/...` 開頭，不含域名，也不含 `?`。例如：`/az/future/trade/v1/order/create`。
+- **path** —— 實際發送的請求路徑，以 `/future/...` 開頭，不含域名，也不含 `?`。例如：`/future/trade/v1/order/create`。
 - **query** —— 僅當 URL 帶有查詢參數時加入：按 key 的 ASCII 順序排序（大寫字母排在小寫字母之前），以 `key=value` 形式用 `&` 連接。使用**未編碼**的值（伺服器以解碼後的值簽名；傳輸中的 `a%2Cb` 按 `a,b` 簽名）。同一個 key 出現多次時，只取第一個值。參數一律以 `key=value` 形式發送（不要有不帶 `=` 的 key）。
 - **body** —— 僅當請求帶有請求體時加入：**與實際發送完全相同**的請求體字串，逐位元組一致。不排序、不重新格式化、不做 URL 解碼。`application/json` 與 `application/x-www-form-urlencoded` 請求體同樣適用。空物件 `{}` 也是請求體，必須拼接。
 - 不存在的部分連同其 `#` 一併省略——待簽名串絕不能以 `#` 結尾。
@@ -71,18 +71,18 @@ secretKey : bc6630d0231fda5cd98794f52c4998659beda290
 timestamp : 1641446237201
 ```
 
-**帶查詢參數的 GET** —— `GET /az/future/user/v1/balance/detail?coin=usdt`
+**帶查詢參數的 GET** —— `GET /future/user/v1/balance/detail?coin=usdt`
 
 ```
-original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/az/future/user/v1/balance/detail#coin=usdt
+original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/future/user/v1/balance/detail#coin=usdt
 signature : 4b9bb7601ae3dd2b1134ee5f8458715c2616fa2a9c0b96fc5899bbe4a5d4e255
 ```
 
-**帶 JSON 請求體的 POST** —— `POST /az/future/trade/v1/order/create`
+**帶 JSON 請求體的 POST** —— `POST /future/trade/v1/order/create`
 
 ```
 body      : {"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTC"}
-original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/az/future/trade/v1/order/create#{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTC"}
+original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/future/trade/v1/order/create#{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTC"}
 signature : 419cf02089398befb70e74e34f7039f40a73baad9421730dab9fa5cc6f8d78af
 ```
 
@@ -146,10 +146,10 @@ def signed_request(method, path, params=None, payload=None):
 
 
 # GET with query parameters
-print(signed_request("GET", "/az/future/user/v1/balance/detail", params={"coin": "usdt"}))
+print(signed_request("GET", "/future/user/v1/balance/detail", params={"coin": "usdt"}))
 
 # POST with JSON body: place a post-only limit order
-print(signed_request("POST", "/az/future/trade/v1/order/create", payload={
+print(signed_request("POST", "/future/trade/v1/order/create", payload={
     "symbol": "btc_usdt",
     "orderSide": "BUY",
     "orderType": "LIMIT",
@@ -206,10 +206,10 @@ async function signedRequest(method, path, params, payload) {
 }
 
 // GET with query parameters
-console.log(await signedRequest('GET', '/az/future/user/v1/balance/detail', { coin: 'usdt' }));
+console.log(await signedRequest('GET', '/future/user/v1/balance/detail', { coin: 'usdt' }));
 
 // POST with JSON body: place a post-only limit order
-console.log(await signedRequest('POST', '/az/future/trade/v1/order/create', null, {
+console.log(await signedRequest('POST', '/future/trade/v1/order/create', null, {
   symbol: 'btc_usdt',
   orderSide: 'BUY',
   orderType: 'LIMIT',
@@ -289,13 +289,13 @@ public class Sign {
 
     public static void main(String[] args) throws Exception {
         // GET with query parameters
-        System.out.println(signedRequest("GET", "/az/future/user/v1/balance/detail", Map.of("coin", "usdt"), null));
+        System.out.println(signedRequest("GET", "/future/user/v1/balance/detail", Map.of("coin", "usdt"), null));
 
         // POST with JSON body: place a post-only limit order (GTX never fills immediately).
         // Build the JSON string ONCE (by hand or with your JSON library) and use it for both signing and sending.
         String body = "{\"symbol\":\"btc_usdt\",\"orderSide\":\"BUY\",\"orderType\":\"LIMIT\",\"positionSide\":\"LONG\","
                 + "\"origQty\":\"0.001\",\"price\":\"70000\",\"timeInForce\":\"GTX\"}";
-        System.out.println(signedRequest("POST", "/az/future/trade/v1/order/create", null, body));
+        System.out.println(signedRequest("POST", "/future/trade/v1/order/create", null, body));
     }
 }
 ```
@@ -306,7 +306,7 @@ public class Sign {
 #!/usr/bin/env bash
 # Requires: bash, openssl, curl. Export AZ_API_KEY / AZ_SECRET_KEY first.
 HOST="${AZ_HOST:-https://f-api.az-qa.xyz}"   # sandbox; production: https://f-api.azverse.xyz
-PATH_="/az/future/trade/v1/order/create"
+PATH_="/future/trade/v1/order/create"
 BODY='{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTX"}'
 TS=$(( $(date +%s) * 1000 ))   # milliseconds (13 digits)
 

@@ -6,7 +6,7 @@ sidebar_label: "獲取客戶端IP"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/public/client`</span>
+<span class="api-path">`/future/public/client`</span>
 
 注：此方法不需要簽名
 

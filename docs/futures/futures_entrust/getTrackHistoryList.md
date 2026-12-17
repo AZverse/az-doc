@@ -6,7 +6,7 @@ sidebar_label: "Get history track list(inactive)"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/track-list-history`</span>
+<span class="api-path">`/future/trade/v1/entrust/track-list-history`</span>
 
 #### **Limit Flow Rules**
 
@@ -27,7 +27,7 @@ sidebar_label: "Get history track list(inactive)"
 
 ```java
 public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/entrust/track-list-history");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-list-history");
 	System.out.println(text);
 }
 ```

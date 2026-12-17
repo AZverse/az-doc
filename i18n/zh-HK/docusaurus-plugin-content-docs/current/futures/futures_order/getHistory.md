@@ -6,7 +6,7 @@ sidebar_label: "查詢歷史訂單"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/order/list-history`</span>
+<span class="api-path">`/future/trade/v1/order/list-history`</span>
 
 #### **限流規則**
 
@@ -27,7 +27,7 @@ sidebar_label: "查詢歷史訂單"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

@@ -6,7 +6,7 @@ sidebar_label: "委托撤单"
 
 <span class="api-method api-delete">DELETE</span>
 
-<span class="api-path">`/az/spot/entrust-order/{entrustOrderId}`</span>
+<span class="api-path">`/spot/entrust-order/{entrustOrderId}`</span>
 
 #### 请求参数
 

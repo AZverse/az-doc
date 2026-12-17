@@ -6,7 +6,7 @@ sidebar_label: "用戶業務系統間劃轉"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/balance/transfer`</span>
+<span class="api-path">`/spot/balance/transfer`</span>
 
 #### 請求參數
 

@@ -6,7 +6,7 @@ sidebar_label: "Get Depth Info (Non-RPI)"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/cg/orderbook`</span>
+<span class="api-path">`/future/market/v1/public/cg/orderbook`</span>
 
 > **Non-RPI depth.** This endpoint returns the regular order book only; RPI orders are **not** included. For depth including RPI orders, see [Get RPI Depth Data of Trading Pairs](../futures_quotes/getDepthRpi.md).
 
@@ -23,7 +23,7 @@ Note：This method does not require a signature.
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/cg/orderbook");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/cg/orderbook");
 	System.out.println(text);
 }
 ```

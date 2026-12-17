@@ -6,7 +6,7 @@ sidebar_label: "委託歷史訂單查詢"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/history`</span>
+<span class="api-path">`/spot/entrust-order/history`</span>
 
 #### **限流規則**
 10/s/apikey

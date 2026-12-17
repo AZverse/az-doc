@@ -6,7 +6,7 @@ sidebar_label: "查询订单"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/order/list`</span>
+<span class="api-path">`/future/trade/v1/order/list`</span>
 
 #### **限流规则**
 
@@ -28,7 +28,7 @@ sidebar_label: "查询订单"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

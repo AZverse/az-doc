@@ -6,7 +6,7 @@ sidebar_label: "獲取用戶單幣種資金"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/balance/detail`</span>
+<span class="api-path">`/future/user/v1/balance/detail`</span>
 
 #### **限流規則**
 

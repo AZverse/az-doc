@@ -6,7 +6,7 @@ sidebar_label: "See Builder Open Orders"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/builder/order/open-list`</span>
+<span class="api-path">`/future/user/v1/builder/order/open-list`</span>
 
 #### **Limit Flow Rules**
 
@@ -27,7 +27,7 @@ sidebar_label: "See Builder Open Orders"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

@@ -39,10 +39,10 @@ sidebar_label: "簽名常見錯誤"
 現貨需要 method 段，請求頭部分需要四項。
 
 ```text
-❌ validate-appkey=..&validate-timestamp=..#POST#/az/spot/order#{...}                     （合約式的請求頭部分）
-❌ validate-algorithms=..&validate-appkey=..&validate-recvwindow=..&validate-timestamp=..#/az/spot/order#{...}   （缺少 method）
-❌ ...#post#/az/spot/order#{...}                                                            （method 為小寫）
-✅ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#POST#/az/spot/order#{...}
+❌ validate-appkey=..&validate-timestamp=..#POST#/spot/order#{...}                     （合約式的請求頭部分）
+❌ validate-algorithms=..&validate-appkey=..&validate-recvwindow=..&validate-timestamp=..#/spot/order#{...}   （缺少 method）
+❌ ...#post#/spot/order#{...}                                                            （method 為小寫）
+✅ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#POST#/spot/order#{...}
 ```
 
 ## 2. HTTP 函式庫重新序列化請求體
@@ -93,8 +93,8 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 
 ```text
 發送的 body : {}
-❌ original : ...#POST#/az/spot/...
-✅ original : ...#POST#/az/spot/...#{}
+❌ original : ...#POST#/spot/...
+✅ original : ...#POST#/spot/...#{}
 ```
 
 ## 6. 查詢參數問題
@@ -102,9 +102,9 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 query 段由**解碼後**的值構建，按 key 的 ASCII 順序排序，並單獨作為一個 `#` 段。
 
 ```text
-請求 URL : /az/spot/balance?currency=usdt
-❌ ...#GET#/az/spot/balance?currency=usdt      （query 黏在 path 上）
-✅ ...#GET#/az/spot/balance#currency=usdt
+請求 URL : /spot/balance?currency=usdt
+❌ ...#GET#/spot/balance?currency=usdt      （query 黏在 path 上）
+✅ ...#GET#/spot/balance#currency=usdt
 
 請求 URL : ...?symbol=btc_usdt&Limit=10&endTime=1700000000000
 ❌ symbol=btc_usdt&Limit=10&endTime=1700000000000   （未排序）
@@ -126,9 +126,9 @@ query 段由**解碼後**的值構建，按 key 的 ASCII 順序排序，並單�
 待簽名串中的 path 必須是實際請求的路徑。
 
 ```text
-❌ https://s-api.azverse.xyz/az/spot/order          （包含了域名）
-❌ 簽名 /az/spot/order   請求 /az/spot/order/   （結尾斜線不一致）
-✅ /az/spot/order
+❌ https://s-api.azverse.xyz/spot/order          （包含了域名）
+❌ 簽名 /spot/order   請求 /spot/order/   （結尾斜線不一致）
+✅ /spot/order
 ```
 
 ## 8. 時間戳問題

@@ -6,7 +6,7 @@ sidebar_label: "獲取最新價格ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker/price`</span>
+<span class="api-path">`/spot/public/ticker/price`</span>
 
 #### **限流規則**
 

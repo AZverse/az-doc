@@ -6,7 +6,7 @@ sidebar_label: "獲取k線數據"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/kline`</span>
+<span class="api-path">`/spot/public/kline`</span>
 
 #### **限流規則**
 10/s/ip

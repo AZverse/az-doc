@@ -6,7 +6,7 @@ sidebar_label: "根據訂單id查詢用戶信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/order/slim`</span>
+<span class="api-path">`/future/trade/v1/order/slim`</span>
 
 #### **備註**
 
@@ -26,7 +26,7 @@ sidebar_label: "根據訂單id查詢用戶信息"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/az/future/trade/v1/order/slim");
+	String text = HttpUtil.get(URL + "/future/trade/v1/order/slim");
 	System.out.println(text);
 }
 ```

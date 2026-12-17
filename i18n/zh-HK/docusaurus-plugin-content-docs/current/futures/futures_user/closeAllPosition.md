@@ -6,7 +6,7 @@ sidebar_label: "一鍵平倉"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/position/close-all`</span>
+<span class="api-path">`/future/user/v1/position/close-all`</span>
 
 #### **限流規則**
 

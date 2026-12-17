@@ -6,7 +6,7 @@ sidebar_label: "收藏交易對"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/user/collection/add`</span>
+<span class="api-path">`/future/user/v1/user/collection/add`</span>
 
 #### **限流規則**
 

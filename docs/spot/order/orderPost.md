@@ -6,7 +6,7 @@ sidebar_label: "Submit order"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/order`</span>
+<span class="api-path">`/spot/order`</span>
 
 #### **Remark**
 Create a BUY order based on market price, quantity must be null, quoteQty required; Create a SELL order based on market price, quoteQty must be null, quantity required.  

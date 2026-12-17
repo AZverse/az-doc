@@ -94,8 +94,8 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 
 ```text
 發送的 body : {}
-❌ original : validate-appkey=..&validate-timestamp=..#/az/future/...
-✅ original : validate-appkey=..&validate-timestamp=..#/az/future/...#{}
+❌ original : validate-appkey=..&validate-timestamp=..#/future/...
+✅ original : validate-appkey=..&validate-timestamp=..#/future/...#{}
 ```
 
 ## 7. 誤用現貨簽名規則
@@ -103,9 +103,9 @@ requests.post(url, data=body.encode("utf-8"), headers=headers)
 合約沒有 method 段，請求頭部分也只有兩項。
 
 ```text
-❌ ...#POST#/az/future/trade/v1/order/create#{...}
-❌ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#/az/future/...
-✅ validate-appkey=..&validate-timestamp=..#/az/future/trade/v1/order/create#{...}
+❌ ...#POST#/future/trade/v1/order/create#{...}
+❌ validate-algorithms=HmacSHA256&validate-appkey=..&validate-recvwindow=5000&validate-timestamp=..#/future/...
+✅ validate-appkey=..&validate-timestamp=..#/future/trade/v1/order/create#{...}
 ```
 
 ## 8. 查詢參數問題
@@ -133,10 +133,9 @@ query 段由**解碼後**的值構建，並按 key 的 ASCII 順序排序。
 待簽名串中的 path 必須是實際請求的路徑。
 
 ```text
-❌ https://f-api.azverse.xyz/az/future/trade/v1/order/create   （包含了域名）
-❌ /future/trade/v1/order/create                               （缺少 /az 前綴——請求到達不了 API）
-❌ 簽名 /az/future/.../create   請求 /az/future/.../create/   （結尾斜線不一致）
-✅ /az/future/trade/v1/order/create
+❌ https://f-api.azverse.xyz/future/trade/v1/order/create   （包含了域名）
+❌ 簽名 /future/.../create   請求 /future/.../create/   （結尾斜線不一致）
+✅ /future/trade/v1/order/create
 ```
 
 ## 10. 時間戳問題

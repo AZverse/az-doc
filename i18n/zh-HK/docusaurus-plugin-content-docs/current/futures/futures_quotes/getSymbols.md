@@ -6,7 +6,7 @@ sidebar_label: "獲取上架和可交易的交易對配置信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v3/public/symbol/list`</span>
+<span class="api-path">`/future/market/v3/public/symbol/list`</span>
 
 注：**此方法不需要簽名**
 
@@ -14,7 +14,7 @@ sidebar_label: "獲取上架和可交易的交易對配置信息"
 
 ```java
 public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
 	System.out.println(text);
 }
 ```

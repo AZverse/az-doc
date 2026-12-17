@@ -6,7 +6,7 @@ sidebar_label: "Query trade"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/trade`</span>
+<span class="api-path">`/spot/trade`</span>
 
 #### Parameters
 

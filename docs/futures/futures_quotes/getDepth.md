@@ -6,7 +6,7 @@ sidebar_label: "Get Depth Data of Trading Pairs (Non-RPI)"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/depth`</span>
+<span class="api-path">`/future/market/v1/public/q/depth`</span>
 
 > **Non-RPI depth.** This endpoint returns the regular order book only; RPI orders are **not** included. For depth including RPI orders, see [Get RPI Depth Data of Trading Pairs](./getDepthRpi.md).
 
@@ -24,7 +24,7 @@ sidebar_label: "Get Depth Data of Trading Pairs (Non-RPI)"
 
 ```java
 public void getDepth() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/q/depth?symbol=btc_usdt&level=20");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/q/depth?symbol=btc_usdt&level=20");
 	System.out.println(text);
 }
 ```

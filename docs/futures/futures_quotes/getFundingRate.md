@@ -6,7 +6,7 @@ sidebar_label: "Get Funding Rate Information"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/funding-rate`</span>
+<span class="api-path">`/future/market/v1/public/q/funding-rate`</span>
 
 #### **Limit Flow Rules**
 1/s/ip <br> Note：This method does not require a signature.
@@ -21,7 +21,7 @@ sidebar_label: "Get Funding Rate Information"
 
 ```java
 public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
 	System.out.println(text);
 }
 ```

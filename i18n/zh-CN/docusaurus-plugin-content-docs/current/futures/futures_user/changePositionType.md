@@ -6,7 +6,7 @@ sidebar_label: "修改持仓模式"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/position/change-type`</span>
+<span class="api-path">`/future/user/v1/position/change-type`</span>
 
 #### **限流规则**
 

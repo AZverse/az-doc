@@ -6,7 +6,7 @@ sidebar_label: "修改止盈止损"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/update-profit-stop`</span>
+<span class="api-path">`/future/trade/v1/entrust/update-profit-stop`</span>
 
 #### **限流规则**
 

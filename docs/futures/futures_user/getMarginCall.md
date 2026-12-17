@@ -6,7 +6,7 @@ sidebar_label: "Get Margin Call Information"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/user/v1/position/break-list`</span>
+<span class="api-path">`/future/user/v1/position/break-list`</span>
 
 #### **Limit Flow Rules**
 
@@ -22,7 +22,7 @@ sidebar_label: "Get Margin Call Information"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/az/future/user/v1/position/break-list");
+	String text = HttpUtil.get(URL + "/future/user/v1/position/break-list");
 	System.out.println(text);
 }
 ```

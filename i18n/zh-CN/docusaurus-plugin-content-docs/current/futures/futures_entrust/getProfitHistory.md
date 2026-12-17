@@ -6,7 +6,7 @@ sidebar_label: "查询历史止盈止损"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/profit-list-history`</span>
+<span class="api-path">`/future/trade/v1/entrust/profit-list-history`</span>
 
 #### **限流规则**
 

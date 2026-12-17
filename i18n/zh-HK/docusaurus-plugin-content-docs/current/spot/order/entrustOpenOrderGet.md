@@ -6,7 +6,7 @@ sidebar_label: "委託當前掛單查詢"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/entrust-order/open`</span>
+<span class="api-path">`/spot/entrust-order/open`</span>
 
 #### **限流規則**
 10/s/apikey

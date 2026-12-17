@@ -41,7 +41,7 @@ X        = "validate-algorithms=" + algorithms + "&validate-appkey=" + appkey
 
 - **X** — exactly these four items in this order, with the same values as the headers you send.
 - **METHOD** — the HTTP method in upper case: `GET`, `POST`, `DELETE`, `PUT`.
-- **path** — the request path exactly as sent, starting with `/az/spot/...`, without host and without `?`. Example: `/az/spot/order`.
+- **path** — the request path exactly as sent, starting with `/spot/...`, without host and without `?`. Example: `/spot/order`.
 - **query** — only if the URL has query parameters: sort the parameters by key in ASCII order (upper case before lower case) and join as `key=value` with `&`. Use the **un-encoded** values (the server signs the decoded value; `a%2Cb` on the wire is signed as `a,b`). If a key appears more than once, only the first value counts. Always send parameters as `key=value` (no key without `=`).
 - **body** — only if the request has a body: the body string **exactly as sent**, byte for byte. Nothing is sorted, re-formatted or URL-decoded. An empty object `{}` is a body and must be appended.
 - Segments that are absent are left out together with their `#` — never end the string with `#`.
@@ -73,18 +73,18 @@ recvwindow : 5000
 algorithms : HmacSHA256
 ```
 
-**GET with query** — `GET /az/spot/balance?currency=usdt`
+**GET with query** — `GET /spot/balance?currency=usdt`
 
 ```
-original  : validate-algorithms=HmacSHA256&validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-recvwindow=5000&validate-timestamp=1641446237201#GET#/az/spot/balance#currency=usdt
+original  : validate-algorithms=HmacSHA256&validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-recvwindow=5000&validate-timestamp=1641446237201#GET#/spot/balance#currency=usdt
 signature : 7242659cfd6867b7b64dea781c40af20aba45082e9194caeb0c55ae96dbd8f1c
 ```
 
-**POST with JSON body** — `POST /az/spot/order`
+**POST with JSON body** — `POST /spot/order`
 
 ```
 body      : {"symbol":"btc_usdt","side":"BUY","type":"LIMIT","timeInForce":"GTC","bizType":"SPOT","price":"70000","quantity":"0.001"}
-original  : validate-algorithms=HmacSHA256&validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-recvwindow=5000&validate-timestamp=1641446237201#POST#/az/spot/order#{"symbol":"btc_usdt","side":"BUY","type":"LIMIT","timeInForce":"GTC","bizType":"SPOT","price":"70000","quantity":"0.001"}
+original  : validate-algorithms=HmacSHA256&validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-recvwindow=5000&validate-timestamp=1641446237201#POST#/spot/order#{"symbol":"btc_usdt","side":"BUY","type":"LIMIT","timeInForce":"GTC","bizType":"SPOT","price":"70000","quantity":"0.001"}
 signature : 7def8177a2f43efd55b539f6c7366d09cd7ec976728317249e64685284258713
 ```
 
@@ -153,10 +153,10 @@ def signed_request(method, path, params=None, payload=None):
 
 
 # GET with query parameters
-print(signed_request("GET", "/az/spot/balance", params={"currency": "usdt"}))
+print(signed_request("GET", "/spot/balance", params={"currency": "usdt"}))
 
 # POST with JSON body: place a post-only limit order
-print(signed_request("POST", "/az/spot/order", payload={
+print(signed_request("POST", "/spot/order", payload={
     "symbol": "btc_usdt",
     "side": "BUY",
     "type": "LIMIT",
@@ -218,10 +218,10 @@ async function signedRequest(method, path, params, payload) {
 }
 
 // GET with query parameters
-console.log(await signedRequest('GET', '/az/spot/balance', { currency: 'usdt' }));
+console.log(await signedRequest('GET', '/spot/balance', { currency: 'usdt' }));
 
 // POST with JSON body: place a post-only limit order
-console.log(await signedRequest('POST', '/az/spot/order', null, {
+console.log(await signedRequest('POST', '/spot/order', null, {
   symbol: 'btc_usdt',
   side: 'BUY',
   type: 'LIMIT',
@@ -306,13 +306,13 @@ public class Sign {
 
     public static void main(String[] args) throws Exception {
         // GET with query parameters
-        System.out.println(signedRequest("GET", "/az/spot/balance", Map.of("currency", "usdt"), null));
+        System.out.println(signedRequest("GET", "/spot/balance", Map.of("currency", "usdt"), null));
 
         // POST with JSON body: place a post-only limit order (GTX never fills immediately).
         // Build the JSON string ONCE (by hand or with your JSON library) and use it for both signing and sending.
         String body = "{\"symbol\":\"btc_usdt\",\"side\":\"BUY\",\"type\":\"LIMIT\",\"timeInForce\":\"GTX\","
                 + "\"bizType\":\"SPOT\",\"price\":\"70000\",\"quantity\":\"0.001\"}";
-        System.out.println(signedRequest("POST", "/az/spot/order", null, body));
+        System.out.println(signedRequest("POST", "/spot/order", null, body));
     }
 }
 ```
@@ -324,7 +324,7 @@ public class Sign {
 # Requires: bash, openssl, curl. Export AZ_API_KEY / AZ_SECRET_KEY first.
 HOST="${AZ_HOST:-https://s-api.az-qa.xyz}"   # sandbox; production: https://s-api.azverse.xyz
 METHOD="POST"
-PATH_="/az/spot/order"
+PATH_="/spot/order"
 BODY='{"symbol":"btc_usdt","side":"BUY","type":"LIMIT","timeInForce":"GTX","bizType":"SPOT","price":"70000","quantity":"0.001"}'
 RECV=5000                       # 5000 ~ 60000
 TS=$(( $(date +%s) * 1000 ))    # milliseconds (13 digits)

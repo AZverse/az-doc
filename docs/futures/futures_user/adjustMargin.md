@@ -6,7 +6,7 @@ sidebar_label: "Alter Margin"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/position/margin`</span>
+<span class="api-path">`/future/user/v1/position/margin`</span>
 
 #### **Limit Flow Rules**
 

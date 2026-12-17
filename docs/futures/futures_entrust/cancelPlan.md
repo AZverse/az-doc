@@ -6,7 +6,7 @@ sidebar_label: "Cancel Trigger Orders"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/cancel-plan`</span>
+<span class="api-path">`/future/trade/v1/entrust/cancel-plan`</span>
 
 #### **Limit Flow Rules**
 
@@ -22,7 +22,7 @@ sidebar_label: "Cancel Trigger Orders"
 
 ```java
 public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
 	System.out.println(text);
 }
 ```

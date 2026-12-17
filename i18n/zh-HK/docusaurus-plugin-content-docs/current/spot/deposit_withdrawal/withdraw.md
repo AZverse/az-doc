@@ -6,7 +6,7 @@ sidebar_label: "提現"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/withdraw`</span>
+<span class="api-path">`/spot/withdraw`</span>
 
 注意：參數以json形式放在body中
 

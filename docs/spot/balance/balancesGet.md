@@ -6,7 +6,7 @@ sidebar_label: "Get a list of currency assets"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balances`</span>
+<span class="api-path">`/spot/balances`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

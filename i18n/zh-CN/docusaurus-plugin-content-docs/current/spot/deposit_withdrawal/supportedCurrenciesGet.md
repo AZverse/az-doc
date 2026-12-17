@@ -6,7 +6,7 @@ sidebar_label: "获取AZ可充提的币种"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/wallet/support/currency`</span>
+<span class="api-path">`/spot/public/wallet/support/currency`</span>
 
 #### **备注**
 currency  、chain 字段需要在后续充值/提现接口中使用

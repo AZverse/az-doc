@@ -6,7 +6,7 @@ sidebar_label: "Get spot + perp asset detail"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balance/detail`</span>
+<span class="api-path">`/spot/balance/detail`</span>
 
 Aggregated asset detail: converted summary + per-currency spot detail + per-currency perp detail.
 

@@ -6,7 +6,7 @@ sidebar_label: "Query single"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/order`</span>
+<span class="api-path">`/spot/order`</span>
 
 #### Parameters
 

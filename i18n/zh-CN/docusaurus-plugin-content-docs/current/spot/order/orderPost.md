@@ -6,7 +6,7 @@ sidebar_label: "单笔下单"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/order`</span>
+<span class="api-path">`/spot/order`</span>
 
 #### **备注**
 按照市价创建BUY订单时，quantity为空，quoteQty必填；按照市价创建SELL订单时，quoteQty为空，quantity必填。 

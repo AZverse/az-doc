@@ -6,7 +6,7 @@ sidebar_label: "獲取交易對的 RPI 深度信息"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/depth/rpi`</span>
+<span class="api-path">`/future/market/v1/public/q/depth/rpi`</span>
 
 > **RPI 深度（包含 RPI 訂單）。** RPI 訂單是只掛單（post-only）的訂單，只能與零售吃單成交。RPI 視圖 = 普通（非 RPI）掛單 **加上** 不與對側普通最優價交叉的 RPI 掛單：RPI 買單僅在價格低於普通賣一時顯示，RPI 賣單僅在價格高於普通買一時顯示（對側沒有普通掛單時，本側 RPI 掛單全部顯示）。
 >
@@ -32,7 +32,7 @@ sidebar_label: "獲取交易對的 RPI 深度信息"
 
 ```java
 public void getRpiDepth() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/q/depth/rpi?symbol=btc_usdt&level=20");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/q/depth/rpi?symbol=btc_usdt&level=20");
 	System.out.println(text);
 }
 ```

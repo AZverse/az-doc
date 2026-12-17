@@ -6,7 +6,7 @@ sidebar_label: "撤銷委託（限價/市價/計劃）"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/order-entrust/cancel`</span>
+<span class="api-path">`/future/trade/v1/order-entrust/cancel`</span>
 
 #### **限流規則**
 

@@ -6,7 +6,7 @@ sidebar_label: "委托下单（止盈止损/跟踪委托）"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/entrust-order`</span>
+<span class="api-path">`/spot/entrust-order`</span>
 
 #### **备注**
 ENTRUST_PROFIT 为止盈止损委托，由 triggerPrice 触发；ENTRUST_TRACK 为跟踪委托，由 activePrice/turnRate/priceDiff 驱动。

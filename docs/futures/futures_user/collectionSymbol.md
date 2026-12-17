@@ -6,7 +6,7 @@ sidebar_label: "Collect Trading Pair"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/user/v1/user/collection/add`</span>
+<span class="api-path">`/future/user/v1/user/collection/add`</span>
 
 #### **Limit Flow Rules**
 

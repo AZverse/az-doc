@@ -6,7 +6,7 @@ sidebar_label: "Get latest prices ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker/price`</span>
+<span class="api-path">`/spot/public/ticker/price`</span>
 
 #### **Limit Flow Rules**
 

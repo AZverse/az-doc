@@ -6,7 +6,7 @@ sidebar_label: "改单"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/future/trade/v1/order/update`</span>
+<span class="api-path">`/future/trade/v1/order/update`</span>
 
 #### **限流规则**
 
@@ -34,7 +34,7 @@ sidebar_label: "改单"
 
 ```java
 public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
 	System.out.println(text);
 }
 ```

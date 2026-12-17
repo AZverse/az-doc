@@ -6,7 +6,7 @@ sidebar_label: "Get client ip"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/public/client`</span>
+<span class="api-path">`/future/public/client`</span>
 
 Note：This method does not require a signature.
 

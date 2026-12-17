@@ -6,7 +6,7 @@ sidebar_label: "获取现货+合约资产明细"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balance/detail`</span>
+<span class="api-path">`/spot/balance/detail`</span>
 
 现货+合约资产明细聚合：汇总折算 + 现货逐币种明细 + 合约逐币种明细。
 

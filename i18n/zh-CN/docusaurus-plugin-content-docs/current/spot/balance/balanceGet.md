@@ -6,7 +6,7 @@ sidebar_label: "获取单个币种资产"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balance`</span>
+<span class="api-path">`/spot/balance`</span>
 
 #### 请求参数
 

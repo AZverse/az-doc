@@ -6,7 +6,7 @@ sidebar_label: "See Trigger Orders History"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/trade/v1/entrust/plan-list-history`</span>
+<span class="api-path">`/future/trade/v1/entrust/plan-list-history`</span>
 
 #### **Limit Flow Rules**
 
@@ -27,7 +27,7 @@ sidebar_label: "See Trigger Orders History"
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/trade/v1/getMarketConfig");
+	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
 	System.out.println(text);
 }
 ```

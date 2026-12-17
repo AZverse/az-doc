@@ -6,7 +6,7 @@ sidebar_label: "批量撤單"
 
 <span class="api-method api-delete">DELETE</span>
 
-<span class="api-path">`/az/spot/batch-order`</span>
+<span class="api-path">`/spot/batch-order`</span>
 
 注意：參數以json形式放在body中
 

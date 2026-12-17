@@ -6,7 +6,7 @@ sidebar_label: "Cancel the current pending order"
 
 <span class="api-method api-delete">DELETE</span>
 
-<span class="api-path">`/az/spot/open-order`</span>
+<span class="api-path">`/spot/open-order`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey <br> Note: The parameters should be placed in the request body in the form of json

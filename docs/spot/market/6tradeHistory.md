@@ -6,7 +6,7 @@ sidebar_label: "Query historical transaction list"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/trade/history`</span>
+<span class="api-path">`/spot/public/trade/history`</span>
 
 #### **Limit Flow Rules**
 10/s/ip

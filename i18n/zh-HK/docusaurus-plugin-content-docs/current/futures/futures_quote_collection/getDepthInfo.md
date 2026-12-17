@@ -6,7 +6,7 @@ sidebar_label: "獲取交易對深度信息（非 RPI）"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/cg/orderbook`</span>
+<span class="api-path">`/future/market/v1/public/cg/orderbook`</span>
 
 > **非 RPI 深度。** 本接口只返回普通掛單，**不包含** RPI 訂單。如需包含 RPI 訂單的深度，請見 [獲取交易對的 RPI 深度信息](../futures_quotes/getDepthRpi.md)。
 
@@ -23,7 +23,7 @@ Note：這個方法不需要簽名
 
 ```java
 public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/cg/orderbook");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/cg/orderbook");
 	System.out.println(text);
 }
 ```

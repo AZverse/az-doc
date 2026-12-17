@@ -6,7 +6,7 @@ sidebar_label: "Batch Order Placement and Cancellation"
 
 <span class="api-method api-post">POST</span>
 
-<span class="api-path">`/az/spot/batch-order/basket`</span>
+<span class="api-path">`/spot/batch-order/basket`</span>
 
 #### **Note**
 

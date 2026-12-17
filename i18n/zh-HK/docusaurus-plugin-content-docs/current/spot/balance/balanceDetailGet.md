@@ -6,7 +6,7 @@ sidebar_label: "獲取現貨+合約資產明細"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/balance/detail`</span>
+<span class="api-path">`/spot/balance/detail`</span>
 
 現貨+合約資產明細聚合：彙總折算 + 現貨逐幣種明細 + 合約逐幣種明細。
 

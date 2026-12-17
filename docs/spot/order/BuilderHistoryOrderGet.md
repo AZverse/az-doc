@@ -6,7 +6,7 @@ sidebar_label: "Query builder historical orders"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/builder-order/list-history`</span>
+<span class="api-path">`/spot/builder-order/list-history`</span>
 
 #### **Limit Flow Rules**
 10/s/apikey

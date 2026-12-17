@@ -41,7 +41,7 @@ X        = "validate-appkey=" + appkey + "&validate-timestamp=" + timestamp
 ```
 
 - **X** — exactly these two items in this order, with the header names written without any prefix. Do not add `validate-algorithms` or `validate-recvwindow` here even if you send them.
-- **path** — the request path exactly as sent, starting with `/az/future/...`, without host and without `?`. Example: `/az/future/trade/v1/order/create`.
+- **path** — the request path exactly as sent, starting with `/future/...`, without host and without `?`. Example: `/future/trade/v1/order/create`.
 - **query** — only if the URL has query parameters: sort the parameters by key in ASCII order (upper case before lower case) and join as `key=value` with `&`. Use the **un-encoded** values (the server signs the decoded value; `a%2Cb` on the wire is signed as `a,b`). If a key appears more than once, only the first value counts. Always send parameters as `key=value` (no key without `=`).
 - **body** — only if the request has a body: the body string **exactly as sent**, byte for byte. Nothing is sorted, re-formatted or URL-decoded. This applies to both `application/json` and `application/x-www-form-urlencoded` bodies. An empty object `{}` is a body and must be appended.
 - Segments that are absent are left out together with their `#` — never end the string with `#`.
@@ -71,18 +71,18 @@ secretKey : bc6630d0231fda5cd98794f52c4998659beda290
 timestamp : 1641446237201
 ```
 
-**GET with query** — `GET /az/future/user/v1/balance/detail?coin=usdt`
+**GET with query** — `GET /future/user/v1/balance/detail?coin=usdt`
 
 ```
-original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/az/future/user/v1/balance/detail#coin=usdt
+original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/future/user/v1/balance/detail#coin=usdt
 signature : 4b9bb7601ae3dd2b1134ee5f8458715c2616fa2a9c0b96fc5899bbe4a5d4e255
 ```
 
-**POST with JSON body** — `POST /az/future/trade/v1/order/create`
+**POST with JSON body** — `POST /future/trade/v1/order/create`
 
 ```
 body      : {"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTC"}
-original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/az/future/trade/v1/order/create#{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTC"}
+original  : validate-appkey=3976eb88-76d0-4f6e-a6b2-a57980770085&validate-timestamp=1641446237201#/future/trade/v1/order/create#{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTC"}
 signature : 419cf02089398befb70e74e34f7039f40a73baad9421730dab9fa5cc6f8d78af
 ```
 
@@ -146,10 +146,10 @@ def signed_request(method, path, params=None, payload=None):
 
 
 # GET with query parameters
-print(signed_request("GET", "/az/future/user/v1/balance/detail", params={"coin": "usdt"}))
+print(signed_request("GET", "/future/user/v1/balance/detail", params={"coin": "usdt"}))
 
 # POST with JSON body: place a post-only limit order
-print(signed_request("POST", "/az/future/trade/v1/order/create", payload={
+print(signed_request("POST", "/future/trade/v1/order/create", payload={
     "symbol": "btc_usdt",
     "orderSide": "BUY",
     "orderType": "LIMIT",
@@ -206,10 +206,10 @@ async function signedRequest(method, path, params, payload) {
 }
 
 // GET with query parameters
-console.log(await signedRequest('GET', '/az/future/user/v1/balance/detail', { coin: 'usdt' }));
+console.log(await signedRequest('GET', '/future/user/v1/balance/detail', { coin: 'usdt' }));
 
 // POST with JSON body: place a post-only limit order
-console.log(await signedRequest('POST', '/az/future/trade/v1/order/create', null, {
+console.log(await signedRequest('POST', '/future/trade/v1/order/create', null, {
   symbol: 'btc_usdt',
   orderSide: 'BUY',
   orderType: 'LIMIT',
@@ -289,13 +289,13 @@ public class Sign {
 
     public static void main(String[] args) throws Exception {
         // GET with query parameters
-        System.out.println(signedRequest("GET", "/az/future/user/v1/balance/detail", Map.of("coin", "usdt"), null));
+        System.out.println(signedRequest("GET", "/future/user/v1/balance/detail", Map.of("coin", "usdt"), null));
 
         // POST with JSON body: place a post-only limit order (GTX never fills immediately).
         // Build the JSON string ONCE (by hand or with your JSON library) and use it for both signing and sending.
         String body = "{\"symbol\":\"btc_usdt\",\"orderSide\":\"BUY\",\"orderType\":\"LIMIT\",\"positionSide\":\"LONG\","
                 + "\"origQty\":\"0.001\",\"price\":\"70000\",\"timeInForce\":\"GTX\"}";
-        System.out.println(signedRequest("POST", "/az/future/trade/v1/order/create", null, body));
+        System.out.println(signedRequest("POST", "/future/trade/v1/order/create", null, body));
     }
 }
 ```
@@ -306,7 +306,7 @@ public class Sign {
 #!/usr/bin/env bash
 # Requires: bash, openssl, curl. Export AZ_API_KEY / AZ_SECRET_KEY first.
 HOST="${AZ_HOST:-https://f-api.az-qa.xyz}"   # sandbox; production: https://f-api.azverse.xyz
-PATH_="/az/future/trade/v1/order/create"
+PATH_="/future/trade/v1/order/create"
 BODY='{"symbol":"btc_usdt","orderSide":"BUY","orderType":"LIMIT","positionSide":"LONG","origQty":"0.001","price":"70000","timeInForce":"GTX"}'
 TS=$(( $(date +%s) * 1000 ))   # milliseconds (13 digits)
 

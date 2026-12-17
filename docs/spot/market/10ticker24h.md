@@ -6,7 +6,7 @@ sidebar_label: "Get 24h statistics ticker"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/spot/public/ticker/24h`</span>
+<span class="api-path">`/spot/public/ticker/24h`</span>
 
 #### **Limit Flow Rules**
 

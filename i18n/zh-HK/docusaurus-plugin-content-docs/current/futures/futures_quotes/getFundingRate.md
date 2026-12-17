@@ -6,7 +6,7 @@ sidebar_label: "獲取資金費率"
 
 <span class="api-method api-get">GET</span>
 
-<span class="api-path">`/az/future/market/v1/public/q/funding-rate`</span>
+<span class="api-path">`/future/market/v1/public/q/funding-rate`</span>
 
 #### **限流規則**
 1/s/ip <br> 注：此方法不需要簽名
@@ -21,7 +21,7 @@ sidebar_label: "獲取資金費率"
 
 ```java
 public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
+	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
 	System.out.println(text);
 }
 ```
