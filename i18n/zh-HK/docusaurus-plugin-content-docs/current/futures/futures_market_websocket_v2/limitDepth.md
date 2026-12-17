@@ -1,8 +1,10 @@
 ---
-title: "有限深度"
+title: "有限深度（非 RPI）"
 sidebar_position: 9
-sidebar_label: "有限深度"
+sidebar_label: "有限深度（非 RPI）"
 ---
+
+> **非 RPI 深度。** `depth*` 頻道只推送普通掛單，**不包含** RPI 訂單。如需包含 RPI 訂單的深度，請見 [有限深度（RPI）](./rpiLimitDepth.md)。
 
 **請求**
 

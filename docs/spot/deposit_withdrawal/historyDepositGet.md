@@ -20,6 +20,7 @@ sidebar_label: "Get history records of deposit"
 | limit | `int` | false | 10 | Limit number, max 200 | 1<=limit<=200 |
 | startTime | `long` | false |  | Start time used for filtering deposit list, timestamp in milliseconds |  |
 | endTime | `long` | false |  | End time used for filtering deposit list, timestamp in milliseconds |  |
+| transactionId | `string` | false |  | Transaction hash, exact match. Can be combined with other filters |  |
 
 **Response**
 

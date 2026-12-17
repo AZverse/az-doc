@@ -1,8 +1,10 @@
 ---
-title: "Limited depth"
+title: "Limited depth (Non-RPI)"
 sidebar_position: 9
-sidebar_label: "Limited depth"
+sidebar_label: "Limited depth (Non-RPI)"
 ---
+
+> **Non-RPI depth.** `depth*` channels push the regular order book only; RPI orders are **not** included. For depth including RPI orders, see [Limited depth (RPI)](./rpiLimitDepth.md).
 
 **request**
 

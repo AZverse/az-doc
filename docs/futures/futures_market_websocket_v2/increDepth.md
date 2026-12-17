@@ -1,8 +1,10 @@
 ---
-title: "Incremental depth"
+title: "Incremental depth (Non-RPI)"
 sidebar_position: 10
-sidebar_label: "Incremental depth"
+sidebar_label: "Incremental depth (Non-RPI)"
 ---
+
+> **Non-RPI depth.** `depth*` channels push the regular order book only; RPI orders are **not** included. For depth including RPI orders, see [Incremental depth (RPI)](./rpiIncreDepth.md).
 
 **request**
 

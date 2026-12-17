@@ -20,6 +20,7 @@ sidebar_label: "充值历史"
 | limit | `int` | false | 10 | 每页记录数，最大不超过200 | 1<=limit<=200 |
 | startTime | `long` | false |  | 查询范围开始边界，毫秒级时间戳 |  |
 | endTime | `long` | false |  | 查询范围结束边界，毫秒级时间戳 |  |
+| transactionId | `string` | false |  | 交易哈希，精确匹配；可与其他筛选条件同时使用 |  |
 
 **Response**
 

@@ -1,12 +1,14 @@
 ---
-title: "获取交易对深度信息"
+title: "获取交易对深度信息（非 RPI）"
 sidebar_position: 2
-sidebar_label: "获取交易对深度信息"
+sidebar_label: "获取交易对深度信息（非 RPI）"
 ---
 
 <span class="api-method api-get">GET</span>
 
 <span class="api-path">`/az/future/market/v1/public/cg/orderbook`</span>
+
+> **非 RPI 深度。** 本接口只返回普通挂单，**不包含** RPI 订单。如需包含 RPI 订单的深度，请见 [获取交易对的 RPI 深度信息](../futures_quotes/getDepthRpi.md)。
 
 Note：这个方法不需要签名
 

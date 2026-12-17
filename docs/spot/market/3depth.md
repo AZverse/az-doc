@@ -1,12 +1,14 @@
 ---
-title: "Get depth data"
+title: "Get depth data (Non-RPI)"
 sidebar_position: 4
-sidebar_label: "Get depth data"
+sidebar_label: "Get depth data (Non-RPI)"
 ---
 
 <span class="api-method api-get">GET</span>
 
 <span class="api-path">`/az/spot/public/depth`</span>
+
+> **Non-RPI depth.** This endpoint returns the regular order book only; RPI orders are **not** included. For depth including RPI orders, see [Get RPI depth data](./3depthRpi.md).
 
 #### **Limit Flow Rules**
 10/s/ip

@@ -1,12 +1,14 @@
 ---
-title: "获取交易对的深度信息"
+title: "获取交易对的深度信息（非 RPI）"
 sidebar_position: 10
-sidebar_label: "获取交易对的深度信息"
+sidebar_label: "获取交易对的深度信息（非 RPI）"
 ---
 
 <span class="api-method api-get">GET</span>
 
 <span class="api-path">`/az/future/market/v1/public/q/depth`</span>
+
+> **非 RPI 深度。** 本接口只返回普通挂单，**不包含** RPI 订单。如需包含 RPI 订单的深度，请见 [获取交易对的 RPI 深度信息](./getDepthRpi.md)。
 
 #### **限流规则**
 10/s/ip <br> 注：此方法不需要签名
@@ -21,8 +23,8 @@ sidebar_label: "获取交易对的深度信息"
 **Java**
 
 ```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
+public void getDepth() {
+	String text = HttpUtil.get(URL + "/data/api/az/future/market/v1/public/q/depth?symbol=btc_usdt&level=20");
 	System.out.println(text);
 }
 ```

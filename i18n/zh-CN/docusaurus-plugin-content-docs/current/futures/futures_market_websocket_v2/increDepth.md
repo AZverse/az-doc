@@ -1,8 +1,10 @@
 ---
-title: "增量深度"
+title: "增量深度（非 RPI）"
 sidebar_position: 10
-sidebar_label: "增量深度"
+sidebar_label: "增量深度（非 RPI）"
 ---
+
+> **非 RPI 深度。** `depth*` 频道只推送普通挂单，**不包含** RPI 订单。如需包含 RPI 订单的深度，请见 [增量深度（RPI）](./rpiIncreDepth.md)。
 
 **请求**
 

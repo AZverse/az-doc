@@ -10,7 +10,12 @@ sidebar_label: "提现"
 
 注意：参数以json形式放在body中
 
-注意：目前仅支持链上提现，内部转账（toAccountId）暂不支持；未携带链上 `address` 的请求会被拒绝并返回 "Internal transfer is not supported."
+注意：支持两种提现方式，`address` 与 `internalAddress` 必须且只能传一个；同时传或都不传会返回 "Parameter Incorrect"。
+
+- **链上提现**：传 `address` 和 `chain`。
+- **站内转账**：传 `internalAddress`，转给其他 AZ 用户。`internalAddress` 可以是收款人的 AZ 钱包地址、收款人的 AZ 充值地址（任一网络），或收款人的注册邮箱（不区分大小写）。无需传 `chain` 和 `memo`，不收手续费。
+
+注意：提现目的地（包括站内转账收款人）受该 API Key 的提现设置约束，如需配置请联系平台。
 #### **限流规则**
 
 1/s/apikey
@@ -21,14 +26,15 @@ sidebar_label: "提现"
 | --- | --- | --- | --- | --- | --- |
 | fromAccount | `string` | false | SPOT | 提现账户类型，现货或者是合约 | SPOT; FUTURES_U |
 | currency | `string` | true |  | 币种名称，可从'获取AZ可充提的币种'接口中获取 |  |
-| chain | `string` | true |  | 转账网络名称，可从'获取AZ可充提的币种'接口中获取。链上提现必填。 |  |
+| chain | `string` | false |  | 转账网络名称，可从'获取AZ可充提的币种'接口中获取。链上提现必填，站内转账无需传。 |  |
 | clientOrderId | `string` | false |  | 自定义客户端ID，正则：^[a-zA-Z0-9_]{4,32}$ |  |
 | amount | `number` | true |  | 提现金额，包含手续费部分 |  |
-| address | `string` | true |  | 提现地址。必填——目前仅支持链上提现，内部转账暂不支持。 |  |
-| memo | `string` | false |  | memo，对于EOS类似的需要memo的链必传 |  |
-| toAccountId | `number` | false |  | 收款用户ID。暂不支持——内部转账当前已禁用，该参数会被忽略，仅支持链上提现。 |  |
+| address | `string` | false |  | 链上提现地址。`address` 与 `internalAddress` 二选一。 |  |
+| internalAddress | `string` | false |  | 站内转账收款人：收款人的 AZ 钱包地址、AZ 充值地址或注册邮箱。`address` 与 `internalAddress` 二选一。 |  |
+| memo | `string` | false |  | memo，对于EOS类似的需要memo的链必传。仅链上提现使用。 |  |
+| toAccountId | `number` | false |  | 不支持，该参数会被忽略。站内转账请使用 `internalAddress`。 |  |
 
-**Request**
+**Request（链上提现）**
 
 ```json
 {
@@ -40,6 +46,16 @@ sidebar_label: "提现"
 }
 ```
 
+**Request（站内转账）**
+
+```json
+{
+    "currency":"usdt",
+    "amount":100,
+    "internalAddress":"user@example.com"
+}
+```
+
 **Response**
 
 ```json
@@ -48,7 +64,16 @@ sidebar_label: "提现"
     "mc": "SUCCESS",
     "ma": [],
     "result": {      
-        "id": 100    //Long  提现记录id，用于后期查询提现历史记录
+        "id": 100    //Long  提现记录id，用于后期查询提现历史记录。站内转账在提现历史中 `type` 为 INTERNAL_TRANSFER
     }
 }
 ```
+
+#### **站内转账错误码**
+
+| 错误码 | 说明 |
+| --- | --- |
+| WITHDRAW_042 | 收款人不是 AZ 平台账户 |
+| WITHDRAW_043 | 不能转给自己 |
+| WITHDRAW_044 | 不能转到自己的充值地址 |
+| WITHDRAW_049 | 出于安全考虑，该 API Key 不支持向此地址提现 |
