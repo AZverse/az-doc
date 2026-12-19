@@ -28,6 +28,8 @@ sidebar_label: "获取现货+合约资产明细"
       "perpsBotBalance": "0",      //合约策略机器人余额折算USDT
       "vaultBalance": "0",         //vault余额折算USDT(含未实现盈亏)
       "predictBalance": "0",       //预测市场未结算持仓估值折算USDT
+      "stockBalance": "0",        //股票资产折算USDT(已计入totalValue)
+      "stockBalanceStatus": "LIVE", //股票估值状态: LIVE=实时估值; STALE=本次估值失败,沿用最近一次成功值; UNAVAILABLE=暂不可用,此时stockBalance为0且totalValue不含股票
       "unrealizedPnl": "0",        //合约未实现盈亏(USDT)
       "availableAmount": "0"       //可用余额(USDT)
     },

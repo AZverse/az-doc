@@ -20,7 +20,7 @@ sidebar_label: "基本信息"
 #### **協議**
 
 
-* 訂閱：`{"method":"subscribe","params":["ticker@btc_usdt"],"id":<n>}`；成功應答 `{"id":<n>,"code":200,"msg":"success"}`，失敗應答 `{"id":<n>,"code":400,"msg":"<token>"}`（被限流時爲 `429`/`rate_limited`）。
+* 訂閱：`{"method":"subscribe","params":["ticker@btc_usdt"],"id":<n>}`；成功應答 `{"id":"<n>","code":200,"msg":"success"}`，失敗應答 `{"id":"<n>","code":400,"msg":"<token>"}`（被限流時爲 `429`/`rate_limited`）。
 
 * **每個推送幀都是統一信封 `{ch, event, data}`**：`ch` 爲頻道族名（分發鍵——同一 `ch` ⇒ 同一 `data` 結構），`event` 爲歸一後的訂閱串（按它對回自己的訂閱），`data` 爲載荷（單 symbol 頻道爲對象，批量頻道如 `tickers` 爲數組）。只包含非 null 字段。
 

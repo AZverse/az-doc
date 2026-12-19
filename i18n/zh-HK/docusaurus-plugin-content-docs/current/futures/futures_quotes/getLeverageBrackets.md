@@ -10,14 +10,11 @@ sidebar_label: "查詢所有交易對槓桿分層"
 
 注：**此方法不需要簽名**
 
-**Java**
+#### 請求參數
 
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
+| --- | --- | --- | --- | --- | --- |
+| symbols | `string` | false | N/A | 交易對，多個用逗號分隔（自動去除空格、忽略空項）；不傳則返回全部 |  |
 
 **Response**
 

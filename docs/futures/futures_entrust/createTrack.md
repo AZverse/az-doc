@@ -20,7 +20,7 @@ sidebar_label: "Create track"
 | callbackVal | `number` | true | N/A | Callback value | Greater than 0 |
 | orderSide | `string` | true | N/A | Order side | BUY;SELL |
 | origQty | `number` | true | N/A | Original quantity (base coin) |  |
-| positionSide | `string` | true | N/A | Position side:LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | Position side:LONG;SHORT. Required for hedge-mode accounts; may be omitted for one-way position mode accounts | LONG;SHORT |
 | positionType | `string` | true | N/A | Position type | CROSSED;ISOLATED |
 | symbol | `string` | true | N/A | Trading pair |  |
 | triggerPriceType | `string` | true | N/A | Trigger price type:INDEX_PRICE(Index price)；MARK_PRICE(Mark price)；LATEST_PRICE(latest price) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |

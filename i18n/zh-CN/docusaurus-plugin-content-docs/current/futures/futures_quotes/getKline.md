@@ -18,16 +18,7 @@ sidebar_label: "获取交易对的k线信息"
 | interval | `string` | true | N/A | 时间间隔 | 1m;3m;5m;15m;30m;1h;2h;4h;6h;8h;12h;1d;2d;3d;1w;1M |
 | startTime | `integer` | false | 当前时间 | 起始时间 |  |
 | endTime | `integer` | false | 当前时间 | 结束时间 |  |
-| limit | `integer` | false | 500 | 限制条数 |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| limit | `integer` | false | 500 | 限制条数 | 1~1500 |
 
 **Response**
 

@@ -10,14 +10,11 @@ sidebar_label: "See Leverage Stratification of All Trading Pairs"
 
 Note：This method does not require a signature.
 
-**Java**
+#### Parameters
 
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| Parameter | Type | Mandatory | Default | Description | Ranges |
+| --- | --- | --- | --- | --- | --- |
+| symbols | `string` | false | N/A | Trading pairs, multiple separated by commas (spaces trimmed, empty items ignored); all pairs if omitted |  |
 
 **Response**
 

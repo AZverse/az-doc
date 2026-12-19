@@ -22,15 +22,6 @@ sidebar_label: "Change Position Type"
 | positionTypeAllSymbol | `boolean` | false | N/A | Whether to apply the position type change to all trading pairs |  |
 | marginCoin | `string` | false | quoteCoin | Margin coin (optional, defaults to the quote coin) |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -12,15 +12,6 @@ sidebar_label: "Get User's Funds Information"
 
 200/s/apikey
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -40,10 +31,11 @@ public void getMarketConfig() {
         "crossedMargin": "19.62351083",         //Crossed Margin
         "availableBalance": "4999988.05001959", //Available balance
         "bonus": "0",                           //Bouns
-        "bonusDisRate": "0.5",                  //Experience Fund Deduction Rate at Trigger
+        "equityBonus": "0",          //Equity bonus balance (not included in availableBalance)
+        "bonusDisRate": "0",                  //Deprecated, always 0
         "depositCoupon": "0",                   //Deposit coupon
         "openOrderFeeFrozen": "0",              //Frozen order fee
-        "coupon": "0"                           //Coupon        
+        "coupon": "0"                           //Deprecated, always 0
     }
   ]
 }

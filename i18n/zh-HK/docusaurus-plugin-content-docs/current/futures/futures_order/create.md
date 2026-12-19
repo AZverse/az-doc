@@ -45,17 +45,20 @@ sidebar_label: "下單"
 | timeInForce | `string` | false | GTC | 有效方式：GTC;IOC;FOK;GTX;RPI;GTX_SELF_CANCEL | GTC;IOC;FOK;GTX;RPI;GTX_SELF_CANCEL |
 | triggerProfitPrice | `number` | false | N/A | 止盈價 |  |
 | triggerStopPrice | `number` | false | N/A | 止損價 |  |
-| positionSide | `string` | true | N/A | 倉位方向：LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | 倉位方向：LONG;SHORT（單向持倉賬戶可不傳） | LONG;SHORT |
+| reduceOnly | `boolean` | false | false | 只減倉 |  |
+| stp | `boolean` | false | false | 自成交防護：true 禁止自成交；false 允許自成交 |  |
+| marketOrderLevel | `integer` | false | N/A | 市價最優檔：1 為對手價；5、10、15 為對應檔位 |  |
+| triggerPriceType | `string` | false | N/A | 止盈止損觸發價格類型 | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |
+| profitDelegateOrderType | `string` | false | N/A | 止盈委託訂單類型 | LIMIT;MARKET |
+| profitDelegateTimeInForce | `string` | false | N/A | 止盈委託有效方式 | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
+| profitDelegatePrice | `number` | false | N/A | 止盈委託價格 |  |
+| stopDelegateOrderType | `string` | false | N/A | 止損委託訂單類型 | LIMIT;MARKET |
+| stopDelegateTimeInForce | `string` | false | N/A | 止損委託有效方式 | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
+| stopDelegatePrice | `number` | false | N/A | 止損委託價格 |  |
+| leverage | `integer` | false | N/A | 槓桿倍數 |  |
+| marginCoin | `string` | false | Quote coin | 保證金幣種，如 USDT/USDC/USDS；不傳則默認為交易對的計價幣 |  |
 | newOrderRespType | `string` | false | ACK | 響應類型：ACK 受理即返回訂單id；RESULT 對市價單及 IOC/FOK 限價單最多等待 1 秒，返回訂單終態（見下方說明） | ACK;RESULT |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
 
 **Response**
 

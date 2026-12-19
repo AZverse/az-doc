@@ -10,15 +10,6 @@ sidebar_label: "獲取合約信息"
 
 Note：這個方法不需要簽名.
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/cg/contracts");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -12,15 +12,6 @@ sidebar_label: "獲取用戶資金"
 
 200/s/apikey
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -40,10 +31,11 @@ public void getMarketConfig() {
         "crossedMargin": "19.62351083",         //全倉起始保證金
         "availableBalance": "4999988.05001959", //可用餘額
         "bonus": "0",                           //體驗金餘額
-        "bonusDisRate": "0.5",                  //觸發時的體驗金抵扣率
+        "equityBonus": "0",          //權益金餘額（不計入可用餘額）
+        "bonusDisRate": "0",                  //已棄用，恆為 0
         "depositCoupon": "0",                   //充值抵扣金
         "openOrderFeeFrozen": "0",              //訂單手續費凍結
-        "coupon": "0"                           //抵扣金餘額        
+        "coupon": "0"                           //已棄用，恆為 0
     }
   ]
 }

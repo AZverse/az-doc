@@ -17,7 +17,7 @@ sidebar_label: "Create Stop Limit"
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | Trading pair |  |
-| positionSide | `string` | true | N/A | Position side:LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | Position side:LONG;SHORT. Required for hedge-mode accounts; may be omitted for one-way position mode accounts | LONG;SHORT |
 | origQty | `number` | false | N/A | Quantity (base coin) |  |
 | triggerPriceType | `string` | false | N/A | Trigger price type:INDEX_PRICE(Index price)；MARK_PRICE(Mark price)；LATEST_PRICE(latest price) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |
 | triggerProfitPrice | `number` | false | N/A | TP trigger price |  |
@@ -33,15 +33,6 @@ sidebar_label: "Create Stop Limit"
 | clientOrderId | `string` | false | N/A | Client order ID |  |
 | clientMedia | `string` | false | N/A | Client media |  |
 | clientMediaChannel | `string` | false | N/A | Client media channel |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
 
 ```
 {

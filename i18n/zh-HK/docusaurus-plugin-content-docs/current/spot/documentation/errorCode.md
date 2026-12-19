@@ -129,3 +129,4 @@ sidebar_label: "響應代碼"
 | GATEWAY_0002  | 觸發風控  |
 | GATEWAY_0003  | 觸發風控  |
 | GATEWAY_0004  | 觸發風控  |
+| GATEWAY_0005  | 觸發風控  |

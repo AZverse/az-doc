@@ -22,15 +22,6 @@ sidebar_label: "Alter Margin"
 | type | `string` | true | N/A | Adjust direction (add isolated margin, reduce isolated margin) | ADD;SUB |
 | marginCoin | `string` | false | quoteCoin | Margin coin (optional, defaults to the quote coin) |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

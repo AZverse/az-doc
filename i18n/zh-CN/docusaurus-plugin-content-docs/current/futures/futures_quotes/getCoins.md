@@ -10,15 +10,6 @@ sidebar_label: "获取交易对币种"
 
 注：**此方法不需要签名**
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

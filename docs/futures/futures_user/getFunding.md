@@ -23,15 +23,6 @@ sidebar_label: "Get Fund Fee Information"
 | startTime | `integer` | false | N/A | Start time |  |
 | endTime | `integer` | false | N/A | End time |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

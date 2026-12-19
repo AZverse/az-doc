@@ -16,7 +16,8 @@ sidebar_label: "Cancel Orders"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| orderId | `Integer` | true | N/A | Order ID |  |
+| orderId | `Long` | false | N/A | Order ID (pass either orderId or clientOrderId) |  |
+| clientOrderId | `string` | false | N/A | Client order ID (pass either orderId or clientOrderId) |  |
 
 **Response**
 

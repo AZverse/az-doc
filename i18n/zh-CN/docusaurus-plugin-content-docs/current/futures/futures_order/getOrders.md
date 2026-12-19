@@ -18,20 +18,12 @@ sidebar_label: "查询订单"
 | --- | --- | --- | --- | --- | --- |
 | clientOrderId | `String` | false | N/A | 自定义订单id |  |
 | page | `integer` | false | 1 | 页码 |  |
-| size | `integer` | false | 10 | 单页数 |  |
+| size | `integer` | false | 10 | 单页数量（查询 NEW/PLACED/PARTIALLY_FILLED/UNFINISHED 等未完结状态时，page 与 size 都传才分页，否则返回全部） | 1-100 |
 | startTime | `integer` | false | N/A | 开始时间 |  |
 | endTime | `integer` | false | N/A | 结束时间 |  |
-| state | `string` | false | NEW | 订单状态 NEW：新建订单（未成交）；PARTIALLY_FILLED：部分成交；FILLED：全部成交；CANCELED：用户撤销；REJECTED：下单失败；EXPIRED：已过期；UNFINISHED：未完成；HISTORY：（历史） |  |
+| state | `string` | false | N/A | 订单状态 NEW：新建订单（未成交）；PARTIALLY_FILLED：部分成交；FILLED：全部成交；CANCELED：用户撤销；REJECTED：下单失败；EXPIRED：已过期；UNFINISHED：未完成；HISTORY：（历史）（不传则不按状态过滤） |  |
 | symbol | `string` | false | N/A | 交易对 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| forceClose | `boolean` | false | false | 是否查询强平订单（false 时不返回强平订单） |  |
 
 **Response**
 

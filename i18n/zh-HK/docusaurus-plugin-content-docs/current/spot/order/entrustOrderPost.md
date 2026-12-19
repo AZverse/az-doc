@@ -21,7 +21,7 @@ ENTRUST_PROFIT 爲止盈止損委託，由 triggerPrice 觸發；ENTRUST_TRACK �
 | clientOrderId | `string` | false |  | 客戶端ID（最長32位） |  |
 | side | `string` | true |  | 買賣方向 BUY-買,SELL-賣 |  |
 | type | `string` | true |  | 委託類型 ENTRUST_PROFIT-止盈止損,ENTRUST_TRACK-跟蹤委託 |  |
-| timeInForce | `string` | true |  | 有效方式 GTC, FOK, IOC, GTX, GTX_SELF_CANCEL |  |
+| timeInForce | `string` | true |  | 有效方式。止盈止損（ENTRUST_PROFIT）：GTC, FOK, IOC, GTX, GTX_SELF_CANCEL；追蹤委託（ENTRUST_TRACK）：僅 IOC, FOK |  |
 | bizType | `string` | true |  | 業務類型 SPOT-現貨 |  |
 | quantity | `number` | false |  | 數量。止盈止損必填；跟蹤委託賣出時必填 |  |
 | quoteQty | `number` | false |  | 金額。止盈止損不填；跟蹤委託買入時必填 |  |

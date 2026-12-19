@@ -16,21 +16,12 @@ sidebar_label: "查詢Builder用戶未完成訂單"
 
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
-| address | `string` | false | N/A | 用戶錢包地址 |  |
+| address | `string` | false | N/A | 用戶錢包地址（不傳則查詢該 builder 下所有用戶） |  |
 | direction | `string` | false | NEXT | 方向（PREV:上一頁；NEXT:下一頁） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | 條數 |  |
+| limit | `integer` | false | 10 | 每頁數量 | 1-50 |
 | startTime | `integer` | false | N/A | 起始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 
@@ -42,11 +33,12 @@ public void getMarketConfig() {
   },
   "msgInfo": "",
   "result": {
-    "total": 7,
-    "size": 7,
-    "content": [
+    "hasNext": false,                     //是否有下一頁
+    "hasPrev": false,                     //是否有上一頁
+    "items": [
       {
           "orderId": "588227439032729152",  //訂單id
+          "address": "0x1234...abcd",      //用戶錢包地址
           "symbol": "mathbb_usdt",          //交易對
           "orderSide": "SELL",              //買賣方向
           "orderType": "LIMIT",             //訂單類型
@@ -62,6 +54,8 @@ public void getMarketConfig() {
           "closePosition": false,           //是否條件全平倉
           "forceClose": false,              //是否是強平訂單
           "leverage": 1,
+          "openPrice": null,               //開倉價格（根據平倉均價計算）
+          "closeProfit": "0",              //平倉盈虧
           "fee": "0.00230466",              //手續費
           "builderFee": "0.0006914",        //builder手續費
           "createdTime": 1769946350202,

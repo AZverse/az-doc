@@ -22,15 +22,6 @@ sidebar_label: "修改持倉模式"
 | positionTypeAllSymbol | `boolean` | false | N/A | 是否對所有交易對生效 |  |
 | marginCoin | `string` | false | quoteCoin | 保證金幣種（可選，默認計價幣） |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -18,20 +18,12 @@ sidebar_label: "查詢訂單"
 | --- | --- | --- | --- | --- | --- |
 | clientOrderId | `String` | false | N/A | 自定義訂單id |  |
 | page | `integer` | false | 1 | 頁碼 |  |
-| size | `integer` | false | 10 | 單頁數 |  |
+| size | `integer` | false | 10 | 單頁數量（查詢 NEW/PLACED/PARTIALLY_FILLED/UNFINISHED 等未完結狀態時，page 與 size 都傳才分頁，否則返回全部） | 1-100 |
 | startTime | `integer` | false | N/A | 開始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-| state | `string` | false | NEW | 訂單狀態 NEW：新建訂單（未成交）；PARTIALLY_FILLED：部分成交；FILLED：全部成交；CANCELED：用戶撤銷；REJECTED：下單失敗；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） |  |
+| state | `string` | false | N/A | 訂單狀態 NEW：新建訂單（未成交）；PARTIALLY_FILLED：部分成交；FILLED：全部成交；CANCELED：用戶撤銷；REJECTED：下單失敗；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史）（不傳則不按狀態過濾） |  |
 | symbol | `string` | false | N/A | 交易對 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| forceClose | `boolean` | false | false | 是否查詢強平訂單（false 時不返回強平訂單） |  |
 
 **Response**
 

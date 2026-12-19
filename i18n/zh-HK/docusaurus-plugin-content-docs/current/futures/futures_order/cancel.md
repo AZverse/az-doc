@@ -16,7 +16,8 @@ sidebar_label: "撤銷訂單"
 
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
-| orderId | `Integer` | true | N/A | 訂單id |  |
+| orderId | `Long` | false | N/A | 訂單id（orderId 與 clientOrderId 至少傳一個） |  |
+| clientOrderId | `string` | false | N/A | 自定義訂單id（orderId 與 clientOrderId 至少傳一個） |  |
 
 **Response**
 

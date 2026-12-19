@@ -10,15 +10,6 @@ sidebar_label: "获取全交易对的行情信息"
 
 注：**此方法不需要签名**
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

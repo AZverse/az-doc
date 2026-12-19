@@ -20,15 +20,6 @@ sidebar_label: "Get Depth Data of Trading Pairs (Non-RPI)"
 | symbol | `string` | true | N/A | Trading pair |  |
 | level | `integer` | true | N/A | Level(min:1,max:50) |  |
 
-**Java**
-
-```java
-public void getDepth() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/q/depth?symbol=btc_usdt&level=20");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

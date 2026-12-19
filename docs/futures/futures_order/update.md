@@ -30,15 +30,6 @@ sidebar_label: "Update Orders"
 | stopDelegatePrice | `number` | false | N/A | Stop-Loss order price |  |
 | followUpOrder | `boolean` | false | N/A |  | If true, it indicates chase order |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

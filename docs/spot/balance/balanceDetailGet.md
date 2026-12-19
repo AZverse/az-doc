@@ -28,6 +28,8 @@ Aggregated asset detail: converted summary + per-currency spot detail + per-curr
       "perpsBotBalance": "0",      //perp strategy-bot balance converted to USDT
       "vaultBalance": "0",         //vault balance converted to USDT (incl. unrealized PnL)
       "predictBalance": "0",       //prediction-market unsettled position valuation converted to USDT
+      "stockBalance": "0",        //stock balance converted to USDT (included in totalValue)
+      "stockBalanceStatus": "LIVE", //stock valuation status: LIVE=real-time; STALE=valuation failed, the last successful value is used; UNAVAILABLE=temporarily unavailable, stockBalance is 0 and totalValue excludes stocks
       "unrealizedPnl": "0",        //perp unrealized PnL (USDT)
       "availableAmount": "0"       //available balance (USDT)
     },

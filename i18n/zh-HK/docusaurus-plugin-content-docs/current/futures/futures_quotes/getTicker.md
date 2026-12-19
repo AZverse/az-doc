@@ -16,15 +16,6 @@ sidebar_label: "獲取指定交易對的行情信息"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易對 |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

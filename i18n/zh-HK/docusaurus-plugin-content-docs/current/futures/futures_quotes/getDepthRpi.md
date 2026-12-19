@@ -28,15 +28,6 @@ sidebar_label: "獲取交易對的 RPI 深度信息"
 | symbol | `string` | true | N/A | 交易對 |  |
 | level | `integer` | true | N/A | 檔位（min:1,max:1000） |  |
 
-**Java**
-
-```java
-public void getRpiDepth() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/q/depth/rpi?symbol=btc_usdt&level=20");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -16,21 +16,12 @@ sidebar_label: "查詢歷史計劃委託"
 
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
-| symbol | `string` | true | N/A | 交易對（不傳時撤銷所有交易對） |  |
+| symbol | `string` | false | N/A | 交易對（不傳時查詢所有交易對） |  |
 | direction | `string` | false | NEXT | 方向（PREV:上一頁；NEXT:下一頁） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
 | limit | `integer` | false | 10 | 條數 |  |
 | startTime | `integer` | false | N/A | 起始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

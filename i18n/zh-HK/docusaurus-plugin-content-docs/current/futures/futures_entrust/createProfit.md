@@ -17,7 +17,7 @@ sidebar_label: "創建止盈止損"
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易對 |  |
-| positionSide | `string` | true | N/A | 倉位方向：LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | 倉位方向：LONG;SHORT；雙向持倉賬戶必填，單向持倉賬戶可不傳 | LONG;SHORT |
 | origQty | `number` | false | N/A | 數量（base 幣） |  |
 | triggerPriceType | `string` | false | N/A | 觸發價格類型：INDEX_PRICE(指數價格)；MARK_PRICE(標記價格)；LATEST_PRICE(最新價格) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |
 | triggerProfitPrice | `number` | false | N/A | 止盈觸發價 |  |
@@ -33,15 +33,6 @@ sidebar_label: "創建止盈止損"
 | clientOrderId | `string` | false | N/A | 客戶端ID |  |
 | clientMedia | `string` | false | N/A | 客戶端媒體 |  |
 | clientMediaChannel | `string` | false | N/A | 客戶端媒體渠道 |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
 
 ```
 {

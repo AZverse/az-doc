@@ -29,6 +29,6 @@ sidebar_label: "撤銷當前掛單"
   "ma": [
     {}
   ],
-  "result": {}
+  "result": {}   //ITERATOR 模式 result 爲 true/false（是否有訂單被撤銷）；CMD 模式無數據
 }
 ```

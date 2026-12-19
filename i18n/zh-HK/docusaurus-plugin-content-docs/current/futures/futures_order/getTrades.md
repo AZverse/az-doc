@@ -23,15 +23,8 @@ sidebar_label: "查詢成交明細"
 | fromId | `string` | false |  | 上次開始分頁的Id，即記錄的主鍵id |  |
 | direction | `string` | false | NEXT | 分頁方向 | NEXT：下一頁，PREV：上一頁 |
 | size | `int` | false | 10 | 每頁記錄數，最大不超過100 | 1<=limit<=100 |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| orderSide | `integer` | false | N/A | 買賣方向：1 買；2 賣 | 1;2 |
+| positionDirection | `string` | false | N/A | 開平多空方向，多個值用逗號分隔或重複傳參 | OPEN_LONG;CLOSE_LONG;OPEN_SHORT;CLOSE_SHORT |
 
 **Response**
 
@@ -60,8 +53,16 @@ public void getMarketConfig() {
                 "takerMaker": "TAKER",           
                 "orderSide": "BUY",              //買賣方向
                 "positionSide": "LONG",          //持倉方向
-                "oppositeUserId": "3726765",     //對手方用戶id
-                "oppositeOrderId": "55149707"    //對手方訂單id
+                "voucherId": null,               //體驗券ID；普通訂單為 null
+                "positionMode": 0,               //下單時的持倉模式：0 雙向；1 單向
+                "sourceType": "MATCHER",         //成交來源
+                "realizedPnl": "0",              //已實現盈虧
+                "couponDeductFee": "0",          //手續費-抵扣券抵扣金額
+                "bonusDeductFee": "0",           //手續費-體驗金抵扣金額
+                "bonusFeeDeduct": "0",           //手續費-體驗金抵扣金額（與 bonusDeductFee 同值）
+                "bonusLossDeduct": "0",          //虧損-體驗金抵扣金額
+                "equityBonusFeeDeduct": "0",     //手續費-權益金抵扣金額
+                "equityBonusLossDeduct": "0"     //虧損-權益金抵扣金額
             }
         ]
   }

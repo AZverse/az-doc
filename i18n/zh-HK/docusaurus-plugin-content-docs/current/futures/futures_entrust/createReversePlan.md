@@ -21,7 +21,7 @@ sidebar_label: "創建計劃反手"
 | origQty | `number` | true | N/A | 數量（base 幣） |  |
 | price | `number` | false | N/A | 價格 |  |
 | stopPrice | `number` | false | N/A | 觸發價 |  |
-| positionSide | `string` | true | N/A | 倉位方向：LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | 倉位方向：LONG;SHORT；雙向持倉賬戶必填，單向持倉賬戶可不傳 | LONG;SHORT |
 | positionType | `string` | false | N/A | 倉位模式：CROSSED(全倉);ISOLATED(逐倉) | CROSSED;ISOLATED |
 | timeInForce | `string` | false | IOC | 有效方式：GTC;IOC;FOK;GTX;GTX_SELF_CANCEL | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
 | triggerPriceType | `string` | true | N/A | 觸發價格類型：INDEX_PRICE(指數價格)；MARK_PRICE(標記價格)；LATEST_PRICE(最新價格) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |

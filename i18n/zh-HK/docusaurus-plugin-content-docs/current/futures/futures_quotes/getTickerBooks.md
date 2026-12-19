@@ -10,15 +10,6 @@ sidebar_label: "獲取全交易對的買一賣一行情信息"
 
 注：**此方法不需要簽名**
 
-**Java**
-
-```java
-public void getTickerBokk() {
-	String text = HttpUtil.get(URL + "/data/api//future/market/v1/public/q/ticker/books?symbol=btc_usdt");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

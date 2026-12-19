@@ -16,7 +16,7 @@ sidebar_label: "批量下单"
 | 参数                 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 |--------------------| --- | --- | --- | - | --- |
 | clientBatchId      | `string` | false |  | 客户端批次号，正则：^[a-zA-Z0-9_]{4,32}$ |  |
-| items              | `array` | true |  | 集合 |  |
+| items              | `array` | true |  | 数组，1-100 个 |  |
 | item.symbol        | `string` | true |  | 交易对 |  |
 | item.clientOrderId | `string` | false |  | 客户端ID，正则：^[a-zA-Z0-9_]{4,32}$ |  |
 | item.side          | `string` | true |  | 订单方向 BUY-买,SELL-卖 |  |

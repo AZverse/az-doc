@@ -18,15 +18,6 @@ sidebar_label: "獲取持倉爆倉信息"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false | N/A | 交易對（不傳時查詢所有交易對的持倉爆倉信息） |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/future/user/v1/position/break-list");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

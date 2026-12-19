@@ -21,7 +21,7 @@ sidebar_label: "Create Reverse Trigger Orders"
 | origQty | `number` | true | N/A | Quantity (base coin) |  |
 | price | `number` | false | N/A | Price |  |
 | stopPrice | `number` | false | N/A | Trigger price |  |
-| positionSide | `string` | true | N/A | Position side:LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | Position side:LONG;SHORT. Required for hedge-mode accounts; may be omitted for one-way position mode accounts | LONG;SHORT |
 | positionType | `string` | false | N/A | Position type:CROSSED(Cross margin);ISOLATED(Isolated margin) | CROSSED;ISOLATED |
 | timeInForce | `string` | false | IOC | Valid way:GTC;IOC;FOK;GTX;GTX_SELF_CANCEL | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
 | triggerPriceType | `string` | true | N/A | Trigger price type:INDEX_PRICE(Index price)；MARK_PRICE(Mark price)；LATEST_PRICE(latest price) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |

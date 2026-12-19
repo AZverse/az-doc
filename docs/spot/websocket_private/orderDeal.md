@@ -25,8 +25,7 @@ eg: trade
         "v": "9030",               //quoteQty
         "b": true,                 //whether is buyerMaker or not
         "tm": 1,                   //1-taker 2-maker
-        "rfq": false,              //whether is RFQ trade or not
-        "ouid": 6216559590087220004 //opposite user id (prediction market maker only)
+        "rfq": false               //whether is RFQ trade or not
     },
     "ts": 1655992403617
 }

@@ -10,15 +10,6 @@ sidebar_label: "Get Trading Pair Currency"
 
 Note：This method does not require a signature.
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

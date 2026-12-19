@@ -14,7 +14,7 @@ reponse field information, refer to the Get single interface
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| orderIds | `string` | true |  | order Ids eg:  6216559590087220004, <br>6216559590087220004 |  |
+| orderIds | `string` | true |  | order Ids, up to 100, eg:  6216559590087220004, <br>6216559590087220004 |  |
 
 **Response**
 

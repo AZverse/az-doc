@@ -45,17 +45,20 @@ origQty = (Balance * Percent * Leverage ) / Mark_price
 | timeInForce | `string` | false | GTC | Valid way:GTC;IOC;FOK;GTX;RPI;GTX_SELF_CANCEL | GTC;IOC;FOK;GTX;RPI;GTX_SELF_CANCEL |
 | triggerProfitPrice | `number` | false | N/A | Stop profit price |  |
 | triggerStopPrice | `number` | false | N/A | Stop loss price |  |
-| positionSide | `string` | true | N/A | Position side:LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | Position side:LONG;SHORT (may be omitted for one-way position accounts) | LONG;SHORT |
+| reduceOnly | `boolean` | false | false | Reduce-only order |  |
+| stp | `boolean` | false | false | Self-trade prevention: true forbids self-trade; false allows it |  |
+| marketOrderLevel | `integer` | false | N/A | Best-level for market orders: 1 = counterparty price; 5, 10, 15 = depth level |  |
+| triggerPriceType | `string` | false | N/A | Trigger price type for take-profit/stop-loss | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |
+| profitDelegateOrderType | `string` | false | N/A | Take-profit delegate order type | LIMIT;MARKET |
+| profitDelegateTimeInForce | `string` | false | N/A | Take-profit delegate time in force | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
+| profitDelegatePrice | `number` | false | N/A | Take-profit delegate price |  |
+| stopDelegateOrderType | `string` | false | N/A | Stop-loss delegate order type | LIMIT;MARKET |
+| stopDelegateTimeInForce | `string` | false | N/A | Stop-loss delegate time in force | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
+| stopDelegatePrice | `number` | false | N/A | Stop-loss delegate price |  |
+| leverage | `integer` | false | N/A | Leverage |  |
+| marginCoin | `string` | false | Quote coin | Margin coin, e.g. USDT/USDC/USDS; defaults to the quote coin of the trading pair if not passed |  |
 | newOrderRespType | `string` | false | ACK | Response type:ACK returns the order id once accepted;RESULT waits up to 1 second for MARKET and IOC/FOK LIMIT orders and returns the final order state (see below) | ACK;RESULT |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
 
 **Response**
 

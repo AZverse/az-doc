@@ -15,16 +15,7 @@ Note：This method does not require a signature.
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | Trading pair |  |
-| num | `integer` | false | 50 | Quantity |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| num | `integer` | false | 50 | Quantity | min:1 |
 
 **Response**
 
@@ -42,7 +33,7 @@ public void getKLine() {
         "s": "btc_usdt",    //Trading pair
         "p": "110088.8",    //Price
         "a": "3",           //Volume
-        "m": "BID"          //Order side
+        "m": "BID"          //Order side: BID / ASK
     }
   ]
 }

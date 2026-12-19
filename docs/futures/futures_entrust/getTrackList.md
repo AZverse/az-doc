@@ -22,15 +22,6 @@ sidebar_label: "Get track list(all active)"
 | startTime | `integer` | false | N/A | start time |  |
 | symbol | `string` | false | N/A | symbol |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-list");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

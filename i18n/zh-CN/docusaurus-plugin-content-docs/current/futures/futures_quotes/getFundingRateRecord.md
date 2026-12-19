@@ -19,15 +19,6 @@ sidebar_label: "获取资金费率记录"
 | direction | `string` | false | NEXT | 方向（PREV:上一页；NEXT:下一页） | PREV;NEXT |
 | limit | `integer` | false | 10 | 条数 |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

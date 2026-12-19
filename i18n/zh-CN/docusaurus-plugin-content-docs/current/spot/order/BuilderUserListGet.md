@@ -32,6 +32,7 @@ sidebar_label: "builder用户列表查询"
   "data": {
       "items": [{
                   "address": "0x17bdacf05b156786d28bc3876cb1d3adef7a5486",
+                  "email": "user@example.com",   //邮箱，可能为空
                   "totalBalance": "9994.8559",
                   "perpetualBalance": "9994.8559",
                   "spotBalance": "0",

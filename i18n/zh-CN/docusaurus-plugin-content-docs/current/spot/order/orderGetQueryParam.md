@@ -13,7 +13,7 @@ sidebar_label: "单笔查询"
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
 | orderId | `number` | false |  | 订单ID |  |
-| clientOrderId | `string` | false |  | 客户端订单号 |  |
+| clientOrderId | `string` | false |  | 客户端订单号。orderId 与 clientOrderId 至少传一个（同时传以 orderId 为准） |  |
 
 **Response**
 
@@ -56,6 +56,7 @@ sidebar_label: "单笔查询"
     "closed": false,                        //是否关闭
     "state": "NEW",                         //订单状态 NEW-新建,PARTIALLY_FILLED-部分成交,FILLED-全部成交,CANCELED-用户撤单,REJECTED-下单失败,EXPIRED-过期(time_in_force撤单或溢价撤单)
     "time": 1655958915583,                  //订单时间
+    "ip": "127.0.0.1",                      //ip地址
     "updatedTime": 1655958915583            //订单更新时间
   }
 }

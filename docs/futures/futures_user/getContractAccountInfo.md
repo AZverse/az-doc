@@ -16,16 +16,7 @@ sidebar_label: "Get contract account assets"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| queryAccountId | `string` | false | N/A | account id |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| queryAccountId | `integer` | false | N/A | account id |  |
 
 **Response**
 
@@ -52,8 +43,13 @@ public void getMarketConfig() {
         "convertUsdtAmount": "2078.5726", // walletBalance wallet asset conversion to USDT
         "profit": "0", // Profit and loss
         "notProfit": "0", // unrealized profit or loss
+        "crossNotProfit": "0", // Crossed unrealized profit and loss (USDT equivalent)
         "bonus": "0", // Trial fee
-        "coupon": "0" // Deduction
+        "equityBonus": "0", // Equity bonus balance (not included in amount)
+        "coupon": "0", // Deduction
+        "depositCoupon": "0", // Deposit coupon
+        "marginBalance": "0", // Margin balance
+        "openOrderFeeFrozen": "0" // Frozen open order fee
     }
  ],
   "returnCode": 0

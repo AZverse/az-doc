@@ -18,15 +18,6 @@ sidebar_label: "查詢單個跟蹤委託"
 | --- | --- | --- | --- | --- | --- |
 | trackId | `integer` | true | N/A | 跟蹤委託id |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-detail");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

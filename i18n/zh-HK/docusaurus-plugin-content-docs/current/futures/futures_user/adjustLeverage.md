@@ -21,15 +21,6 @@ sidebar_label: "調整槓桿倍數"
 | leverage | `integer` | true | N/A | 槓桿倍數 |  |
 | specId | `number` | false | N/A | 體驗金券id |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -18,15 +18,6 @@ sidebar_label: "Get single track detail"
 | --- | --- | --- | --- | --- | --- |
 | trackId | `integer` | true | N/A | track id |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-detail");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

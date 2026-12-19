@@ -16,21 +16,12 @@ sidebar_label: "See Trigger Orders History"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| symbol | `string` | true | N/A | Trading pairs (queries all trading pairs if not passed) |  |
+| symbol | `string` | false | N/A | Trading pairs (queries all trading pairs if not passed) |  |
 | direction | `string` | false | NEXT | Direction（PREV:Previous page；NEXT:Next page） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
 | limit | `integer` | false | 10 | Limit |  |
 | startTime | `integer` | false | N/A | Start time |  |
 | endTime | `integer` | false | N/A | End time |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

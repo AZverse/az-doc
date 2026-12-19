@@ -18,15 +18,6 @@ sidebar_label: "See Trigger Orders base on EntrustId"
 | --- | --- | --- | --- | --- | --- |
 | entrustId | `integer` | true | N/A | Order ID |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

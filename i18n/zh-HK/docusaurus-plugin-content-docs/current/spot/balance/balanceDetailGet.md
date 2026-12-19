@@ -28,6 +28,8 @@ sidebar_label: "獲取現貨+合約資產明細"
       "perpsBotBalance": "0",      //合約策略機器人餘額折算USDT
       "vaultBalance": "0",         //vault餘額折算USDT(含未實現盈虧)
       "predictBalance": "0",       //預測市場未結算持倉估值折算USDT
+      "stockBalance": "0",        //股票資產折算USDT(已計入totalValue)
+      "stockBalanceStatus": "LIVE", //股票估值狀態: LIVE=即時估值; STALE=本次估值失敗,沿用最近一次成功值; UNAVAILABLE=暫不可用,此時stockBalance為0且totalValue不含股票
       "unrealizedPnl": "0",        //合約未實現盈虧(USDT)
       "availableAmount": "0"       //可用餘額(USDT)
     },

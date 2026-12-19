@@ -23,15 +23,6 @@ sidebar_label: "Get history track list(inactive)"
 | startTime | `integer` | false | N/A | start time |  |
 | symbol | `string` | false | N/A | symbol |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-list-history");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -43,7 +34,7 @@ public void getTrackDetail() {
   "msgInfo": "",
   "result": {
     "hasNext": true,               //Is there a next page
-    "hasPre": true,                //Is there a previous page
+    "hasPrev": true,                //Is there a previous page
     "items": [
       {
         "activationPrice": 0,      //Activation price

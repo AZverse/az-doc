@@ -12,14 +12,11 @@ sidebar_label: "一鍵平倉"
 
 200/s/apikey
 
-**Java**
+#### 請求參數
 
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
+| --- | --- | --- | --- | --- | --- |
+| symbol | `string` | false | N/A | 交易對（不傳時平掉所有交易對的持倉） |  |
 
 **Response**
 
@@ -34,3 +31,4 @@ public void getMarketConfig() {
   "returnCode": 0
 }
 ```
+

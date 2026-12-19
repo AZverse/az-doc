@@ -16,26 +16,17 @@ sidebar_label: "查詢止盈止損"
 
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
-| symbol | `string` | true | N/A | 交易對（不傳時撤銷所有交易對） |  |
+| symbol | `string` | false | N/A | 交易對（不傳時查詢所有交易對） |  |
 | page | `integer` | false | 1 | 頁碼 |  |
 | size | `integer` | false | 10 | 單頁數 |  |
 | startTime | `integer` | false | N/A | 開始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-| state | `string` | true | N/A | 委託狀態 NOT_TRIGGERED：新建委託（未觸發）；TRIGGERING：觸發中；TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
+| state | `string` | false | N/A | 委託狀態 NOT_TRIGGERED：新建委託（未觸發）；TRIGGERING：觸發中；TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
 | positionType | `string` | false | N/A | 倉位模式：CROSSED(全倉);ISOLATED(逐倉) | CROSSED;ISOLATED |
 | positionSide | `string` | false | N/A | 倉位方向：LONG(多倉);SHORT(空倉) | LONG;SHORT |
 | closeType | `string` | false | N/A | TPSL平倉類型：FIXED(固定倉位);ALL(全部倉位) | FIXED;ALL |
 | sortType | `string` | false | N/A | TPSL排序方式：CTIME(委託時間);TP_PRICE(止損觸發價格);SL_PRICE(止盈觸發價格) | CTIME;TP_PRICE;SL_PRICE |
 | sortDirection | `string` | false | N/A | TPSL排序方向：ASC(升序);DESC(降序) | ASC;DESC |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

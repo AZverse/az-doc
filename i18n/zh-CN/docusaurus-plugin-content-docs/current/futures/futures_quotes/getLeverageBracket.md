@@ -16,15 +16,6 @@ sidebar_label: "查询单个交易对杠杆分层"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易对 |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

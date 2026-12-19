@@ -12,13 +12,13 @@ sidebar_label: "Limited depth (Non-RPI)"
 
 format: depth5@\{symbol\} / depth10@\{symbol\} / depth20@\{symbol\} / depth50@\{symbol\} / depth100@\{symbol\}
 
-(the level is part of the channel name; supported levels are 5 / 10 / 20 / 50 / 100. The legacy form `depth@<symbol>,<level>` is also accepted and normalized.)
+(the level is part of the channel name; supported levels are 5 / 10 / 20 / 50 / 100. The legacy form `depth@<symbol>,<level>` is also accepted; for that form `event` is echoed as `depth@<symbol>,<level>` (e.g. `depth@btc_usdt,20`) rather than `depth<level>@<symbol>`, and an optional third segment (interval: 100 / 250 / 500 / 1000, with or without `ms`) is accepted but ignored.)
 
 eg: depth20@btc\_usdt
 
 rate: real (the server throttles high-frequency symbols)
 
-Each frame is a full top-N snapshot (whole-book replace, no increments). The envelope `ch` is the family name `depth`; `event` is the normalized subscription string (e.g. `depth20@btc_usdt`). `data.id` is the matching-engine updateId as a **string** version marker (a different source from the full-depth channel's local `u`).
+Each frame is a full top-N snapshot (whole-book replace, no increments). The envelope `ch` is the family name `depth`; `event` is the subscription string (e.g. `depth20@btc_usdt`; for the legacy form, `depth@btc_usdt,20`). `data.id` is the matching-engine updateId as a **string** version marker (a different source from the full-depth channel's local `u`).
 
 **Response**
 

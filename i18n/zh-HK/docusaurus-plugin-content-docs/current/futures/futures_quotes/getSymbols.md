@@ -10,14 +10,11 @@ sidebar_label: "獲取上架和可交易的交易對配置信息"
 
 注：**此方法不需要簽名**
 
-**Java**
+#### 請求參數
 
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
+| --- | --- | --- | --- | --- | --- |
+| version | `string` | false | N/A | 上次返回的版本號；與當前版本一致時 `symbols` 返回空數組 |  |
 
 **Response**
 
@@ -36,14 +33,23 @@ public void getKLine() {
               {
                 "id": 110,
                 "symbol": "btc_usdt",                      //交易對
+                "category": "crypto",                        //資產類別：tradfi / crypto
+                "subCategory": null,                          //傳統資產子類別：EQUITY / HK_EQUITY / KR_EQUITY / CN_EQUITY / JP_EQUITY / FX / COMMODITY
+                "exchangeCode": null,                         //交易所代碼（股票類標的）
+                "ticker": null,                               //股票代碼（股票類標的）
                 "symbolGroupId": 1,
                 "pair": "btc_usdt",                        //標的交易對
                 "contractType": "PERPETUAL",               //合約類型，永續
                 "productType": "perpetual",                //合約類型，perpetual
                 "underlyingType": "U_BASED",               //標的類型，幣本位，u本位
                 "tradeSwitch": true,                       //交易對開關
+                "tradingTimeType": "CONTINUOUS",              //交易時間類型：CONTINUOUS=7×24，WEEKLY_SCHEDULE=按週時段交易
+                "closedLeverage": 0,                          //休市期間允許的最大槓桿倍數，0 表示不限制
+                "beforeCloseWin": 0,                          //休市前槓桿限制窗口（秒），0 表示不啓用
+                "afterOpenWin": 0,                            //開市後槓桿限制窗口（秒），0 表示不啓用
                 "openSwitch": true,
                 "isDisplay": true,                         //是否展示
+                "displayLevel": "FULL",                       //展示級別：FULL / SEARCH / DIRECT / NONE
                 "isBlack": false,                          //是否對當前builder黑名單
                 "isOpenApi": true,                         //是否支持OpenApi
                 "state": 0,                                //狀態
@@ -74,7 +80,8 @@ public void getKLine() {
                 "liquidationFee": "0.015",                 //強平手續費
                 "marketTakeBound": "0.2",                  //市價單最多價格偏離
                 "depthPrecisionMerge": 6,                  //盤口精度合併
-                "labels": [],                              //標籤
+                "labels": [],                              //舊版標籤列表（兼容字段，僅含 HOT / NEW），請使用 tags
+                "tags": [],                                  //標籤（對象：tagId、tagName、showOnSymbol、tagDescription）
                 "onboardDate": 1651327201000,              //上線時間
                 "enName": "BTCUSDT",                       //合約英文名稱
                 "cnName": "BTCUSDT ",                      //合約中文名稱
@@ -86,6 +93,8 @@ public void getKLine() {
                 "maxPrice": "114308.1",                    //合約價格上限
                 "cnDesc": "cn btc",                        //合約中文描述
                 "enDesc": "en en",                         //合約英文描述
+                "cnRemark": null,                             //合約備註(中文)
+                "enRemark": null,                             //合約備註(英文)
                 "plates": [                                //板塊
                     52
                 ],
@@ -96,6 +105,7 @@ public void getKLine() {
                 "latestPriceDeviation": 0.01,              //最新價格與標記價格偏離
                 "marketOpenTakeBound": 0.005,              //市價開偏離比例
                 "marketCloseTakeBound": 0.05,              //市價平偏離比例
+                "offTime": null,                              //下線時間，格式 yyyy-MM-dd'T'HH:mm:ss.SSS'Z'
                 "builderWhiteList": null,                  //builder白名單
                 "builderBlackList": null                   //builder黑名單
               }

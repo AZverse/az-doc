@@ -23,15 +23,6 @@ sidebar_label: "獲取資金費用"
 | startTime | `integer` | false | N/A | 起始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

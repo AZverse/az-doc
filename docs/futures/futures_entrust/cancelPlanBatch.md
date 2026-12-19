@@ -18,15 +18,6 @@ sidebar_label: "Cancel All Trigger Orders"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false |  | Trading pair, e.g. btc_usdt (cancels all trading pairs if not passed) |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

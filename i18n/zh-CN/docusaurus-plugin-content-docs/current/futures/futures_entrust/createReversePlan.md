@@ -21,7 +21,7 @@ sidebar_label: "创建计划反手"
 | origQty | `number` | true | N/A | 数量（base 币） |  |
 | price | `number` | false | N/A | 价格 |  |
 | stopPrice | `number` | false | N/A | 触发价 |  |
-| positionSide | `string` | true | N/A | 仓位方向：LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | 仓位方向：LONG;SHORT；双向持仓账户必填，单向持仓账户可不传 | LONG;SHORT |
 | positionType | `string` | false | N/A | 仓位模式：CROSSED(全仓);ISOLATED(逐仓) | CROSSED;ISOLATED |
 | timeInForce | `string` | false | IOC | 有效方式：GTC;IOC;FOK;GTX;GTX_SELF_CANCEL | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
 | triggerPriceType | `string` | true | N/A | 触发价格类型：INDEX_PRICE(指数价格)；MARK_PRICE(标记价格)；LATEST_PRICE(最新价格) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |

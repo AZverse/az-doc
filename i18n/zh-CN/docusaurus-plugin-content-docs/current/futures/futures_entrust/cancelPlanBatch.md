@@ -18,15 +18,6 @@ sidebar_label: "撤销所有计划委托"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false |  | 交易对，例如btc_usdt（不传时撤销所有交易对） |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

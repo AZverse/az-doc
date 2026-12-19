@@ -21,15 +21,6 @@ sidebar_label: "Cancel All Stop Limit"
 | positionSide | `string` | false | N/A | Position side (cancels all sides if not passed) | LONG;SHORT |
 | closeType | `string` | false | N/A | Close type (cancels all types if not passed) | FIXED;ALL |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

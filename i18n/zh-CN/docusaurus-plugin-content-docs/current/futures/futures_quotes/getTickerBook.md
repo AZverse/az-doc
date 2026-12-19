@@ -16,15 +16,6 @@ sidebar_label: "获取指定交易对的买一卖一行情信息"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易对 |  |
 
-**Java**
-
-```java
-public void getTickerBokk() {
-	String text = HttpUtil.get(URL + "/data/api//future/market/v1/public/q/ticker/book?symbol=btc_usdt");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -23,15 +23,8 @@ sidebar_label: "See Transaction Details"
 | fromId | `string` | false |  | Start ID, e.g. 6216559590087220004 |  |
 | direction | `string` | false | NEXT | query direction | query direction:PREV, NEXT |
 | size | `int` | false | 10 | Limit number, max 100 | 1<=limit<=100 |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| orderSide | `integer` | false | N/A | Order side: 1 BUY; 2 SELL | 1;2 |
+| positionDirection | `string` | false | N/A | Open/close direction, multiple values separated by comma or repeated parameters | OPEN_LONG;CLOSE_LONG;OPEN_SHORT;CLOSE_SHORT |
 
 **Response**
 
@@ -60,8 +53,16 @@ public void getMarketConfig() {
                 "takerMaker": "TAKER",           
                 "orderSide": "BUY",              //Order Size
                 "positionSide": "LONG",          //Position Size
-                "oppositeUserId": "372676",      //Opposite User Id
-                "oppositeOrderId": "55149707"    //Opposite Order Id
+                "voucherId": null,               //Trial voucher ID; null for ordinary orders
+                "positionMode": 0,               //Position mode when the order was placed: 0 hedge mode; 1 one-way mode
+                "sourceType": "MATCHER",         //Trade source
+                "realizedPnl": "0",              //Realized PnL
+                "couponDeductFee": "0",          //Fee deducted by coupon
+                "bonusDeductFee": "0",           //Fee deducted by trial bonus
+                "bonusFeeDeduct": "0",           //Fee deducted by trial bonus (same value as bonusDeductFee)
+                "bonusLossDeduct": "0",          //Loss deducted by trial bonus
+                "equityBonusFeeDeduct": "0",     //Fee deducted by equity bonus
+                "equityBonusLossDeduct": "0"     //Loss deducted by equity bonus
             }
         ]
   }

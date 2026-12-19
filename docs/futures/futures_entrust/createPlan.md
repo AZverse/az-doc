@@ -25,7 +25,7 @@ sidebar_label: "Create Trigger Orders"
 | stopPrice | `number` | false | N/A | Trigger price |  |
 | timeInForce | `string` | true | N/A | Valid way:GTC;IOC;FOK;GTX;GTX_SELF_CANCEL, Market orders only support IOC | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
 | triggerPriceType | `string` | true | N/A | Trigger price type:INDEX_PRICE(Index price)；MARK_PRICE(Mark price)；LATEST_PRICE(latest price) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |
-| positionSide | `string` | true | N/A | Position side:LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | Position side:LONG;SHORT. Required for hedge-mode accounts; may be omitted for one-way position mode accounts | LONG;SHORT |
 | positionType | `string` | false | N/A | Position type:CROSSED(Cross margin);ISOLATED(Isolated margin) | CROSSED;ISOLATED |
 | marketOrderLevel | `integer` | false | N/A | Best market price level: 1=opponent price; current price; 5,10,15 levels |  |
 | clientMedia | `string` | false | N/A | Client media |  |
@@ -39,15 +39,6 @@ sidebar_label: "Create Trigger Orders"
 | stopDelegateOrderType | `string` | false | N/A | SL delegate order type:LIMIT;MARKET | LIMIT;MARKET |
 | stopDelegateTimeInForce | `string` | false | N/A | SL delegate time in force:GTC;FOK;IOC;GTX;GTX_SELF_CANCEL | GTC;FOK;IOC;GTX;GTX_SELF_CANCEL |
 | stopDelegatePrice | `number` | false | N/A | SL delegate price |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
 
 ```
 {

@@ -21,7 +21,7 @@ ENTRUST_PROFIT is for take-profit/stop-loss orders, triggered by triggerPrice; E
 | clientOrderId | `string` | false |  | client order id (max 32 chars) |  |
 | side | `string` | true |  | BUY,SELL |  |
 | type | `string` | true |  | entrust order type:ENTRUST_PROFIT(take-profit/stop-loss),ENTRUST_TRACK(tracking order) |  |
-| timeInForce | `string` | true |  | effective way:GTC, FOK, IOC, GTX, GTX_SELF_CANCEL |  |
+| timeInForce | `string` | true |  | effective way. TP/SL (ENTRUST_PROFIT): GTC, FOK, IOC, GTX, GTX_SELF_CANCEL; tracking order (ENTRUST_TRACK): IOC, FOK only |  |
 | bizType | `string` | true |  | SPOT |  |
 | quantity | `number` | false |  | quantity. Required for TP/SL; required when tracking order sells |  |
 | quoteQty | `number` | false |  | amount. Not filled for TP/SL; required when tracking order buys |  |

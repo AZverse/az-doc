@@ -18,15 +18,6 @@ sidebar_label: "Get User's Single Currency Fund Information"
 | --- | --- | --- | --- | --- | --- |
 | coin | `string` | true | N/A | Currency |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -43,10 +34,11 @@ public void getMarketConfig() {
     "openOrderMarginFrozen": 0, //Frozen order
     "crossedMargin": 0,         //Crossed Margin
     "bonus": 0,                 //Bouns
-    "coupon": 0,                //Coupon
+    "equityBonus": 0,          //Equity bonus balance (not included in availableBalance)
+    "coupon": 0,                //Deprecated, always 0
     "depositCoupon": 0,         //Deposit coupon
     "openOrderFeeFrozen": 0,    //Frozen order fee
-    "bonusDisRate": 0,          //Experience Fund Deduction Rate at Trigger
+    "bonusDisRate": 0,          //Deprecated, always 0
     "walletBalance": 0          //Balance
   },
   "returnCode": 0

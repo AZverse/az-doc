@@ -18,15 +18,6 @@ sidebar_label: "Collect Trading Pair"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | Trading pair |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

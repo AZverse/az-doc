@@ -16,21 +16,12 @@ sidebar_label: "See Builder Open Orders"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| address | `string` | true | N/A | User Wallet Address |  |
+| address | `string` | false | N/A | User Wallet Address (all users under the builder if not passed) |  |
 | direction | `string` | false | NEXT | Direction（PREV:Previous page；NEXT:Next page） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | Limit |  |
+| limit | `integer` | false | 10 | Limit | 1-50 |
 | startTime | `integer` | false | N/A | Start time |  |
 | endTime | `integer` | false | N/A | End time |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 
@@ -42,11 +33,12 @@ public void getMarketConfig() {
   },
   "msgInfo": "",
   "result": {
-    "total": 7,
-    "size": 7,
-    "content": [
+    "hasNext": false,                     //Is there a next page
+    "hasPrev": false,                     //Is there a previous page
+    "items": [
       {
           "orderId": "587874928073152192", //Order id
+          "address": "0x1234...abcd",      //User wallet address
           "symbol": "atom_usdt",           //Trading pair
           "orderSide": "BUY",              //Order side
           "orderType": "LIMIT",            //Order type
@@ -62,6 +54,8 @@ public void getMarketConfig() {
           "closePosition": false,
           "forceClose": false,
           "leverage": 10,
+          "openPrice": null,               //Open price (calculated from the average close price)
+          "closeProfit": "0",              //Realized PnL of closing
           "fee": "0.082164",
           "builderFee": "0.0246492",
           "createdTime": 1769862305040,

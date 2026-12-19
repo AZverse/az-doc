@@ -22,15 +22,6 @@ sidebar_label: "查询跟踪委托（所有活跃）"
 | startTime | `integer` | false | N/A | 起始时间 |  |
 | symbol | `string` | false | N/A | 交易对 |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-detail");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

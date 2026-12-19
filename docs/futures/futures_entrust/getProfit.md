@@ -16,26 +16,17 @@ sidebar_label: "See Stop Limit"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| symbol | `string` | true | N/A | Trading pairs (queries all trading pairs if not passed) |  |
+| symbol | `string` | false | N/A | Trading pairs (queries all trading pairs if not passed) |  |
 | page | `integer` | false | 1 | Page |  |
 | size | `integer` | false | 10 | Quantity of a single page |  |
 | startTime | `integer` | false | N/A | Start time |  |
 | endTime | `integer` | false | N/A | End time |  |
-| state | `string` | true | N/A | Order state:NOT_TRIGGERED：New order (not triggered);TRIGGERING:Triggering;TRIGGERED:Triggered;USER_REVOCATION:User revocation;PLATFORM_REVOCATION:Platform revocation (rejection);EXPIRED:expired;UNFINISHED:Unfinished;HISTORY:(History) | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
+| state | `string` | false | N/A | Order state:NOT_TRIGGERED：New order (not triggered);TRIGGERING:Triggering;TRIGGERED:Triggered;USER_REVOCATION:User revocation;PLATFORM_REVOCATION:Platform revocation (rejection);EXPIRED:expired;UNFINISHED:Unfinished;HISTORY:(History) | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
 | positionType | `string` | false | N/A | Position type:CROSSED(Cross margin);ISOLATED(Isolated margin) | CROSSED;ISOLATED |
 | positionSide | `string` | false | N/A | Position side:LONG;SHORT | LONG;SHORT |
 | closeType | `string` | false | N/A | TPSL close type:FIXED(Fixed position);ALL(All position) | FIXED;ALL |
 | sortType | `string` | false | N/A | TPSL sort type:CTIME(order time);TP_PRICE(SL trigger price);SL_PRICE(TP trigger price) | CTIME;TP_PRICE;SL_PRICE |
 | sortDirection | `string` | false | N/A | TPSL sort direction:ASC(ascending);DESC(descending) | ASC;DESC |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

@@ -12,14 +12,11 @@ sidebar_label: "Close All"
 
 200/s/apikey
 
-**Java**
+#### Parameters
 
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| Parameter | Type | Mandatory | Default | Description | Ranges |
+| --- | --- | --- | --- | --- | --- |
+| symbol | `string` | false | N/A | Trading pair (closes all positions if not passed) |  |
 
 **Response**
 
@@ -34,3 +31,4 @@ public void getMarketConfig() {
   "returnCode": 0
 }
 ```
+

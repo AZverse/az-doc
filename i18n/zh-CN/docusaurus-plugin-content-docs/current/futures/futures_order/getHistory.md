@@ -17,20 +17,13 @@ sidebar_label: "查询历史订单"
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false | N/A | 交易对 |  |
+| forceClose | `boolean` | false | false | 是否查询强平订单（false 时不返回强平订单） |  |
+| orderSide | `integer` | false | N/A | 买卖方向：1 买；2 卖 | 1;2 |
 | direction | `string` | false | NEXT | 方向（PREV:上一页；NEXT:下一页） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | 条数 |  |
+| limit | `integer` | false | 10 | 每页数量 | 1-50 |
 | startTime | `integer` | false | N/A | 起始时间 |  |
 | endTime | `integer` | false | N/A | 结束时间 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

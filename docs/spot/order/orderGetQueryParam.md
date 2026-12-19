@@ -13,7 +13,7 @@ sidebar_label: "Query single"
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
 | orderId | `number` | false |  |  |  |
-| clientOrderId | `string` | false |  |  |  |
+| clientOrderId | `string` | false |  | Either orderId or clientOrderId must be provided (orderId takes precedence) |  |
 
 **Response**
 
@@ -56,6 +56,7 @@ sidebar_label: "Query single"
     "closed": false,                    //whether closed
     "state": "NEW",                     //order stat NEW,PARTIALLY_FILLED,FILLED,CANCELED,REJECTED,EXPIRED
     "time": 1655958915583,              //order time
+    "ip": "127.0.0.1",                      //ip address
     "updatedTime": 1655958915583  
   }
 }

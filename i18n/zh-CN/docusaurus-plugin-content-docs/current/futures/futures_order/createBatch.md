@@ -16,16 +16,7 @@ sidebar_label: "批量下单"
 
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
-| list | `string` | true | N/A | 下单数据的list集合 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| (request body) | `array` | true | N/A | 请求体为 JSON 数组，每个元素为一笔订单，字段与[下单](./create.md)接口一致 |  |
 
 **Response**
 
@@ -36,7 +27,13 @@ public void getMarketConfig() {
     "msg": ""
   },
   "msgInfo": "success",
-  "result": true,
+  "result": [
+    {
+      "clientOrderId": "abc123",   //自定义订单id
+      "orderId": "100001",         //订单id
+      "createState": 1             //创建状态（1：成功）
+    }
+  ],
   "returnCode": 0
 }
 ```

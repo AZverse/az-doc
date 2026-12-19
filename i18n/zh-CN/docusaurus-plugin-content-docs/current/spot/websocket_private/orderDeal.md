@@ -25,8 +25,7 @@ param
         "v": "9030",               //金额
         "b": true,                 //是否是buyerMaker
         "tm": 1,                   //1-taker 2-maker
-        "rfq": false,              //是否为 RFQ 成交
-        "ouid": 6216559590087220004 //对手方 userId（仅预测市场 maker 可见）
+        "rfq": false               //是否为 RFQ 成交
     },
     "ts": 1655992403617
 }

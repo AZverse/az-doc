@@ -29,6 +29,6 @@ sidebar_label: "Cancel the current pending order"
   "ma": [
     {}
   ],
-  "result": {}
+  "result": {}   //ITERATOR mode: result is true/false (whether any order was cancelled); CMD mode: no data
 }
 ```

@@ -18,15 +18,6 @@ sidebar_label: "根據entrustId查詢計劃委託"
 | --- | --- | --- | --- | --- | --- |
 | entrustId | `integer` | true | N/A | 委託id |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -21,15 +21,6 @@ sidebar_label: "撤销所有止盈止损"
 | positionSide | `string` | false | N/A | 仓位方向（不传时撤销所有方向） | LONG;SHORT |
 | closeType | `string` | false | N/A | 止盈止损平仓类型（不传时撤销所有类型） | FIXED;ALL |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -12,15 +12,6 @@ sidebar_label: "获取账户相关信息"
 
 200/s/apikey
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

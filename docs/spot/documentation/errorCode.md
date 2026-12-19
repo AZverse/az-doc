@@ -129,3 +129,4 @@ sidebar_label: "response code"
 | GATEWAY_0002  | Trigger risk control  |
 | GATEWAY_0003  | Trigger risk control  |
 | GATEWAY_0004  | Trigger risk control  |
+| GATEWAY_0005  | Trigger risk control  |

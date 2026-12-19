@@ -38,6 +38,8 @@ sidebar_label: "獲取幣種信息"
               "cn": "BTC"
           },
           "type": "FT",          //幣種類型: FT | NFT
+          "assetType": 1,        //資產類型: 1加密資產 2股票 3外匯 4大宗商品 5BBX代幣化股票 6其他
+          "description": "Bitcoin is a decentralized digital currency", //幣種描述,按client-lang返回,缺失時回退en
           "nominalValue": "1",   //面值
           "fullName": "Bitcoin", //幣種全稱
           "logo": "https://a.static-global.com/1/currency/btc.png",

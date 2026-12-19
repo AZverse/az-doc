@@ -16,16 +16,7 @@ sidebar_label: "获取合约账户资产"
 
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
-| queryAccountId | `string` | false | N/A | 账户id |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| queryAccountId | `integer` | false | N/A | 账户id |  |
 
 **Response**
 
@@ -52,8 +43,13 @@ public void getMarketConfig() {
         "convertUsdtAmount": "2078.5726", // walletBalance钱包资产折算 USDT
         "profit": "0", // 已盈亏
         "notProfit": "0", // 未实现盈亏
+        "crossNotProfit": "0", // 全仓未实现盈亏（USDT 等值）
         "bonus": "0", // 体验金
-        "coupon": "0" // 抵扣金
+        "equityBonus": "0", // 权益金余额（不计入净资产余额）
+        "coupon": "0", // 抵扣金
+        "depositCoupon": "0", // 储值券
+        "marginBalance": "0", // 保证金余额
+        "openOrderFeeFrozen": "0" // 订单手续费冻结
     }
  ],
   "returnCode": 0

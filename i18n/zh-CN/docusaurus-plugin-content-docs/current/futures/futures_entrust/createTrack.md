@@ -20,7 +20,7 @@ sidebar_label: "创建跟踪委托"
 | callbackVal | `number` | true | N/A | 回调幅度配置值 | 大于0 |
 | orderSide | `string` | true | N/A | 订单方向 | BUY;SELL |
 | origQty | `number` | true | N/A | 数量（base 币） |  |
-| positionSide | `string` | true | N/A | 持仓方向 | LONG;SHORT |
+| positionSide | `string` | false | N/A | 持仓方向；双向持仓账户必填，单向持仓账户可不传 | LONG;SHORT |
 | positionType | `string` | true | N/A | 仓位模式：CROSSED(全仓),ISOLATED(逐仓) | CROSSED;ISOLATED |
 | symbol | `string` | true | N/A | 交易对 |  |
 | triggerPriceType | `string` | true | N/A | 触发价格类型：INDEX_PRICE(指数价格)；MARK_PRICE(标记价格)；LATEST_PRICE(最新价格) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |

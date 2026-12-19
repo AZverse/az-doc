@@ -161,6 +161,10 @@ For maxPriceMultiple, durationSeconds can be null, when they are null, no openin
           "en": "BTC/USDT"
         },
         "type": "normal",            //symbol type
+        "category": "crypto",   //asset category: tradfi | crypto
+        "subCategory": null,    //traditional asset sub-category: EQUITY/HK_EQUITY/KR_EQUITY/CN_EQUITY/JP_EQUITY/FX/COMMODITY, null for crypto
+        "exchangeCode": null,   //stock exchange code, null for non-stock symbols
+        "ticker": null,         //stock ticker, null for non-stock symbols
         "state": "ONLINE",           //symbol state [ONLINE;OFFLINE,DELISTED]
         "stateTime": 1662444177871,  //state time (ms)
         "tradingEnabled": true,

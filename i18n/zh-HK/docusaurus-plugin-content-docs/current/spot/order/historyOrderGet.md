@@ -19,7 +19,7 @@ sidebar_label: "歷史訂單查詢"
 | bizType | `string` | false |  | 業務類型  SPOT-現貨, PREDICTION-預測市場 |  |
 | side | `string` | false |  | BUY-買,SELL-賣 |  |
 | type | `string` | false |  | 訂單類型   LIMIT-限價, MARKET-市價 |  |
-| state | `string` | false |  | 訂單<a href="../documentation/publicModule#orderStatusCn">狀態</a> NEW-新建,PARTIALLY_FILLED-部分成交,FILLED-全部成交,CANCELED-用戶撤單,REJECTED-下單失敗,EXPIRED-過期(time_in_force撤單或溢價撤單) |  |
+| state | `string` | false |  | 訂單<a href="../documentation/publicModule#orderStatusCn">狀態</a> NEW-新建,PARTIALLY_FILLED-部分成交,FILLED-全部成交,CANCELED-用戶撤單,REJECTED-下單失敗 |  |
 | fromId | `number` | false |  | 起始ID |  |
 | direction | `string` | false |  | 查詢方向:PREV, NEXT |  |
 | limit | `number` | false | 20 | 限制數量,最大100 |  |

@@ -38,6 +38,8 @@ sidebar_label: "Get currency information"
               "cn": "BTC"
           },
           "type": "FT",          //currency type: FT | NFT
+          "assetType": 1,        //asset type: 1 crypto, 2 stock, 3 forex, 4 commodity, 5 BBX tokenized stock, 6 other
+          "description": "Bitcoin is a decentralized digital currency", //currency description, returned according to client-lang, falls back to en if missing
           "nominalValue": "1",   //nominal value
           "fullName": "Bitcoin", //full name
           "logo": "https://a.static-global.com/1/currency/btc.png",

@@ -18,20 +18,12 @@ sidebar_label: "See Orders"
 | --- | --- | --- | --- | --- | --- |
 | clientOrderId | `String` | false | N/A | Client order ID |  |
 | page | `integer` | false | 1 | Page |  |
-| size | `integer` | false | 10 | Quantity of a single page |  |
+| size | `integer` | false | 10 | Quantity of a single page (when querying unfinished states NEW/PLACED/PARTIALLY_FILLED/UNFINISHED, all orders are returned unless both page and size are passed) | 1-100 |
 | startTime | `integer` | false | N/A | Start time |  |
 | endTime | `integer` | false | N/A | End time |  |
-| state | `string` | false | NEW | Order state: NEW：New order (unfilled);PARTIALLY_FILLED:Partial deal;PARTIALLY_CANCELED:Partial revocation;FILLED:Filled;CANCELED:Cancled;REJECTED:Order failed;EXPIRED：Expired;UNFINISHED:Unfinished;HISTORY:(History) |  |
+| state | `string` | false | N/A | Order state: NEW：New order (unfilled);PARTIALLY_FILLED:Partial deal;PARTIALLY_CANCELED:Partial revocation;FILLED:Filled;CANCELED:Cancled;REJECTED:Order failed;EXPIRED：Expired;UNFINISHED:Unfinished;HISTORY:(History) (all states if not passed) |  |
 | symbol | `string` | false | N/A | Trading pair |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| forceClose | `boolean` | false | false | Whether to query liquidation orders (liquidation orders are not returned when false) |  |
 
 **Response**
 

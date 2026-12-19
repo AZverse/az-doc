@@ -161,6 +161,10 @@ sidebar_label: "獲取交易對信息"
           "en": "BTC/USDT"
         },
         "type": "normal",                           //交易對類型
+        "category": "crypto",   //資產類別: tradfi | crypto
+        "subCategory": null,    //傳統資產子類別: EQUITY/HK_EQUITY/KR_EQUITY/CN_EQUITY/JP_EQUITY/FX/COMMODITY,加密資產爲null
+        "exchangeCode": null,   //股票所屬交易所代碼,非股票交易對爲null
+        "ticker": null,         //股票代碼,非股票交易對爲null
         "state": "ONLINE",                          //交易對狀態[ONLINE=上線的;OFFLINE=下線的,DELISTED=退市]
         "stateTime": 1662444177871,                 //狀態時間(ms)
         "tradingEnabled": true,                     //啓用交易

@@ -10,14 +10,11 @@ sidebar_label: "Get Index Price for All Trading Pairs"
 
 Note：This method does not require a signature.
 
-**Java**
+#### Parameters
 
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| Parameter | Type | Mandatory | Default | Description | Ranges |
+| --- | --- | --- | --- | --- | --- |
+| symbol | `string` | false | N/A | Trading pair; if provided, only that pair is returned (single-element array) |  |
 
 **Response**
 

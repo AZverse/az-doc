@@ -21,7 +21,7 @@ ENTRUST_PROFIT 为止盈止损委托，由 triggerPrice 触发；ENTRUST_TRACK �
 | clientOrderId | `string` | false |  | 客户端ID（最长32位） |  |
 | side | `string` | true |  | 买卖方向 BUY-买,SELL-卖 |  |
 | type | `string` | true |  | 委托类型 ENTRUST_PROFIT-止盈止损,ENTRUST_TRACK-跟踪委托 |  |
-| timeInForce | `string` | true |  | 有效方式 GTC, FOK, IOC, GTX, GTX_SELF_CANCEL |  |
+| timeInForce | `string` | true |  | 有效方式。止盈止损（ENTRUST_PROFIT）：GTC, FOK, IOC, GTX, GTX_SELF_CANCEL；追踪委托（ENTRUST_TRACK）：仅 IOC, FOK |  |
 | bizType | `string` | true |  | 业务类型 SPOT-现货 |  |
 | quantity | `number` | false |  | 数量。止盈止损必填；跟踪委托卖出时必填 |  |
 | quoteQty | `number` | false |  | 金额。止盈止损不填；跟踪委托买入时必填 |  |

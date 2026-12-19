@@ -21,15 +21,6 @@ sidebar_label: "Adjust Leverage"
 | leverage | `integer` | true | N/A | Leverage |  |
 | specId | `number` | false | N/A | Trial fund (experience coupon) id |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

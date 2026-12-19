@@ -23,15 +23,8 @@ sidebar_label: "查询成交明细"
 | fromId | `string` | false |  | 上次开始分页的Id，即记录的主键id |  |
 | direction | `string` | false | NEXT | 分页方向 | NEXT：下一页，PREV：上一页 |
 | size | `int` | false | 10 | 每页记录数，最大不超过100 | 1<=limit<=100 |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| orderSide | `integer` | false | N/A | 买卖方向：1 买；2 卖 | 1;2 |
+| positionDirection | `string` | false | N/A | 开平多空方向，多个值用逗号分隔或重复传参 | OPEN_LONG;CLOSE_LONG;OPEN_SHORT;CLOSE_SHORT |
 
 **Response**
 
@@ -60,8 +53,16 @@ public void getMarketConfig() {
                 "takerMaker": "TAKER",           
                 "orderSide": "BUY",              //买卖方向
                 "positionSide": "LONG",          //持仓方向
-                "oppositeUserId": "3726765",     //对手方用户id
-                "oppositeOrderId": "55149707"    //对手方订单id
+                "voucherId": null,               //体验券ID；普通订单为 null
+                "positionMode": 0,               //下单时的持仓模式：0 双向；1 单向
+                "sourceType": "MATCHER",         //成交来源
+                "realizedPnl": "0",              //已实现盈亏
+                "couponDeductFee": "0",          //手续费-抵扣券抵扣金额
+                "bonusDeductFee": "0",           //手续费-体验金抵扣金额
+                "bonusFeeDeduct": "0",           //手续费-体验金抵扣金额（与 bonusDeductFee 同值）
+                "bonusLossDeduct": "0",          //亏损-体验金抵扣金额
+                "equityBonusFeeDeduct": "0",     //手续费-权益金抵扣金额
+                "equityBonusLossDeduct": "0"     //亏损-权益金抵扣金额
             }
         ]
   }

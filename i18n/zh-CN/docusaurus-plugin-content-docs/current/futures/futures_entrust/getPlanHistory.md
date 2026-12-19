@@ -16,21 +16,12 @@ sidebar_label: "查询历史计划委托"
 
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
-| symbol | `string` | true | N/A | 交易对（不传时撤销所有交易对） |  |
+| symbol | `string` | false | N/A | 交易对（不传时查询所有交易对） |  |
 | direction | `string` | false | NEXT | 方向（PREV:上一页；NEXT:下一页） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
 | limit | `integer` | false | 10 | 条数 |  |
 | startTime | `integer` | false | N/A | 起始时间 |  |
 | endTime | `integer` | false | N/A | 结束时间 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

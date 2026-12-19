@@ -18,15 +18,6 @@ sidebar_label: "Get Margin Call Information"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false | N/A | Trading pair (see the margin call of all trading pairs if don't pass parameters) |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/future/user/v1/position/break-list");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

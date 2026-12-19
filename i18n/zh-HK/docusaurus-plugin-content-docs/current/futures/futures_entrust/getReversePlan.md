@@ -21,7 +21,7 @@ sidebar_label: "查詢計劃反手"
 | size | `integer` | false | 10 | 單頁數 |  |
 | startTime | `integer` | false | N/A | 開始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-| state | `string` | true | N/A | 委託狀態 NOT_TRIGGERED：新建委託（未觸發）；TRIGGERING：觸發中；TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
+| state | `string` | false | N/A | 委託狀態 NOT_TRIGGERED：新建委託（未觸發）；TRIGGERING：觸發中；TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
 
 **Response**
 

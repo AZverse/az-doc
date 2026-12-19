@@ -13,7 +13,7 @@ sidebar_label: "單筆查詢"
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
 | orderId | `number` | false |  | 訂單ID |  |
-| clientOrderId | `string` | false |  | 客戶端訂單號 |  |
+| clientOrderId | `string` | false |  | 客戶端訂單號。orderId 與 clientOrderId 至少傳一個（同時傳以 orderId 爲準） |  |
 
 **Response**
 
@@ -56,6 +56,7 @@ sidebar_label: "單筆查詢"
     "closed": false,                        //是否關閉
     "state": "NEW",                         //訂單狀態 NEW-新建,PARTIALLY_FILLED-部分成交,FILLED-全部成交,CANCELED-用戶撤單,REJECTED-下單失敗,EXPIRED-過期(time_in_force撤單或溢價撤單)
     "time": 1655958915583,                  //訂單時間
+    "ip": "127.0.0.1",                      //ip地址
     "updatedTime": 1655958915583            //訂單更新時間
   }
 }

@@ -25,7 +25,7 @@ sidebar_label: "創建計劃委託"
 | stopPrice | `number` | false | N/A | 觸發價 |  |
 | timeInForce | `string` | true | N/A | 有效方式：GTC;IOC;FOK;GTX;GTX_SELF_CANCEL, 市價委託只支持IOC | GTC;IOC;FOK;GTX;GTX_SELF_CANCEL |
 | triggerPriceType | `string` | true | N/A | 觸發價格類型：INDEX_PRICE(指數價格)；MARK_PRICE(標記價格)；LATEST_PRICE(最新價格) | INDEX_PRICE;MARK_PRICE;LATEST_PRICE |
-| positionSide | `string` | true | N/A | 倉位方向：LONG;SHORT | LONG;SHORT |
+| positionSide | `string` | false | N/A | 倉位方向：LONG;SHORT；雙向持倉賬戶必填，單向持倉賬戶可不傳 | LONG;SHORT |
 | positionType | `string` | false | N/A | 倉位模式：CROSSED(全倉);ISOLATED(逐倉) | CROSSED;ISOLATED |
 | marketOrderLevel | `integer` | false | N/A | 市價最優檔：1=對手價；當前價；5，10，15擋 |  |
 | clientMedia | `string` | false | N/A | 客戶端媒體 |  |
@@ -39,15 +39,6 @@ sidebar_label: "創建計劃委託"
 | stopDelegateOrderType | `string` | false | N/A | 止損委託訂單類型：LIMIT(限價);MARKET(市價) | LIMIT;MARKET |
 | stopDelegateTimeInForce | `string` | false | N/A | 止損委託有效方式：GTC;FOK;IOC;GTX;GTX_SELF_CANCEL | GTC;FOK;IOC;GTX;GTX_SELF_CANCEL |
 | stopDelegatePrice | `number` | false | N/A | 止損委託價格 |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
 
 ```
 {

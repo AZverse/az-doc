@@ -10,15 +10,6 @@ sidebar_label: "Get Futures Info"
 
 Note：This method does not require a signature.
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/cg/contracts");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -18,15 +18,6 @@ sidebar_label: "獲取用戶單幣種資金"
 | --- | --- | --- | --- | --- | --- |
 | coin | `string` | true | N/A | 幣種 |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -43,10 +34,11 @@ public void getMarketConfig() {
     "openOrderMarginFrozen": 0, //訂單凍結
     "crossedMargin": 0,         //全倉起始保證金
     "bonus": 0,                 //體驗金餘額
-    "coupon": 0,                //抵扣金餘額
+    "equityBonus": 0,          //權益金餘額（不計入可用餘額）
+    "coupon": 0,                //已棄用，恆為 0
     "depositCoupon": 0,         //充值抵扣金
     "openOrderFeeFrozen": 0,    //訂單手續費凍結
-    "bonusDisRate": 0,          //觸發時的體驗金抵扣率
+    "bonusDisRate": 0,          //已棄用，恆為 0
     "walletBalance": 0          //錢包餘額
   },
   "returnCode": 0

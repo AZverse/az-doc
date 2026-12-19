@@ -24,6 +24,7 @@ This page lists the mistakes that most often cause signature failures on the **f
 | HTTP 400 `For input string: "..."` | `validate-timestamp` or `validate-recvwindow` is not a number | Send plain integers |
 | HTTP 403 `The client source IP address is not configured` | The API key is bound to IP addresses and the request came from another IP | IP whitelist of the API key |
 | HTTP 403 `builder code illegal` | The API key is not correctly configured | Contact support |
+| HTTP 403 `The api key is locked` | The API key has been locked | Contact support |
 | HTTP 200 `{"result":{"openapiDocs":...}}` | The path does not exist | [Item 9](#9-path-problems) |
 | HTTP 403 with an HTML page instead of JSON | Blocked before reaching the API (CDN / firewall) | Send a `User-Agent` header; do not call through a proxy |
 

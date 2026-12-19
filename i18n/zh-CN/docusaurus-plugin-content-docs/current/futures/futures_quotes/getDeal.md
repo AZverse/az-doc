@@ -15,16 +15,7 @@ sidebar_label: "获取交易对的最新成交信息"
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易对 |  |
-| num | `integer` | false | 50 | 数量 |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| num | `integer` | false | 50 | 数量 | min:1 |
 
 **Response**
 
@@ -42,7 +33,7 @@ public void getKLine() {
         "s": "btc_usdt",    //交易对
         "p": "110088.8",    //成交价
         "a": "3",           //成交量
-        "m": "BID"          //买卖方向
+        "m": "BID"          //买卖方向：BID / ASK
     }
   ]
 }

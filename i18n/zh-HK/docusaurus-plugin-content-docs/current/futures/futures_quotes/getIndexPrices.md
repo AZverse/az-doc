@@ -10,14 +10,11 @@ sidebar_label: "獲取所有交易對的指數價格"
 
 注：**此方法不需要簽名**
 
-**Java**
+#### 請求參數
 
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
+| --- | --- | --- | --- | --- | --- |
+| symbol | `string` | false | N/A | 交易對；傳入時僅返回該交易對（單元素數組） |  |
 
 **Response**
 

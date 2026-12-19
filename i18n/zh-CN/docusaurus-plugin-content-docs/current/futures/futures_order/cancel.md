@@ -16,7 +16,8 @@ sidebar_label: "撤销订单"
 
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
-| orderId | `Integer` | true | N/A | 订单id |  |
+| orderId | `Long` | false | N/A | 订单id（orderId 与 clientOrderId 至少传一个） |  |
+| clientOrderId | `string` | false | N/A | 自定义订单id（orderId 与 clientOrderId 至少传一个） |  |
 
 **Response**
 

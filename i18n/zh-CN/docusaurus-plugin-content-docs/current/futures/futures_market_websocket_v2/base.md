@@ -20,7 +20,7 @@ sidebar_label: "基本信息"
 #### **协议**
 
 
-* 订阅：`{"method":"subscribe","params":["ticker@btc_usdt"],"id":<n>}`；成功应答 `{"id":<n>,"code":200,"msg":"success"}`，失败应答 `{"id":<n>,"code":400,"msg":"<token>"}`（被限流时返回 `429`/`rate_limited`）。
+* 订阅：`{"method":"subscribe","params":["ticker@btc_usdt"],"id":<n>}`；成功应答 `{"id":"<n>","code":200,"msg":"success"}`，失败应答 `{"id":"<n>","code":400,"msg":"<token>"}`（被限流时返回 `429`/`rate_limited`）。
 
 * **每个推送帧都是统一信封 `{ch, event, data}`**：`ch` 为频道族名（分发键——同一 `ch` ⇒ 同一 `data` 结构），`event` 为归一后的订阅串（据此对回你的订阅），`data` 为载荷（单 symbol 频道为对象，批量频道如 `tickers` 为数组）。只包含非 null 字段。
 

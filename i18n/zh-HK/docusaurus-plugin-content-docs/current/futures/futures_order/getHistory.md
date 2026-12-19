@@ -17,20 +17,13 @@ sidebar_label: "查詢歷史訂單"
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false | N/A | 交易對 |  |
+| forceClose | `boolean` | false | false | 是否查詢強平訂單（false 時不返回強平訂單） |  |
+| orderSide | `integer` | false | N/A | 買賣方向：1 買；2 賣 | 1;2 |
 | direction | `string` | false | NEXT | 方向（PREV:上一頁；NEXT:下一頁） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | 條數 |  |
+| limit | `integer` | false | 10 | 每頁數量 | 1-50 |
 | startTime | `integer` | false | N/A | 起始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 

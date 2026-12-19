@@ -18,15 +18,6 @@ sidebar_label: "收藏交易對"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易對 |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

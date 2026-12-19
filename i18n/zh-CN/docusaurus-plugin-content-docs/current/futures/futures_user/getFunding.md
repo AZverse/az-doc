@@ -23,15 +23,6 @@ sidebar_label: "获取资金费用"
 | startTime | `integer` | false | N/A | 起始时间 |  |
 | endTime | `integer` | false | N/A | 结束时间 |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

@@ -18,15 +18,6 @@ sidebar_label: "See Stop Limit base on Profitld"
 | --- | --- | --- | --- | --- | --- |
 | profitId | `integer` | true | N/A | Stop limit ID |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

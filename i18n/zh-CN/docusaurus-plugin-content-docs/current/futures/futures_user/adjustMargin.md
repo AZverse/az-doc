@@ -22,15 +22,6 @@ sidebar_label: "修改保证金"
 | type | `string` | true | N/A | 调整方向（ADD：增加逐仓保证金；SUB：减少逐仓保证金） | ADD;SUB |
 | marginCoin | `string` | false | quoteCoin | 保证金币种（可选，默认计价币） |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

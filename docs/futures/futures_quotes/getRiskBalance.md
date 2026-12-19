@@ -17,16 +17,7 @@ Note：This method does not require a signature.
 | symbol | `string` | true |  | Trading pair |  |
 | direction | `string` | false | NEXT | Direction（PREV:Previous page；NEXT:Next page） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | Limit |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| limit | `integer` | false | 10 | Limit (when `limit=1`, the current balance is returned and `id` is empty) |  |
 
 **Response**
 

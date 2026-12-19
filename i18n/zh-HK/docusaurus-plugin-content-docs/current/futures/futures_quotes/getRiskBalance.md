@@ -17,16 +17,7 @@ sidebar_label: "獲取交易對風險基金餘額"
 | symbol | `string` | true |  | 交易對 |  |
 | direction | `string` | false | NEXT | 方向（PREV:上一頁；NEXT:下一頁） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | 條數 |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| limit | `integer` | false | 10 | 條數（`limit=1` 時返回當前餘額，`id` 爲空） |  |
 
 **Response**
 

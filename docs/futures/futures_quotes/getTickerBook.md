@@ -16,15 +16,6 @@ Note：This method does not require a signature.
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | Trading pair |  |
 
-**Java**
-
-```java
-public void getTickerBokk() {
-	String text = HttpUtil.get(URL + "/data/api//future/market/v1/public/q/ticker/book?symbol=btc_usdt");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

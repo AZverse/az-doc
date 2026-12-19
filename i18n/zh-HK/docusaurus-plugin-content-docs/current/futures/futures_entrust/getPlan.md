@@ -16,21 +16,12 @@ sidebar_label: "查詢計劃委託"
 
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
-| symbol | `string` | true | N/A | 交易對（不傳時撤銷所有交易對） |  |
+| symbol | `string` | false | N/A | 交易對（不傳時查詢所有交易對） |  |
 | page | `integer` | false | 1 | 頁碼 |  |
 | size | `integer` | false | 10 | 單頁數 |  |
 | startTime | `integer` | false | N/A | 開始時間 |  |
 | endTime | `integer` | false | N/A | 結束時間 |  |
-| state | `string` | true | N/A | 委託狀態 NOT_TRIGGERED：新建委託（未觸發）；TRIGGERING：觸發中；TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| state | `string` | false | N/A | 委託狀態 NOT_TRIGGERED：新建委託（未觸發）；TRIGGERING：觸發中；TRIGGERED：已觸發；USER_REVOCATION：用戶撤銷；PLATFORM_REVOCATION：平臺撤銷（拒絕）；EXPIRED：已過期；UNFINISHED：未完成；HISTORY：（歷史） | NOT_TRIGGERED;TRIGGERING;TRIGGERED;USER_REVOCATION;PLATFORM_REVOCATION;EXPIRED;UNFINISHED;HISTORY |
 
 **Response**
 

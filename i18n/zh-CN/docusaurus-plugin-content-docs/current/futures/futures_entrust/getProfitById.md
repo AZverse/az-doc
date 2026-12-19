@@ -18,15 +18,6 @@ sidebar_label: "根据profitId查询止盈止损"
 | --- | --- | --- | --- | --- | --- |
 | profitId | `integer` | true | N/A | 止盈止损id |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

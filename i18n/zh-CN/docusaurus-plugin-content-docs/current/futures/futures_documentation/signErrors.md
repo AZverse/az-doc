@@ -24,6 +24,7 @@ sidebar_label: "签名常见错误"
 | HTTP 400 `For input string: "..."` | `validate-timestamp` 或 `validate-recvwindow` 不是数字 | 发送纯整数 |
 | HTTP 403 `The client source IP address is not configured` | 该 API key 绑定了 IP，而请求来自其他 IP | API key 的 IP 白名单 |
 | HTTP 403 `builder code illegal` | 该 API key 配置不正确 | 联系客服 |
+| HTTP 403 `The api key is locked` | 该 API key 已被锁定 | 联系客服 |
 | HTTP 200 `{"result":{"openapiDocs":...}}` | 请求路径不存在 | [第 9 项](#9-path-problems) |
 | HTTP 403，返回 HTML 页面而不是 JSON | 请求在到达 API 之前被拦截（CDN / 防火墙） | 发送 `User-Agent` 请求头；不要通过代理调用 |
 

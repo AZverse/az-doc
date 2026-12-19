@@ -18,15 +18,6 @@ sidebar_label: "撤销止盈止损"
 | --- | --- | --- | --- | --- | --- |
 | profitId | `integer` | true | N/A | 止盈止损id |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

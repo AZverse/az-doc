@@ -16,16 +16,7 @@ sidebar_label: "獲取合約賬戶資產"
 
 | 參數 | 類型 | 是否必須 | 默認值 | 描述 | 取值範圍 |
 | --- | --- | --- | --- | --- | --- |
-| queryAccountId | `string` | false | N/A | 賬戶id |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| queryAccountId | `integer` | false | N/A | 賬戶id |  |
 
 **Response**
 
@@ -52,8 +43,13 @@ public void getMarketConfig() {
         "convertUsdtAmount": "2078.5726", // walletBalance錢包資產折算 USDT
         "profit": "0", // 已盈虧
         "notProfit": "0", // 未實現盈虧
+        "crossNotProfit": "0", // 全倉未實現盈虧（USDT 等值）
         "bonus": "0", // 體驗金
-        "coupon": "0" // 抵扣金
+        "equityBonus": "0", // 權益金餘額（不計入淨資產餘額）
+        "coupon": "0", // 抵扣金
+        "depositCoupon": "0", // 儲值券
+        "marginBalance": "0", // 保證金餘額
+        "openOrderFeeFrozen": "0" // 訂單手續費凍結
     }
  ],
   "returnCode": 0

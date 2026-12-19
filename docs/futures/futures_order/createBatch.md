@@ -16,16 +16,7 @@ sidebar_label: "Bulk Orders"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| list | `string` | true | N/A | List collection of order data |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
+| (request body) | `array` | true | N/A | JSON array of order objects in the request body; each element uses the same fields as [Create Orders](./create.md) |  |
 
 **Response**
 
@@ -36,7 +27,13 @@ public void getMarketConfig() {
     "msg": ""
   },
   "msgInfo": "success",
-  "result": true,
+  "result": [
+    {
+      "clientOrderId": "abc123",   //Client order ID
+      "orderId": "100001",         //Order ID
+      "createState": 1             //Create state (1: success)
+    }
+  ],
   "returnCode": 0
 }
 ```

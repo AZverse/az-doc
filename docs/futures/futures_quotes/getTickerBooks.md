@@ -10,15 +10,6 @@ sidebar_label: "Get Ask Bid Market Information for All Trading Pairs"
 
 Note：This method does not require a signature.
 
-**Java**
-
-```java
-public void getTickerBokk() {
-	String text = HttpUtil.get(URL + "/data/api//future/market/v1/public/q/ticker/books?symbol=btc_usdt");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

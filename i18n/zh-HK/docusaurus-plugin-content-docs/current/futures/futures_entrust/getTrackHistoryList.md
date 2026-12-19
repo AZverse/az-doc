@@ -23,15 +23,6 @@ sidebar_label: "查詢歷史跟蹤委託（非活躍）"
 | startTime | `integer` | false | N/A | 起始時間 |  |
 | symbol | `string` | false | N/A | 交易對 |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-list-history");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -43,7 +34,7 @@ public void getTrackDetail() {
   "msgInfo": "",
   "result": {
     "hasNext": true,               //是否有下一頁
-    "hasPre": true,                //是否有上一頁
+    "hasPrev": true,                //是否有上一頁
     "items": [
       {
         "activationPrice": 0,      //激活價格，如果沒有配置，則用當前價格爲激活價格

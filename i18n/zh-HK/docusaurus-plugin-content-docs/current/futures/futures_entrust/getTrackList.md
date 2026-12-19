@@ -22,15 +22,6 @@ sidebar_label: "查詢跟蹤委託（所有活躍）"
 | startTime | `integer` | false | N/A | 起始時間 |  |
 | symbol | `string` | false | N/A | 交易對 |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-detail");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

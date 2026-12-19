@@ -19,7 +19,7 @@ sidebar_label: "历史订单查询"
 | bizType | `string` | false |  | 业务类型  SPOT-现货, PREDICTION-预测市场 |  |
 | side | `string` | false |  | BUY-买,SELL-卖 |  |
 | type | `string` | false |  | 订单类型   LIMIT-限价, MARKET-市价 |  |
-| state | `string` | false |  | 订单<a href="../documentation/publicModule#orderStatusCn">状态</a> NEW-新建,PARTIALLY_FILLED-部分成交,FILLED-全部成交,CANCELED-用户撤单,REJECTED-下单失败,EXPIRED-过期(time_in_force撤单或溢价撤单) |  |
+| state | `string` | false |  | 订单<a href="../documentation/publicModule#orderStatusCn">状态</a> NEW-新建,PARTIALLY_FILLED-部分成交,FILLED-全部成交,CANCELED-用户撤单,REJECTED-下单失败 |  |
 | fromId | `number` | false |  | 起始ID |  |
 | direction | `string` | false |  | 查询方向:PREV, NEXT |  |
 | limit | `number` | false | 20 | 限制数量,最大100 |  |

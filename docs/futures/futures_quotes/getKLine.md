@@ -18,16 +18,7 @@ Note：This method does not require a signature.
 | interval | `string` | true | N/A | Time-interval | 1m;3m;5m;15m;30m;1h;2h;4h;6h;8h;12h;1d;2d;3d;1w;1M |
 | startTime | `integer` | false | current time | Start time |  |
 | endTime | `integer` | false | current time | End time |  |
-| limit | `integer` | false | 500 | Limit |  |
-
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| limit | `integer` | false | 500 | Limit | 1~1500 |
 
 **Response**
 

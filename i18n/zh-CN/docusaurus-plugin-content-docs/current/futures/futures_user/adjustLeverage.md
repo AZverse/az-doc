@@ -21,15 +21,6 @@ sidebar_label: "调整杠杆倍数"
 | leverage | `integer` | true | N/A | 杠杆倍数 |  |
 | specId | `number` | false | N/A | 体验金券id |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

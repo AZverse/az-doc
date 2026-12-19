@@ -32,11 +32,7 @@ subscribe:
             "marginUnfrozen":"123",     // Quantity of unfrozen margin
             "fee": "0.0002",            // Fee (string)
             "timestamp":1731231231000,  // Timestamp (ms)
-            "clientOrderId":"123456",   // Client order ID
-            "oppositeUserId": "1234",   // Opposite user id, provided for market makers / vault accounts only
-            "oppositeOrderId": "2345",  // Opposite order id, provided for market makers / vault accounts only
-            "execId": "123",            // Execution id, provided for market makers / vault accounts only
-            "searchId": "789"           // Search id, provided for market makers / vault accounts only
+            "clientOrderId":"123456"    // Client order ID
        },
     "ts": 1731231231000
 }

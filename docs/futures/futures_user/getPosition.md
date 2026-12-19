@@ -18,15 +18,6 @@ sidebar_label: "Get Position Information"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | false | N/A | Trading pair (see the position information of all trading pairs if don't pass parameters) |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -39,16 +30,20 @@ public void getMarketConfig() {
   "result": [
     {
       "autoMargin": false, //Whether to automatically call margin
-      "availableCloseSize": 0, //Available quantity (base coin)
-      "closeOrderSize": 0, //Pending order quantity (base coin)
-      "entryPrice": 0, //Open position average price
-      "isolatedMargin": 0, //Isolated Margin
+      "availableCloseSize": "0", //Available quantity (base coin)
+      "closeOrderSize": "0", //Pending order quantity (base coin)
+      "entryPrice": "0", //Open position average price
+      "isolatedMargin": "0", //Isolated Margin
       "leverage": 0, //Leverage
-      "openOrderMarginFrozen": 0, //Occupied open position margin
+      "openOrderMarginFrozen": "0", //Occupied open position margin
       "positionSide": "", //Position side
-      "positionSize": 0, //Position quantity (base coin)
+      "positionSize": "0", //Position quantity (base coin)
       "positionType": "", //Position type
-      "realizedProfit": 0, //Realized profit and loss
+      "realizedProfit": "0", //Realized profit and loss
+      "contractType": "", //Contract type: PERPETUAL (Perpetual Contract), PREDICT (Predict Contract)
+      "markPrice": "0", //Mark price
+      "closeProfit": "0", //Closed profit and loss
+      "updatedTime": "0", //Update time
       "symbol": "" //Trading pair
     }
   ],

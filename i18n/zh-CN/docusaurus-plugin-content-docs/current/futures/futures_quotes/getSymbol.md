@@ -16,15 +16,6 @@ sidebar_label: "获取单个交易对的配置信息"
 | --- | --- | --- | --- | --- | --- |
 | symbol | `string` | true | N/A | 交易对 |  |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -38,14 +29,23 @@ public void getKLine() {
   "result": {
                 "id": 110,
                 "symbol": "btc_usdt",                      //交易对
+                "category": "crypto",                        //资产类别：tradfi / crypto
+                "subCategory": null,                          //传统资产子类别：EQUITY / HK_EQUITY / KR_EQUITY / CN_EQUITY / JP_EQUITY / FX / COMMODITY
+                "exchangeCode": null,                         //交易所代码（股票类标的）
+                "ticker": null,                               //股票代码（股票类标的）
                 "symbolGroupId": 1,
                 "pair": "btc_usdt",                        //标的交易对
                 "contractType": "PERPETUAL",               //合约类型，永续
                 "productType": "perpetual",                //合约类型，perpetual
                 "underlyingType": "U_BASED",               //标的类型，币本位，u本位
                 "tradeSwitch": true,                       //交易对开关
+                "tradingTimeType": "CONTINUOUS",              //交易时间类型：CONTINUOUS=7×24，WEEKLY_SCHEDULE=按周时段交易
+                "closedLeverage": 0,                          //休盘期间允许的最大杠杆倍数，0 表示不限制
+                "beforeCloseWin": 0,                          //休盘前杠杆限制窗口（秒），0 表示不启用
+                "afterOpenWin": 0,                            //开盘后杠杆限制窗口（秒），0 表示不启用
                 "openSwitch": true,
                 "isDisplay": true,                         //是否展示
+                "displayLevel": "FULL",                       //展示级别：FULL / SEARCH / DIRECT / NONE
                 "isBlack": false,                          //是否对当前builder黑名单
                 "isOpenApi": true,                         //是否支持OpenApi
                 "state": 0,                                //状态
@@ -76,7 +76,8 @@ public void getKLine() {
                 "liquidationFee": "0.015",                 //强平手续费
                 "marketTakeBound": "0.2",                  //市价单最多价格偏离
                 "depthPrecisionMerge": 6,                  //盘口精度合并
-                "labels": [],                              //标签
+                "labels": [],                              //旧版标签列表（兼容字段，仅含 HOT / NEW），请使用 tags
+                "tags": [],                                  //标签（对象：tagId、tagName、showOnSymbol、tagDescription）
                 "onboardDate": 1651327201000,              //上线时间
                 "enName": "BTCUSDT",                       //合约英文名称
                 "cnName": "BTCUSDT ",                      //合约中文名称
@@ -88,6 +89,8 @@ public void getKLine() {
                 "maxPrice": "114308.1",                    //合约价格上限
                 "cnDesc": "cn btc",                        //合约中文描述
                 "enDesc": "en en",                         //合约英文描述
+                "cnRemark": null,                             //合约备注(中文)
+                "enRemark": null,                             //合约备注(英文)
                 "plates": [                                //板块
                     52
                 ],
@@ -98,6 +101,7 @@ public void getKLine() {
                 "latestPriceDeviation": 0.01,              //最新价格与标记价格偏离
                 "marketOpenTakeBound": 0.005,              //市价开偏离比例
                 "marketCloseTakeBound": 0.05,              //市价平偏离比例
+                "offTime": null,                              //下线时间，格式 yyyy-MM-dd'T'HH:mm:ss.SSS'Z'
                 "builderWhiteList": null,                  //builder白名单
                 "builderBlackList": null                   //builder黑名单
   }

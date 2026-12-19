@@ -16,7 +16,7 @@ sidebar_label: "Submit batch order"
 | Parameter          | Type | Mandatory | Default | Description | Ranges |
 |--------------------| --- | --- | --- | --- | --- |
 | clientBatchId      | `string` | false |  | Client batch number. Pattern: ^[a-zA-Z0-9_]{4,32}$ |  |
-| items              | `array` | true |  | array |  |
+| items              | `array` | true |  | array, 1-100 items |  |
 | item.symbol        | `string` | true |  |  |  |
 | item.clientOrderId | `string` | false |  | Pattern: ^[a-zA-Z0-9_]{4,32}$ |  |
 | item.side          | `string` | true |  | BUY,SELL |  |

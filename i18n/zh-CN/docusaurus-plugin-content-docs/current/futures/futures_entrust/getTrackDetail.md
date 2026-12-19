@@ -18,15 +18,6 @@ sidebar_label: "查询单个跟踪委托"
 | --- | --- | --- | --- | --- | --- |
 | trackId | `integer` | true | N/A | 跟踪委托id |  |
 
-**Java**
-
-```java
-public void getTrackDetail() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/entrust/track-detail");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

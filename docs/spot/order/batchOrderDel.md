@@ -15,7 +15,7 @@ Note: The parameters should be placed in the request body in the form of json
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
 | clientBatchId | `string` | false |  | client batch id |  |
-| orderIds | `array` | true |  | 6216559590087220004, <br> 6216559590087220005 |  |
+| orderIds | `array` | true |  | 1-300 order ids, eg: 6216559590087220004, <br> 6216559590087220005 |  |
 
 **Response**
 

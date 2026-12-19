@@ -18,15 +18,6 @@ sidebar_label: "获取用户单币种资金"
 | --- | --- | --- | --- | --- | --- |
 | coin | `string` | true | N/A | 币种 |  |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/user/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json
@@ -43,10 +34,11 @@ public void getMarketConfig() {
     "openOrderMarginFrozen": 0, //订单冻结
     "crossedMargin": 0,         //全仓起始保证金
     "bonus": 0,                 //体验金余额
-    "coupon": 0,                //抵扣金余额
+    "equityBonus": 0,          //权益金余额（不计入可用余额）
+    "coupon": 0,                //已弃用，恒为 0
     "depositCoupon": 0,         //充值抵扣金
     "openOrderFeeFrozen": 0,    //订单手续费冻结
-    "bonusDisRate": 0,          //触发时的体验金抵扣率
+    "bonusDisRate": 0,          //已弃用，恒为 0
     "walletBalance": 0          //钱包余额
   },
   "returnCode": 0

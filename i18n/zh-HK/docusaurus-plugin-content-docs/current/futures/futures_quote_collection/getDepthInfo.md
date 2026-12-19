@@ -19,15 +19,6 @@ Note：這個方法不需要簽名
 | symbol | `string` | true | N/A | 交易對，例如BTC-USDT |  |
 | level | `int` | false | 50 |  | 0-200 |
 
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/public/cg/orderbook");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

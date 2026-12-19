@@ -16,21 +16,12 @@ sidebar_label: "See Builder Order History"
 
 | Parameter | Type | Mandatory | Default | Description | Ranges |
 | --- | --- | --- | --- | --- | --- |
-| address | `string` | true | N/A | User Wallet Address |  |
+| address | `string` | false | N/A | User Wallet Address (all users under the builder if not passed) |  |
 | direction | `string` | false | NEXT | Direction（PREV:Previous page；NEXT:Next page） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | Limit |  |
+| limit | `integer` | false | 10 | Limit | 1-50 |
 | startTime | `integer` | false | N/A | Start time |  |
 | endTime | `integer` | false | N/A | End time |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 
@@ -47,6 +38,7 @@ public void getMarketConfig() {
     "items": [ 
       {
           "orderId": "588227439032729152",          //Order ID
+          "address": "0x1234...abcd",               //User wallet address
           "clientOrderId": "o_2017927366688374785", //client order id
           "symbol": "mathbb_usdt",                  //Trading pair
           "orderSide": "SELL",                      //Order side
@@ -63,6 +55,8 @@ public void getMarketConfig() {
           "closePosition": false,                   //Whether to close all when order condition is triggered
           "forceClose": false,                      //Is it a liquidation order
           "leverage": 1,
+          "openPrice": "2.0283",                    //Open price (calculated from the average close price)
+          "closeProfit": "0",                       //Realized PnL of closing
           "fee": "0.00230466",                      //Fee
           "builderFee": "0.0006914",                //Builder fee
           "createdTime": 1769946350202,

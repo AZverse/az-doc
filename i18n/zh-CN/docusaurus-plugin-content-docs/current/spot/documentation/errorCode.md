@@ -129,3 +129,4 @@ sidebar_label: "响应代码"
 | GATEWAY_0002  | 触发风控  |
 | GATEWAY_0003  | 触发风控  |
 | GATEWAY_0004  | 触发风控  |
+| GATEWAY_0005  | 触发风控  |

@@ -30,15 +30,6 @@ sidebar_label: "改单"
 | stopDelegatePrice | `number` | false | N/A | 止损委托价格 |  |
 | followUpOrder | `boolean` | false | N/A |  | 如果为 true，则表示为追单订单 |
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

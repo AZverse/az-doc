@@ -10,14 +10,11 @@ sidebar_label: "查询所有交易对杠杆分层"
 
 注：**此方法不需要签名**
 
-**Java**
+#### 请求参数
 
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
+| 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
+| --- | --- | --- | --- | --- | --- |
+| symbols | `string` | false | N/A | 交易对，多个用逗号分隔（自动去除空格、忽略空项）；不传则返回全部 |  |
 
 **Response**
 

@@ -16,21 +16,12 @@ sidebar_label: "查询Builder历史订单"
 
 | 参数 | 类型 | 是否必须 | 默认值 | 描述 | 取值范围 |
 | --- | --- | --- | --- | --- | --- |
-| address | `string` | false | N/A | 用户钱包地址 |  |
+| address | `string` | false | N/A | 用户钱包地址（不传则查询该 builder 下所有用户） |  |
 | direction | `string` | false | NEXT | 方向（PREV:上一页；NEXT:下一页） | PREV;NEXT |
 | id | `integer` | false | N/A | id |  |
-| limit | `integer` | false | 10 | 条数 |  |
+| limit | `integer` | false | 10 | 每页数量 | 1-50 |
 | startTime | `integer` | false | N/A | 起始时间 |  |
 | endTime | `integer` | false | N/A | 结束时间 |  |
-
-**Java**
-
-```java
-public void getMarketConfig() {
-	String text = HttpUtil.get(URL + "/data/api/future/trade/v1/getMarketConfig");
-	System.out.println(text);
-}
-```
 
 **Response**
 
@@ -47,6 +38,7 @@ public void getMarketConfig() {
     "items": [ 
       {
           "orderId": "588227439032729152",  //订单id
+          "address": "0x1234...abcd",               //用户钱包地址
           "clientOrderId": "o_2017927366688374785",
           "symbol": "mathbb_usdt",          //交易对
           "orderSide": "SELL",              //买卖方向
@@ -63,6 +55,8 @@ public void getMarketConfig() {
           "closePosition": false,           //是否条件全平仓
           "forceClose": false,              //是否是强平订单
           "leverage": 1,
+          "openPrice": "2.0283",                    //开仓价格（根据平仓均价计算）
+          "closeProfit": "0",                       //平仓盈亏
           "fee": "0.00230466",              //手续费
           "builderFee": "0.0006914",        //builder手续费
           "createdTime": 1769946350202,

@@ -19,7 +19,7 @@ sidebar_label: "Query historical orders"
 | bizType | `string` | false |  | SPOT, PREDICTION |  |
 | side | `string` | false |  | BUY,SELL |  |
 | type | `string` | false |  | LIMIT, MARKET |  |
-| state | `string` | false |  | order <a href="../documentation/publicModule#orderStatus">state</a>, <br> PARTIALLY_FILLED,<br> FILLED,   CANCELED,<br> REJECTED,EXPIRED |  |
+| state | `string` | false |  | order <a href="../documentation/publicModule#orderStatus">state</a>, <br> PARTIALLY_FILLED,<br> FILLED,   CANCELED,<br> REJECTED |  |
 | fromId | `number` | false |  | start id |  |
 | direction | `string` | false |  | query direction:PREV, NEXT |  |
 | limit | `number` | false | 20 | Limit number, max 100 |  |

@@ -10,15 +10,6 @@ sidebar_label: "Get Market Information for All Trading Pairs"
 
 Note：This method does not require a signature.
 
-**Java**
-
-```java
-public void getKLine() {
-	String text = HttpUtil.get(URL + "/data/api/future/market/v1/getKLine?market=btc_usdt&type=1min&since=0");
-	System.out.println(text);
-}
-```
-
 **Response**
 
 ```json

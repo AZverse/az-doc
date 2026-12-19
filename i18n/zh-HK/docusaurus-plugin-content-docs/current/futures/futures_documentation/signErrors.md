@@ -25,6 +25,7 @@ sidebar_label: "簽名常見錯誤"
 | HTTP 403 `The client source IP address is not configured` | API key 已綁定 IP，而請求來自其他 IP | API key 的 IP 白名單 |
 | HTTP 200 `{"result":{"openapiDocs":...}}` | 路徑不存在 | [第 9 項](#9-路徑問題) |
 | HTTP 403 `builder code illegal` | API key 配置不正確 | 聯絡客服 |
+| HTTP 403 `The api key is locked` | 該 API key 已被鎖定 | 聯絡客服 |
 | HTTP 403，返回 HTML 頁面而非 JSON | 請求在到達 API 前已被攔截（CDN / 防火牆） | 發送 `User-Agent` 請求頭；不要經代理調用 |
 
 ## 1. 發送了 `validate-signversion` 請求頭
